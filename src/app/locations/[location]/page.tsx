@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import { getLocation, locationPages, locationSlugs } from "@/lib/locations";
 import { services } from "@/lib/services";
 import { getShootBySlug } from "@/lib/gallery-data";
+import { heroImages, defaultHero } from "@/lib/location-heroes";
 import {
   site,
   localBusinessJsonLd,
@@ -17,16 +18,6 @@ import {
 interface Props {
   params: Promise<{ location: string }>;
 }
-
-const heroImages: Record<string, string> = {
-  skokie: "/photos/glickman-family/05-family-walking-plaza.jpg",
-  evanston: "/photos/family-walking-playful.jpg",
-  lincolnwood: "/photos/kids-kiss-couch.jpg",
-  wilmette: "/photos/family-plaza-swinging.jpg",
-  "west-rogers-park": "/photos/west-rogers-park-9-month-family/cover-home.jpg",
-  chicago: "/photos/west-rogers-park-9-month-family/15.jpg",
-};
-const defaultHero = "/photos/hero-family-baby-smile.jpg";
 
 export function generateStaticParams() {
   return locationSlugs.map((location) => ({ location }));

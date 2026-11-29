@@ -18,7 +18,10 @@ export const metadata: Metadata = {
     description:
       "Explore our portfolio of family, newborn, milestone, and event photography sessions.",
     url: "https://tovyphotography.com/gallery",
-    images: ogImages(),
+    images: ogImages(
+      "/photos/keay-nature-center-wilmette-family-session/cover-family.jpg",
+      "Family of four at Keay Nature Center in Wilmette, photographed by Gabi Tovy",
+    ),
   },
 };
 
