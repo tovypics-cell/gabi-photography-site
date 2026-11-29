@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!data || data.hasOwnPage) return {};
   const url = `${site.url}/sessions/${service}`;
   return {
-    title: data.title,
+    title: pageTitle(data.title),
     description: data.description,
     alternates: { canonical: url },
     openGraph: {

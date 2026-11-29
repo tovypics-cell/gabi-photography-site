@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import ScrollReveal from "@/components/ScrollReveal";
 import { site, serviceJsonLd, ogImages, formatLongDate } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Sessions and Pricing in Skokie",
+  title: pageTitle("Sessions and Pricing in Skokie"),
   description:
     "Family, newborn, maternity, milestone and event photography from $300, plus headshots on request. Sessions in Skokie and the North Shore.",
   alternates: {

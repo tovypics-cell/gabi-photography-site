@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -8,7 +9,7 @@ import { locationPages } from "@/lib/locations";
 import { site, breadcrumbJsonLd, serviceJsonLd as buildServiceJsonLd, ogImages } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Skokie Newborn Photographer, North Shore",
+  title: pageTitle("Skokie Newborn Photographer, North Shore"),
   description:
     "In-home newborn photography in Skokie, Evanston and Chicago's North Shore. Lifestyle sessions in natural light for babies 5 to 14 days old, from $300.",
   alternates: {

@@ -32,3 +32,14 @@ export const seoServices = [
   "event photography",
   "Bar Mitzvah photography",
 ];
+
+// Search results cut a title off at about 60 characters. The brand goes on the end only
+// when the whole title still fits; a longer title keeps its own words and drops the brand.
+export const TITLE_MAX = 60;
+const TITLE_BRAND = "Tovy Photography";
+
+export function pageTitle(title: string): { absolute: string } {
+  const bare = title.replace(/\s*\|\s*Tovy Photography(?: Blog)?\s*$/, "").trim();
+  const full = `${bare} | ${TITLE_BRAND}`;
+  return { absolute: full.length <= TITLE_MAX ? full : bare };
+}

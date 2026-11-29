@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import { getAllPosts, getAllCategories } from "@/lib/blog-data";
 import ScrollReveal from "@/components/ScrollReveal";
 import BlogList from "@/components/BlogList";
 import { personRef, businessRef, ogImages } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Blog, Family and Newborn Photo Tips",
+  title: pageTitle("Blog, Family and Newborn Photo Tips"),
   description:
     "Session guides, what to wear, when to book and the best photo locations in Skokie and Chicago's North Shore, from Tovy Photography.",
   alternates: {

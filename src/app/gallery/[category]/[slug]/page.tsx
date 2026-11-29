@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -41,9 +42,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const shoot = getShootBySlug(category, slug);
   if (!shoot) return {};
 
-  const title = {
-    absolute: shoot.title.length > 45 ? shoot.title : `${shoot.title} | Tovy Photography`,
-  };
+  const title = pageTitle(shoot.title);
   const description = trimDescription(shoot.description);
 
   return {
