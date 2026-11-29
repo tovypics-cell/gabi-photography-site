@@ -168,6 +168,16 @@ Proposal and engagement moved ahead of the pricing rewrite because proposals pea
 - Before writing, the writer reads the stored AI answers for the item's question; queue notes carry what the 11-04 baseline found for each queued town and the pricing page.
 - Rewrites stay interleaved with new pages (Monday, Wednesday and Thursday). National how-to guides (what to wear, preparation, siblings, birth announcements) sit at the end of the queue since 2026-10-30: Pinterest, Reddit and Instagram hold those results, and local and commercial pages convert better.
 
+## Fixing what the review finds (added 2026-11-29)
+
+Publishing pages is one loop. Finding and fixing what is wrong is a second one, and it covers the whole site, not only new pages.
+
+- **Sunday, measure.** The weekly review keeps one running fix list (`~/tovy-seo/fix-list.md` on the loop host): every problem, its evidence, one concrete fix, an owner (Claude, the content loop, Omer or Gabi) and what happened after it was fixed. It also runs a drop check on every page that ranked and then fell, working down a fixed list of causes: too little data, a wider mix of searches, automated checks, URL versions, two of her pages competing, a recent rewrite, Google not having re-read the page, other sites moving up, or unclear.
+- **Tuesday, fix.** A fix run takes the open Claude items. Mechanical fixes (titles, descriptions, internal links, image alt text, headings, structured data, sitemap errors, typos) are built, checked, merged and verified live by the run itself. Anything that touches prices, travel wording, claims about places or session types, names, Gabi's own sentences, new or removed pages, this roadmap or the queue becomes a PR titled "Needs Omer:" and waits for him.
+- **First Sunday of the month, plan.** The review writes a whole-site plan for everything that is not a new page: internal links, photos, structured data, titles and descriptions, speed, the Business Profile and reviews, listings and links, and AI answers.
+- **Rankings.** Both rank trackers run every Sunday (about $0.84 a week, approved 2026-11-29). They are the cleanest evidence for a drop, because average position in Search Console moves whenever a page starts showing for new searches.
+- **Titles.** Every title is 60 characters or fewer in total. `pageTitle()` in `src/lib/seo.ts` adds the brand only when it fits (PR #76).
+
 ## Open decisions
 
 Gabi:
