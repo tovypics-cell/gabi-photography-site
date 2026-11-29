@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import PlaceholderImage from "@/components/PlaceholderImage";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -8,7 +9,7 @@ import { locationPages } from "@/lib/locations";
 import { site, breadcrumbJsonLd, serviceJsonLd as buildServiceJsonLd, ogImages } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Chicago North Shore Engagement Photographer",
+  title: pageTitle("Chicago North Shore Engagement Photographer"),
   description:
     "Engagement photos in Chicago and the North Shore, from the Garfield Park Conservatory to the Evanston lakefront. Relaxed natural light sessions from $300.",
   alternates: {

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -33,9 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!post) return {};
 
   return {
-    title: post.seoTitle
-      ? { absolute: post.seoTitle }
-      : `${post.title} | Tovy Photography Blog`,
+    title: pageTitle(post.seoTitle || post.title),
     description:
       post.seoDescription || post.excerpt,
     alternates: {
