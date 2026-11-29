@@ -332,7 +332,7 @@ export const services: Record<string, ServicePage> = {
       {
         heading: "Looking for a maternity photographer in Chicago?",
         paragraphs: [
-          "I am Gabi Amrami of Tovy Photography, a maternity photographer for Chicago and the North Shore based in Skokie, and I offer relaxed, natural light pregnancy sessions at your home or outdoors, with your partner and kids welcome. Sessions run from $300 for 30 minutes and 10+ edited images to $550 for 90 minutes and 40+ images, delivered in a private online gallery with full print rights.",
+          "I am Gabi Tovy of Tovy Photography, a maternity photographer for Chicago and the North Shore based in Skokie, and I offer relaxed, natural light pregnancy sessions at your home or outdoors, with your partner and kids welcome. Sessions run from $300 for 30 minutes and 10+ edited images to $550 for 90 minutes and 40+ images, delivered in a private online gallery with full print rights.",
           "I have photographed maternity sessions in River North, Skokie and Evanston. Wherever you live in the city or on the North Shore, we will choose the setting together, and if you would like newborn photos that match, you can plan both sessions with me at once.",
         ],
       },
@@ -979,7 +979,7 @@ export const services: Record<string, ServicePage> = {
       {
         heading: "Looking for a proposal photographer in Chicago?",
         paragraphs: [
-          "I am Gabi Amrami of Tovy Photography, a proposal photographer for Chicago and the North Shore based in Skokie: I stay out of sight at the spot you choose, photograph the question and the answer, then step out for relaxed portraits of the two of you. Proposal coverage uses my standard packages, from $300 for 30 minutes and 10+ edited images to $550 for 90 minutes and 40+ images, delivered in a private online gallery with full print rights.",
+          "I am Gabi Tovy of Tovy Photography, a proposal photographer for Chicago and the North Shore based in Skokie: I stay out of sight at the spot you choose, photograph the question and the answer, then step out for relaxed portraits of the two of you. Proposal coverage uses my standard packages, from $300 for 30 minutes and 10+ edited images to $550 for 90 minutes and 40+ images, delivered in a private online gallery with full print rights.",
         ],
       },
       {

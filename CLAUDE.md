@@ -1,7 +1,7 @@
 # CLAUDE.md - Tovy Photography Project Context
 
 ## Quick Reference
-- **Business:** Tovy Photography (Gabi Amrami)
+- **Business:** Tovy Photography. On the site the photographer is always **Gabi Tovy**. Never write "Gabi Amrami" on a page, in a title or in schema (two loop rewrites did, fixed 2026-11-29).
 - **Site:** https://tovyphotography.com
 - **Local path:** /Users/gabiamrami/gabi-photography-site
 - **Stack:** Next.js 16.1.7, React 19, TypeScript, Tailwind CSS v4, App Router
