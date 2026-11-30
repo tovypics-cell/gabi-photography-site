@@ -414,7 +414,10 @@
     {
       "slug": "rewrite-newborn-photography-2",
       "type": "rewrite",
-      "status": "queued",
+      "status": "in_review",
+      "branch": "content/rewrite-newborn-photography-2",
+      "pr": null,
+      "updatedAt": "2026-11-30",
       "phase": 4,
       "primaryKeyword": "newborn photographer near me",
       "target": {

@@ -11,7 +11,7 @@ import { site, breadcrumbJsonLd, serviceJsonLd as buildServiceJsonLd, ogImages }
 export const metadata: Metadata = {
   title: pageTitle("Skokie Newborn Photographer, North Shore"),
   description:
-    "In-home newborn photography in Skokie, Evanston and Chicago's North Shore. Lifestyle sessions in natural light for babies 5 to 14 days old, from $300.",
+    "In-home newborn photographer in Skokie, Lincolnwood, Evanston and Wilmette. Lifestyle sessions in natural light for babies 5 to 14 days old, from $300.",
   alternates: {
     canonical: "https://tovyphotography.com/sessions/newborn-photography",
   },
@@ -48,6 +48,10 @@ const faqs = [
   {
     q: "Where do you photograph newborn sessions?",
     a: "Primarily in-home throughout Skokie, Evanston, Wilmette, Lincolnwood, and the greater North Shore. Your baby is most comfortable at home, and the photos feel more personal and authentic.",
+  },
+  {
+    q: "Do you come to my home in Lincolnwood, Evanston or Wilmette?",
+    a: "Yes. I am based in Skokie and I come to your home for newborn sessions in Lincolnwood, Evanston, Wilmette and the rest of Chicago's North Shore. Your baby stays in the space they already know, and I work around feeds and naps.",
   },
   {
     q: "What is in-home lifestyle newborn photography?",
@@ -139,7 +143,7 @@ export default function NewbornPhotographyPage() {
       {/* Citable summary */}
       <section className="px-6 pt-16 lg:px-8">
         <div className="mx-auto max-w-3xl space-y-4 text-lg md:text-xl leading-relaxed text-charcoal">
-          <p>Tovy Photography offers in-home newborn photography in Skokie, Evanston, Wilmette, Lincolnwood and across Chicago's North Shore. It is lifestyle newborn photography in natural window light, photographed at your home when your baby is about 5 to 14 days old, and sessions start at $300 with edited images and full print rights included.</p>
+          <p>Tovy Photography is an in-home newborn photographer based in Skokie, IL, coming to homes in Lincolnwood, Evanston, Wilmette and across Chicago's North Shore. If you are looking for a newborn photographer near you, this is lifestyle newborn photography in natural window light, photographed at your home when your baby is about 5 to 14 days old, and sessions start at $300 with edited images and full print rights included.</p>
           <p>I am Gabi, a Skokie-based photographer. I come to you, follow your baby's cues, and photograph siblings and the whole family in the same visit, so the first days at home are the photos you keep.</p>
         </div>
       </section>
@@ -326,6 +330,74 @@ export default function NewbornPhotographyPage() {
             >
               View Full Pricing
             </Link>
+          </ScrollReveal>
+        </div>
+      </section>
+
+      {/* Where I come to you */}
+      <section className="px-6 py-20 md:py-28 lg:px-8">
+        <div className="mx-auto max-w-3xl">
+          <ScrollReveal animation="fade-up">
+            <h2 className="font-[family-name:var(--font-cormorant)] text-3xl md:text-4xl mb-6 text-charcoal">
+              A newborn photographer near you on the North Shore
+            </h2>
+            <div className="space-y-4 text-charcoal-light leading-relaxed">
+              <h3 className="font-[family-name:var(--font-cormorant)] text-2xl text-charcoal">
+                Do you come to my home in Lincolnwood, Evanston or Wilmette?
+              </h3>
+              <p>
+                Yes. I am based in Skokie and I come to your home for newborn
+                sessions in{" "}
+                <Link
+                  href="/locations/lincolnwood"
+                  className="text-sage-dark underline underline-offset-4"
+                >
+                  Lincolnwood
+                </Link>
+                ,{" "}
+                <Link
+                  href="/locations/evanston"
+                  className="text-sage-dark underline underline-offset-4"
+                >
+                  Evanston
+                </Link>{" "}
+                and{" "}
+                <Link
+                  href="/locations/wilmette"
+                  className="text-sage-dark underline underline-offset-4"
+                >
+                  Wilmette
+                </Link>
+                . Lincolnwood borders Skokie, so it is one of the closest. You
+                do not need to take your baby anywhere. I find the window with
+                the best light, and we work in the rooms your baby already
+                knows.
+              </p>
+              <h3 className="font-[family-name:var(--font-cormorant)] text-2xl pt-2 text-charcoal">
+                Which towns near me do you come to for in-home newborn photos?
+              </h3>
+              <p>
+                I come to homes in Skokie, Lincolnwood, Evanston, Wilmette,
+                Morton Grove, Glenview, Niles, Northbrook, Park Ridge, Winnetka
+                and Highland Park, and in Chicago neighborhoods like West Rogers
+                Park. Two of the newborn sessions in my gallery show what that
+                looks like: the{" "}
+                <Link
+                  href="/gallery/newborn/cooper-family-welcome-baby-billie"
+                  className="text-sage-dark underline underline-offset-4"
+                >
+                  Cooper family&apos;s in-home newborn session in Skokie
+                </Link>{" "}
+                and{" "}
+                <Link
+                  href="/gallery/newborn/nemsick-family-welcome-baby-henry"
+                  className="text-sage-dark underline underline-offset-4"
+                >
+                  baby Henry&apos;s session in downtown Chicago
+                </Link>
+                . If you are not sure whether I come to your town, just ask.
+              </p>
+            </div>
           </ScrollReveal>
         </div>
       </section>
