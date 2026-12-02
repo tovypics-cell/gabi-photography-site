@@ -96,19 +96,24 @@ export const seoBlogPosts: BlogPost[] = [
     excerpt:
       "What family photos cost in Skokie and the North Shore, what the national averages look like in 2026, and how to compare packages that are structured differently.",
     date: "2026-09-16",
-    updated: "2026-11-01",
+    updated: "2026-12-02",
     category: "Tips",
     image: "/photos/family-plaza-swinging.jpg",
     imageAlt: "Parents swinging their toddler between them as two kids run ahead across a brick plaza in Skokie",
     showsPrices: true,
-    seoTitle: "Family Photography Prices and Costs | Tovy Photography",
+    seoTitle: "Family Photography Pricing 2026: North Shore Session Cost",
     seoDescription:
-      "How much do family photos cost? 2026 guides put a typical session at $300 to $750. My Skokie and North Shore family sessions run $300 to $550, images included.",
+      "$300 to $550 for a family photo session on Chicago's North Shore, edited images included. 2026 cost guides put a typical session at $300 to $750.",
     faqs: [
       {
         question: "How much do family photos cost?",
         answer:
           "Published 2026 cost guides put a typical professional family session in the United States between about $300 and $750, with big-city studios higher. My family sessions in Skokie and the North Shore run from $300 for a 30-minute mini to $550 for a 90-minute full session, edited images and print rights included.",
+      },
+      {
+        question: "How much does a family photo session cost near Chicago?",
+        answer:
+          "My family sessions on Chicago's North Shore cost $300 for a 30-minute Mini, $425 for a 60-minute Classic and $550 for a 90-minute Full session. Every package includes edited images in a private online gallery with full print rights.",
       },
       {
         question: "Is a mini session enough for a family?",
@@ -182,6 +187,10 @@ export const seoBlogPosts: BlogPost[] = [
 </ul>
 
 <h2>What my family sessions cost</h2>
+
+<h3>How much does a family photo session cost near Chicago?</h3>
+
+<p>My family photo sessions on Chicago's North Shore cost $300, $425 or $550, depending on how much time your family needs.</p>
 
 <p>The Mini is $300 for 30 minutes at one location with 10+ edited images. The Classic is $425 for 60 minutes and 25+ images, and it is the most popular choice for families with young kids because it leaves room to play. The Full is $550 for 90 minutes and 40+ images, the right fit for extended family and multigenerational groups. Every package includes a private online gallery and full print rights. Wardrobe guidance is included with the Classic and Full sessions.</p>
 
@@ -531,7 +540,7 @@ export const seoBlogPosts: BlogPost[] = [
 
 <h3>How much does a fall family photoshoot cost?</h3>
 
-<p>My family sessions run from $300 for a 30-minute mini session with 10+ edited images, up to $550 for a 90-minute full session with 40+ images. The Classic session, $425 for 60 minutes and 25+ images, is what most families choose for a fall shoot since it gives enough time for both posed and candid moments without rushing anyone. You can see the full breakdown on the <a href="/sessions/family-photography">family photography page</a>.</p>
+<p>My family sessions run from $300 for a 30-minute mini session with 10+ edited images, up to $550 for a 90-minute full session with 40+ images. The Classic session, $425 for 60 minutes and 25+ images, is what most families choose for a fall shoot since it gives enough time for both posed and candid moments without rushing anyone. You can see the full breakdown on the <a href="/sessions/family-photography">family photography page</a>, and how family photography pricing compares on the North Shore in <a href="/blog/how-much-do-family-photos-cost-north-shore">how much family photos cost</a>.</p>
 
 <h2>Let's plan your fall session</h2>
 
