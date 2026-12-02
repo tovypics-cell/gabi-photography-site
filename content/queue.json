@@ -414,7 +414,7 @@
     {
       "slug": "rewrite-newborn-photography-2",
       "type": "rewrite",
-      "status": "in_review",
+      "status": "published",
       "branch": "content/rewrite-newborn-photography-2",
       "pr": 81,
       "updatedAt": "2026-11-30",
@@ -430,7 +430,8 @@
         "The tiny details you'll want to remember forever."
       ],
       "addedAt": "2026-11-01",
-      "searchVolume": 6600
+      "searchVolume": 6600,
+      "publishedAt": "2026-11-30"
     },
     {
       "slug": "rewrite-family-cost-guide",
