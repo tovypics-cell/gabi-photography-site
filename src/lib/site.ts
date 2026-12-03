@@ -130,7 +130,15 @@ export function localBusinessJsonLd(overrides: Record<string, unknown> = {}) {
     logo: logoUrl,
     telephone: site.phone,
     email: site.email,
-    image: `${site.url}/photos/hero-engagement-lift.jpg`,
+    // Several of Gabi's own photos, so a business card built from this markup has her work to show.
+    image: [
+      "/photos/hero-engagement-lift.jpg",
+      "/photos/keay-nature-center-wilmette-family-session/cover-family.jpg",
+      "/photos/cooper-family/12-parents-newborn-window.jpg",
+      "/photos/sweet-baby-girl-newborn-skokie/cover-tree.jpg",
+      "/photos/west-rogers-park-9-month-family/cover-home.jpg",
+      "/photos/stolberg-bar-mitzvah/01-opening-the-ark.jpg",
+    ].map((src) => `${site.url}${src}`),
     priceRange: site.priceRange,
     address: {
       "@type": "PostalAddress",
