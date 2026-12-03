@@ -442,14 +442,15 @@
         "file": "src/lib/blog-posts-seo.ts"
       },
       "sourceDraft": null,
-      "status": "in_review",
+      "status": "published",
       "branch": "content/rewrite-family-cost-guide",
       "pr": 83,
       "updatedAt": "2026-12-02",
       "phase": 3,
       "notes": "From the 2026-11-22 weekly review. Search Console 10-25 to 11-21: 416 impressions at 17.9 and 0 clicks, the most impressions of any page; Tuesday to Sunday it slid from 18.4 (75 impressions, 11-08 to 11-14) to 23.3 (135, 11-15 to 11-21). Queries: 'family session photography prices' 30.0, 'family photography pricing' 24.8, 'family photographer prices' 34.0, 'average price for family photos' 18.0, 'family photography pricing guide' 12.4. US monthly searches (OpenSEO, 2026-11-22): family photo session cost 260, how much do family photos cost 140, family photography pricing 110, family photographer prices 50, family session photography prices 40, family photography pricing guide 10. Mostly a snippet fix: change seoTitle (now 'Family Photography Prices and Costs') to lead with 'Family Photography Pricing' and 'Session Cost' and name Chicago's North Shore and 2026, under 60 characters; start seoDescription with the $300 to $550 range and the 2026 typical range already on the page ($300 to $750). Keep the H1, the price table, every section and every FAQ; add one FAQ 'How much does a family photo session cost near Chicago?' only if no existing FAQ answers it. Set updated to the publish date. Prices only from site.pricing; no travel-fee wording beyond Gabi's exact sentence. Never name or compare other photographers. npm run check:pricing and check:headings must pass.",
       "addedAt": "2026-11-22",
-      "searchVolume": 260
+      "searchVolume": 260,
+      "publishedAt": "2026-12-02"
     },
     {
       "slug": "rewrite-sessions-pricing",
@@ -501,7 +502,10 @@
       "type": "guide",
       "primaryKeyword": "maternity photo locations north shore",
       "sourceDraft": null,
-      "status": "queued",
+      "status": "in_review",
+      "branch": "content/best-maternity-photo-locations-north-shore",
+      "pr": 87,
+      "updatedAt": "2026-12-03",
       "plan": 43,
       "notes": "The plan says a draft exists, but it is not on this Mac. Moved up 2026-12-02 (Omer): Search Console 11-03 to 11-30 shows about 10 North Shore maternity and newborn searches just off page one: /sessions/maternity-photography is at 6.1 for 'north shore outdoor maternity photos', 10 for 'maternity photographer in north shore', 16 to 21 for 'north shore maternity photoshoot', 'north shore outside maternity photographer' and 'maternity photo session in north shore', and the outdoor family locations post is at 3.1 for 'maternity photos outside in north shore'. 'when to take maternity photos' has 1,300 US searches a month. This guide answers where to take maternity photos on the North Shore (use the words 'North Shore' and 'outdoor maternity photos' in the title or H1). Link to /sessions/maternity-photography for booking and do not compete with it for 'maternity photographer' searches. Name only places she has photographed in past tense; others in future tense.",
       "phase": 0,

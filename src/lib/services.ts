@@ -458,6 +458,7 @@ export const services: Record<string, ServicePage> = {
     related: [
       { label: "Maternity Photos: When to Book and What to Wear", href: "/blog/maternity-photos-when-to-book-what-to-wear" },
       { label: "Maternity Photoshoot Cost in Chicago", href: "/blog/maternity-photoshoot-cost-chicago" },
+      { label: "Outdoor Maternity Photo Locations on the North Shore", href: "/blog/best-maternity-photo-locations-north-shore" },
       { label: "Maternity and Newborn Photography", href: "/sessions/maternity-and-newborn-photography" },
       { label: "Newborn Photography", href: "/sessions/newborn-photography" },
       { label: "Maternity Photos in Chicago", href: "/locations/chicago" },
