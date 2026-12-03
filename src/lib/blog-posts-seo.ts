@@ -1129,4 +1129,139 @@ export const seoBlogPosts: BlogPost[] = [
 <p><a href="/contact">Tell me your due date or your baby's age</a>, and which stages matter most to you. I will suggest a simple plan for the year, starting with the session that comes next.</p>
 `,
   },
+  {
+    slug: "best-maternity-photo-locations-north-shore",
+    title: "Where to Take Outdoor Maternity Photos on Chicago's North Shore",
+    excerpt:
+      "The maternity photo locations I suggest on the North Shore: Lake Michigan beaches, quiet gardens, wooded nature centers and your own home, with the light and the comfort notes for each.",
+    date: "2026-12-03",
+    category: "Maternity",
+    image: "/photos/maternity-side-profile-bw.jpg",
+    imageAlt: "Black and white maternity portrait of an expecting mother in profile, one hand on her belly",
+    imagePosition: "center 70%",
+    imagePortrait: true,
+    showsPrices: true,
+    seoTitle: "Outdoor Maternity Photo Locations on Chicago's North Shore",
+    seoDescription:
+      "Maternity photo locations on the North Shore: Gillson Park, Lighthouse Beach, Evanston gardens, Keay Nature Center and home. Best light and permit notes.",
+    faqs: [
+      {
+        question: "Where can I take outdoor maternity photos on the North Shore?",
+        answer:
+          "The lakefront, the gardens and the quiet wooded parks all work well. For the lake, Gillson Park in Wilmette, Lighthouse Beach in Evanston and Rosewood Beach in Highland Park. For gardens, the Shakespeare Garden and the Merrick Rose Garden in Evanston and the Chicago Botanic Garden in Glencoe. For trees and tall grasses, Keay Nature Center in Wilmette and Emily Oaks Nature Center in Skokie.",
+      },
+      {
+        question: "Which North Shore beach is best for maternity photos?",
+        answer:
+          "Gillson Park in Wilmette is the one I suggest first, because the beach, the lawns and the big shade trees are all close together, so there is very little walking. Lighthouse Beach in Evanston adds the Grosse Point Lighthouse behind you, and Rosewood Beach in Highland Park has a boardwalk and beach grass.",
+      },
+      {
+        question: "Do you need a permit for maternity photos at the Chicago Botanic Garden?",
+        answer:
+          "Yes. The Chicago Botanic Garden requires a photography permit, arranged in advance, for posed sessions, and that includes maternity portraits. Some park districts have their own rules for professional photography too, so I check the place you choose before we set a date.",
+      },
+      {
+        question: "What time of day is best for outdoor maternity photos?",
+        answer:
+          "The last hour before sunset is best. The light is low, soft and warm, and it is kind to skin and to flowing fabric. A bright overcast day works at almost any hour, and shaded gardens and wooded paths give us more room on timing than an open beach does.",
+      },
+      {
+        question: "Where can I take maternity photos in winter or on a rainy day?",
+        answer:
+          "At home is my first suggestion. We use the daylight from your brightest window, you stay warm and comfortable, and the nursery can be part of the photos. A conservatory is another indoor option with a permit, and we can always move an outdoor date if the weather turns.",
+      },
+      {
+        question: "How much does an outdoor maternity session cost?",
+        answer:
+          "My sessions are $300 for a 30-minute Mini Session with 10+ edited images, $425 for a 60-minute Classic Session with 25+ images, and $550 for a 90-minute Full Session with 40+ images. Every session includes a private online gallery and full rights to print and share.",
+      },
+    ],
+    content: `
+<p>The best maternity photo locations on the North Shore are the Lake Michigan beaches (Gillson Park in Wilmette, Lighthouse Beach in Evanston, Rosewood Beach in Highland Park), the gardens (the Shakespeare Garden and the Merrick Rose Garden in Evanston, the Chicago Botanic Garden in Glencoe), and the quiet wooded spots like Keay Nature Center in Wilmette and Emily Oaks Nature Center in Skokie. I am Gabi, a photographer in Skokie, and I plan outdoor maternity photos around two things: soft light in the last hour before sunset, and a place that is easy on you in the third trimester. Your own home counts as a location too, and it works in every season.</p>
+
+<img src="/photos/keay-nature-center-wilmette-family-session/16.jpg" alt="A couple walking hand in hand across the grass by the pond at Keay Nature Center in Wilmette, under tall green trees" loading="lazy" />
+
+<h2>How do you choose a maternity photo location?</h2>
+
+<p>Choose the place where you will be comfortable, and then look at the backdrop. A beautiful spot does not help if it takes a long walk to reach or leaves you standing in the sun. When I suggest a location for a maternity session, this is what I look for:</p>
+
+<ul>
+<li><strong>A short walk from the car.</strong> A few minutes, on a path that is easy in the shoes you want to wear.</li>
+<li><strong>Somewhere to sit.</strong> A bench, a low wall, a blanket on the grass. Sitting photos are some of the loveliest ones, and they give you a rest.</li>
+<li><strong>Shade or soft light.</strong> Trees, a hedge or a garden wall, so we are not waiting on the sun.</li>
+<li><strong>Room for a dress to move.</strong> Open sand, a lawn or a wide path, where a long dress can catch a little wind.</li>
+<li><strong>A quiet corner.</strong> Not everyone wants an audience for belly photos, so I look for places with a tucked-away spot.</li>
+</ul>
+
+<p>I have photographed maternity sessions in River North, Skokie and Evanston, outdoors and at home. The places below are the ones I suggest on the North Shore. Where I have photographed a session at a location, I say so. For the others, I tell you what the place offers and we can meet there.</p>
+
+<h2>Lakefront and beach locations for maternity photos</h2>
+
+<h3>Which North Shore beach is best for maternity photos?</h3>
+
+<p>Gillson Park in Wilmette is the one I suggest first. The beach, the lawns and the mature trees sit close together, so we can photograph you by the water and under the trees without much walking, and there is always shade nearby if you need a break. The Wilmette Park District requires a permit for professional photo sessions in its parks, so I sort that out before we set a date. My <a href="/locations/wilmette">Wilmette page</a> has more on sessions there.</p>
+
+<h3>Can we take maternity photos at Lighthouse Beach in Evanston?</h3>
+
+<p>Yes, we can meet at Lighthouse Beach. It sits next to the Grosse Point Lighthouse, so you get sand, beach grass, the lake and the lighthouse in one small area. It is at its best in spring and fall, when the beach is quiet and the light is low. My <a href="/locations/evanston">Evanston page</a> covers the other spots in town.</p>
+
+<h3>What about Rosewood Beach and Glencoe Beach?</h3>
+
+<p>Both are lovely if you live farther north. Rosewood Beach in Highland Park has a boardwalk and beach grass with a long view of the lake, and Glencoe Beach gives you open sand and a wide horizon. On any beach, the wind off Lake Michigan decides the day. A light breeze is a gift for a long dress. A strong one is tiring, so I keep a sheltered garden or park in mind as a second choice. There is more on the Highland Park side on my <a href="/locations/highland-park">Highland Park page</a>.</p>
+
+<p><strong>Best light:</strong> The last hour before sunset. The sun sets behind you on this side of the lake, so the light on the beach turns soft and even as the evening goes on.</p>
+
+<h2>Gardens for maternity photos</h2>
+
+<h3>Which gardens work for maternity photos in Evanston?</h3>
+
+<p>The Shakespeare Garden and the Merrick Rose Garden are my two suggestions. The Shakespeare Garden, on Northwestern's campus, is small and enclosed by hedges, which gives soft, sheltered light and a private feel. The Merrick Rose Garden is in bloom from late spring into fall. Both are compact, so there is very little walking, which is exactly what you want in the third trimester.</p>
+
+<h3>Do you need a permit for maternity photos at the Chicago Botanic Garden?</h3>
+
+<p>Yes. The Chicago Botanic Garden in Glencoe requires a photography permit, arranged in advance, for posed sessions, and maternity portraits are part of that. You can read the garden's <a href="https://www.chicagobotanic.org/photography">photography guidelines</a> for the details. If the garden is the place you have your heart set on, we plan the permit together before the day. If you would rather skip it, the Evanston gardens give a similar feel.</p>
+
+<p><strong>Best light:</strong> Late afternoon into the last hour before sunset. Hedges and garden walls give open shade earlier in the day, so gardens are more forgiving on timing than a beach.</p>
+
+<h2>Woods, prairie and quiet parks</h2>
+
+<h3>Where can we take maternity photos away from the crowds?</h3>
+
+<p>Keay Nature Center in Wilmette is the quiet one. I photographed a family session there, and it has a pond, a wooden bridge, tall grasses and big old trees, all within a short walk of each other. It is a calm, tucked-away place, and there are benches along the way. You can see how it photographs in the <a href="/gallery/family/keay-nature-center-wilmette-family-session">Keay Nature Center family session</a>.</p>
+
+<p>In Skokie, we can meet at Emily Oaks Nature Center, which has paths through prairie grasses and mature trees around a pond. In Evanston, Ladd Arboretum runs along the North Shore Channel, with a tree-lined path that feels tucked away. In all three, the trees soften the light well before sunset.</p>
+
+<p>For more outdoor spots across the North Shore, including Fort Sheridan and the Winnetka lakefront, see my guide to <a href="/blog/outdoor-family-photo-locations-north-shore-chicago">outdoor family photo locations on Chicago's North Shore</a>. Most of them suit a maternity session just as well.</p>
+
+<h2>Maternity photos at home</h2>
+
+<h3>Is home a good location for maternity photos?</h3>
+
+<p>Yes, and for many parents it is the best one. At home there is no walking, no wind and no weather. We work with the daylight from your brightest window, you can change outfits in your own room, and the nursery you are getting ready becomes part of the story. If you are planning newborn photos too, the same window ties the two galleries together.</p>
+
+<img src="/photos/maternity-side-profile-bw.jpg" alt="Black and white maternity portrait of an expecting mother in profile, one hand on her belly" loading="lazy" />
+
+<h3>Where can I take maternity photos in winter or on a rainy day?</h3>
+
+<p>At home is my first suggestion from late fall through early spring, when the evenings are short and it is cold by the lake. If you want greenery in the colder months, a conservatory is the other option. I photographed an engagement session at the <a href="/gallery/milestone/garfield-park-conservatory-engagement">Garfield Park Conservatory</a> in Chicago, where the light under the glass is soft in any weather. It requires a photography permit for portrait sessions, so we plan that ahead.</p>
+
+<h2>Timing and planning your outdoor maternity photos</h2>
+
+<h3>What time of day is best for outdoor maternity photos?</h3>
+
+<p>The last hour before sunset is best. The light is low and warm, nobody squints, and a flowing dress looks its best. A bright overcast day works at almost any hour. In the woods and the gardens, the shade lets us start a little earlier, which helps if evenings are when you are most tired.</p>
+
+<h3>When in pregnancy should we plan the session?</h3>
+
+<p>Between 28 and 34 weeks suits most parents. You are clearly showing and still comfortable walking a short way and sitting on the grass. If you want a particular season outdoors, reach out early so we can match your weeks to the weather. My guide on <a href="/blog/maternity-photos-when-to-book-what-to-wear">when to take maternity photos and what to wear</a> goes through the timing and the outfits.</p>
+
+<h3>How much does an outdoor maternity session cost?</h3>
+
+<p>My sessions are $300 for a 30-minute Mini Session with 10+ edited images, $425 for a 60-minute Classic Session with 25+ images, and $550 for a 90-minute Full Session with 40+ images. Every session includes a private online gallery with full rights to print and share. The details are on the <a href="/sessions">sessions and pricing page</a>.</p>
+
+<h2>Not sure which location fits you?</h2>
+
+<p>Tell me your due date, your town and whether you picture water, flowers, trees or your own living room. I will suggest a place and a time of day that fit how you are feeling. You can read how my sessions work on the <a href="/sessions/maternity-photography">maternity photography page</a>, or <a href="/contact">get in touch</a> and we will plan it together.</p>
+`,
+  },
 ];

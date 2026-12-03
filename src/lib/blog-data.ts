@@ -384,6 +384,8 @@ export const blogPosts: BlogPost[] = [
 
 <p><strong>In-home sessions</strong> have their own magic. Your nursery, your bedroom, the cozy spaces where you've been nesting. These photos feel intimate and personal in a way that outdoor sessions can't replicate. Plus, you don't have to drive anywhere at 34 weeks, which is a real perk.</p>
 
+<p>If you are leaning toward outdoors, my guide to <a href="/blog/best-maternity-photo-locations-north-shore">outdoor maternity photo locations on the North Shore</a> goes through the beaches, gardens and quiet parks I suggest.</p>
+
 <h2>What Should I Wear?</h2>
 
 <p>This is probably the most common question for maternity sessions. Here's what works:</p>
@@ -548,7 +550,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>How I Help You Choose the Right One</h2>
 
-<p>Here's the part I want you to hear most clearly: you don't have to figure this out alone. When we plan your session, I take into account your kids' ages and nap schedules, the vibe you're going for, the season, and even what you plan to wear, and then I match you with the location that will make all of it sing. A toddler-heavy summer shoot calls for something different than a sentimental fall maternity session, and that's exactly the kind of thing I love sorting out together. If you're still deciding on outfits, my guide on <a href="/blog/what-to-wear-family-photo-session">what to wear for family photos</a> pairs perfectly with picking your spot.</p>
+<p>Here's the part I want you to hear most clearly: you don't have to figure this out alone. When we plan your session, I take into account your kids' ages and nap schedules, the vibe you're going for, the season, and even what you plan to wear, and then I match you with the location that will make all of it sing. A toddler-heavy summer shoot calls for something different than a sentimental fall maternity session, and that's exactly the kind of thing I love sorting out together. If you are expecting, I wrote a separate guide to <a href="/blog/best-maternity-photo-locations-north-shore">outdoor maternity photo locations on the North Shore</a>. If you're still deciding on outfits, my guide on <a href="/blog/what-to-wear-family-photo-session">what to wear for family photos</a> pairs perfectly with picking your spot.</p>
 
 <p>Across all of these North Shore locations, Glencoe, Highland Park, Winnetka, Wilmette, Evanston, and right here in Skokie, my goal is the same: to find the place where your family feels most relaxed and most <em>yourselves</em>, because that's always where the best images happen.</p>
 
