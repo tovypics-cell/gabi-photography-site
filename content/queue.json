@@ -482,6 +482,47 @@
       "searchVolume": 390
     },
     {
+      "slug": "rewrite-maternity-when-to-book",
+      "type": "rewrite",
+      "primaryKeyword": "when to take maternity photos",
+      "target": {
+        "url": "/blog/maternity-photos-when-to-book-what-to-wear",
+        "file": "src/lib/blog-data.ts"
+      },
+      "sourceDraft": null,
+      "status": "queued",
+      "pr": null,
+      "notes": "Blog post in blog-data.ts. First paragraph answers directly (28 to 34 weeks). Add H3s for 'When to take maternity photos', 'What is the best week for maternity photos', 'What to wear for maternity photos'. Add faqs. Keep Gabi's paragraphs. Moved up 2026-12-02 (Omer): Search Console 11-03 to 11-30 shows about 10 North Shore maternity and newborn searches just off page one: /sessions/maternity-photography is at 6.1 for 'north shore outdoor maternity photos', 10 for 'maternity photographer in north shore', 16 to 21 for 'north shore maternity photoshoot', 'north shore outside maternity photographer' and 'maternity photo session in north shore', and the outdoor family locations post is at 3.1 for 'maternity photos outside in north shore'. 'when to take maternity photos' has 1,300 US searches a month.",
+      "phase": 0,
+      "searchVolume": 1300
+    },
+    {
+      "slug": "best-maternity-photo-locations-north-shore",
+      "type": "guide",
+      "primaryKeyword": "maternity photo locations north shore",
+      "sourceDraft": null,
+      "status": "queued",
+      "plan": 43,
+      "notes": "The plan says a draft exists, but it is not on this Mac. Moved up 2026-12-02 (Omer): Search Console 11-03 to 11-30 shows about 10 North Shore maternity and newborn searches just off page one: /sessions/maternity-photography is at 6.1 for 'north shore outdoor maternity photos', 10 for 'maternity photographer in north shore', 16 to 21 for 'north shore maternity photoshoot', 'north shore outside maternity photographer' and 'maternity photo session in north shore', and the outdoor family locations post is at 3.1 for 'maternity photos outside in north shore'. 'when to take maternity photos' has 1,300 US searches a month. This guide answers where to take maternity photos on the North Shore (use the words 'North Shore' and 'outdoor maternity photos' in the title or H1). Link to /sessions/maternity-photography for booking and do not compete with it for 'maternity photographer' searches. Name only places she has photographed in past tense; others in future tense.",
+      "phase": 0,
+      "searchVolume": null
+    },
+    {
+      "slug": "rewrite-mini-sessions",
+      "type": "rewrite",
+      "status": "queued",
+      "phase": 4,
+      "primaryKeyword": "mini sessions skokie",
+      "target": {
+        "file": "src/lib/services.ts",
+        "url": "/sessions/mini-sessions"
+      },
+      "sourceDraft": null,
+      "notes": "Released 2026-12-02 by Omer without Gabi's dates. Gabi has not given mini session dates, so add NO dates, months, locations or event details, and never invent any. From the 2026-11-15 weekly review: 58 impressions at 7.9 and 14 clicks in 28 days to 11-12 (24% CTR, the best on the site), so keep the title, H1, all 5 FAQs and every existing sentence. Add only one FAQ, 'When are your next mini sessions?', answered without dates: mini session dates are set by Gabi and the way to get them is to ask through the contact page (link /contact); mention that Christmas mini sessions have their own page (link /sessions/christmas-mini-sessions). Edit only the 'mini-sessions' entry. When Gabi gives real dates, a later item adds them.",
+      "addedAt": "2026-11-15",
+      "searchVolume": null
+    },
+    {
       "slug": "rewrite-homepage",
       "type": "rewrite",
       "status": "queued",
@@ -570,16 +611,6 @@
       "searchVolume": null
     },
     {
-      "slug": "bar-mitzvah-photographer-cost",
-      "type": "cost",
-      "primaryKeyword": "how much does a bar mitzvah photographer cost",
-      "sourceDraft": null,
-      "status": "queued",
-      "plan": 20,
-      "phase": 2,
-      "searchVolume": 10
-    },
-    {
       "slug": "rewrite-location-northbrook",
       "type": "rewrite",
       "status": "queued",
@@ -593,32 +624,6 @@
       "notes": "Search Console 2026-09-29 to 10-27: the homepage is about #8 for 'newborn photographer northbrook' and this page about #20. No gallery was shot in Northbrook; the nearest real ones are in Skokie and Wilmette. Follow 'Rewriting a town page' in the writer prompt. 2026-11-15 weekly review: Northbrook was the fourth most visited page on Vercel (8 visitors in 7 days) with no Search Console clicks; 'family photographer northbrook' sits at about 16 on this page. The page already out-writes the local pack winner on text, so the gap is proof and newborn coverage: lead 'proof' with the closest real session to Northbrook (none is shot in Northbrook or Glenview; Wilmette's Keay Nature Center family is the nearest), label it by where it was shot, and give newborn and maternity their own `sections` headings ('Newborn photos in Northbrook', 'Maternity photos in Northbrook'). Do not reuse Evanston's proof order. ChatGPT search test 2026-11-29 (clean runs, gpt-6-2-thinking, ~/tovy-seo/chatgpt-queries/PLAN-2026-11-29.md): for 'family photographer Northbrook'; 'newborn photographer Northbrook IL' (4 runs) ChatGPT returned this town page in 4 of 4 runs and named Tovy in 0; it named Helga Photo & Video (4), Jenny May Stringer Photography (3), Kristin Milito Photography (2), Vanessa E Photography (2) instead. ChatGPT's own searches add 'North Shore' (59% of runs) and 'pricing' (25%) to the town and session words. Keep the title pattern. In the first paragraph name Northbrook, 'Chicago's North Shore' and the starting session price, taken from site.pricing (never a typed number), and link /sessions for the full prices.",
       "addedAt": "2026-10-30",
       "searchVolume": null
-    },
-    {
-      "slug": "rewrite-mini-sessions",
-      "type": "rewrite",
-      "status": "hold",
-      "phase": 4,
-      "primaryKeyword": "mini sessions skokie",
-      "target": {
-        "file": "src/lib/services.ts",
-        "url": "/sessions/mini-sessions"
-      },
-      "sourceDraft": null,
-      "notes": "HOLD until Gabi gives real winter and spring mini dates and locations; then set status to queued. From the 2026-11-15 weekly review: 58 impressions at 7.9 and 14 clicks in 28 days to 11-12 (24% CTR, the best on the site), so keep the title, H1, all 5 FAQs and every existing sentence. Add only: her real upcoming mini dates and locations (exactly as she gives them, never invented), and one FAQ 'When are your next mini sessions?' answered from those dates. Edit only the 'mini-sessions' entry.",
-      "addedAt": "2026-11-15",
-      "searchVolume": null
-    },
-    {
-      "slug": "bat-mitzvah-photoshoot-guide",
-      "type": "guide",
-      "primaryKeyword": "bat mitzvah photoshoot",
-      "sourceDraft": null,
-      "status": "queued",
-      "pr": null,
-      "phase": 2,
-      "notes": "Pre-event portrait session for a Bat Mitzvah girl and family: timing, outfits, locations, what to bring. Future tense for Bat Mitzvah specifically; the Bar Mitzvah gallery is the closest proof and may be linked as such.",
-      "searchVolume": 20
     },
     {
       "slug": "rewrite-location-skokie",
@@ -703,32 +708,6 @@
       "searchVolume": null
     },
     {
-      "slug": "rewrite-maternity-when-to-book",
-      "type": "rewrite",
-      "primaryKeyword": "when to take maternity photos",
-      "target": {
-        "url": "/blog/maternity-photos-when-to-book-what-to-wear",
-        "file": "src/lib/blog-data.ts"
-      },
-      "sourceDraft": null,
-      "status": "queued",
-      "pr": null,
-      "notes": "Blog post in blog-data.ts. First paragraph answers directly (28 to 34 weeks). Add H3s for 'When to take maternity photos', 'What is the best week for maternity photos', 'What to wear for maternity photos'. Add faqs. Keep Gabi's paragraphs.",
-      "phase": 0,
-      "searchVolume": 1300
-    },
-    {
-      "slug": "best-maternity-photo-locations-north-shore",
-      "type": "guide",
-      "primaryKeyword": "maternity photo locations north shore",
-      "sourceDraft": null,
-      "status": "queued",
-      "plan": 43,
-      "notes": "The plan says a draft exists, but it is not on this Mac.",
-      "phase": 0,
-      "searchVolume": null
-    },
-    {
       "slug": "rewrite-location-niles",
       "type": "rewrite",
       "status": "queued",
@@ -803,6 +782,28 @@
       "plan": 33,
       "phase": 5,
       "searchVolume": 70
+    },
+    {
+      "slug": "bar-mitzvah-photographer-cost",
+      "type": "cost",
+      "primaryKeyword": "how much does a bar mitzvah photographer cost",
+      "sourceDraft": null,
+      "status": "queued",
+      "plan": 20,
+      "phase": 2,
+      "searchVolume": 10,
+      "notes": "Moved down 2026-12-02 (Omer): about 10 US searches a month; the queue gives the time to pages with more demand first."
+    },
+    {
+      "slug": "bat-mitzvah-photoshoot-guide",
+      "type": "guide",
+      "primaryKeyword": "bat mitzvah photoshoot",
+      "sourceDraft": null,
+      "status": "queued",
+      "pr": null,
+      "phase": 2,
+      "notes": "Pre-event portrait session for a Bat Mitzvah girl and family: timing, outfits, locations, what to bring. Future tense for Bat Mitzvah specifically; the Bar Mitzvah gallery is the closest proof and may be linked as such. Moved down 2026-12-02 (Omer): about 20 US searches a month; the queue gives the time to pages with more demand first.",
+      "searchVolume": 20
     },
     {
       "slug": "newborn-photos-with-siblings",
