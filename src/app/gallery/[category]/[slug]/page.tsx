@@ -43,7 +43,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!shoot) return {};
 
   const title = pageTitle(shoot.title);
-  const description = trimDescription(shoot.description);
+  const description = trimDescription(shoot.seoDescription ?? shoot.description);
 
   return {
     title,

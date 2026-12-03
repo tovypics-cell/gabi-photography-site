@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
-import PlaceholderImage from "@/components/PlaceholderImage";
+import Image from "next/image";
 import ScrollReveal from "@/components/ScrollReveal";
 import StickyBookingBar from "@/components/StickyBookingBar";
 import { services } from "@/lib/services";
@@ -117,12 +117,17 @@ export default function EngagementPhotographyPage() {
         style={{ backgroundColor: "#E8D5CE" }}
       >
         <div className="mx-auto max-w-6xl grid gap-10 md:grid-cols-2 items-center">
-          {/* IMAGE 1: Hero engagement photo */}
-          <PlaceholderImage
-            alt="engagement photography Chicago North Shore, joyful couple during outdoor engagement session"
-            className="aspect-[4/5] w-full"
-            label="Image 1: Hero engagement photo"
-          />
+          <div className="relative aspect-[4/5] w-full overflow-hidden">
+            <Image
+              src="/photos/garfield-park-conservatory-engagement/06.jpg"
+              alt="Chicago engagement photographer, couple dancing beneath the vines at Garfield Park Conservatory"
+              fill
+              className="object-cover"
+              sizes="(max-width: 768px) 100vw, 50vw"
+              priority
+              quality={85}
+            />
+          </div>
           <div className="text-center md:text-left">
             <p className="mb-4 text-sm font-medium uppercase tracking-[0.25em] text-charcoal/50">
               Chicago North Shore &amp; Beyond
@@ -197,12 +202,16 @@ export default function EngagementPhotographyPage() {
             </div>
           </ScrollReveal>
           <ScrollReveal animation="fade-left" delay={150}>
-            {/* IMAGE 2: Couple laughing together, outdoor location, natural light */}
-            <PlaceholderImage
-              alt="engagement photography session North Shore Chicago, couple laughing together at park"
-              className="aspect-[4/5] w-full"
-              label="Image 2: Couple laughing outdoors"
+            <div className="relative aspect-[4/5] w-full overflow-hidden">
+            <Image
+              src="/photos/garfield-park-conservatory-engagement/13.jpg"
+              alt="Engagement photos in Chicago, couple laughing with the ring visible among the greenery at Garfield Park Conservatory"
+              fill
+              className="object-cover"
+              sizes="(max-width: 768px) 100vw, 50vw"
+              quality={85}
             />
+          </div>
           </ScrollReveal>
         </div>
       </section>
@@ -307,12 +316,16 @@ export default function EngagementPhotographyPage() {
       <section className="px-6 py-20 md:py-28 lg:px-8">
         <div className="mx-auto max-w-6xl grid gap-12 md:grid-cols-2 items-center">
           <ScrollReveal animation="fade-right">
-            {/* IMAGE 3: Couple at outdoor location, ring detail or walking together */}
-            <PlaceholderImage
-              alt="engagement photographer Evanston, couple walking hand in hand at golden hour"
-              className="aspect-[4/5] w-full"
-              label="Image 3: Couple walking or ring detail"
+            <div className="relative aspect-[4/5] w-full overflow-hidden">
+            <Image
+              src="/photos/garfield-park-conservatory-engagement/05.jpg"
+              alt="Engaged couple walking through the greenhouse paths during a Garfield Park Conservatory engagement session"
+              fill
+              className="object-cover"
+              sizes="(max-width: 768px) 100vw, 50vw"
+              quality={85}
             />
+          </div>
           </ScrollReveal>
           <ScrollReveal animation="fade-left" delay={150}>
             <div>
