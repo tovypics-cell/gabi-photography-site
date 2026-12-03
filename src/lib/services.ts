@@ -313,9 +313,9 @@ export const services: Record<string, ServicePage> = {
   "maternity-photography": {
     slug: "maternity-photography",
     shortName: "Maternity Sessions",
-    title: "Maternity Photographer for Chicago and the North Shore",
+    title: "Skokie Maternity Photographer, Chicago and the North Shore",
     description:
-      "Maternity and pregnancy photographer for Chicago and the North Shore. Natural light sessions at home or outdoors, partner and kids welcome. From $300.",
+      "Skokie maternity and pregnancy photographer serving Chicago and the North Shore. Natural light, at home or outdoors, partner and kids welcome. From $300.",
     eyebrow: "Chicago, Skokie and the North Shore",
     h1: "Maternity Photographer for Chicago and the North Shore",
     tagline: "The waiting, the wonder, and the two of you before you become three.",
