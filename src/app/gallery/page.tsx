@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import { getAllShoots, categories } from "@/lib/gallery-data";
@@ -6,7 +7,7 @@ import ScrollReveal from "@/components/ScrollReveal";
 import { ogImages } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Photo Gallery, Family, Newborn and Milestones",
+  title: pageTitle("Photo Gallery, Family, Newborn and Milestones"),
   description:
     "Browse family, newborn, milestone and event photography sessions by Tovy Photography in Skokie, IL and Chicago's North Shore.",
   alternates: {
@@ -17,7 +18,10 @@ export const metadata: Metadata = {
     description:
       "Explore our portfolio of family, newborn, milestone, and event photography sessions.",
     url: "https://tovyphotography.com/gallery",
-    images: ogImages(),
+    images: ogImages(
+      "/photos/keay-nature-center-wilmette-family-session/cover-family.jpg",
+      "Family of four at Keay Nature Center in Wilmette, photographed by Gabi Tovy",
+    ),
   },
 };
 

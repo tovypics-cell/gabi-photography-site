@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { getLocation, locationPages, locationSlugs } from "@/lib/locations";
 import { services } from "@/lib/services";
 import { getShootBySlug } from "@/lib/gallery-data";
+import { heroImages, defaultHero } from "@/lib/location-heroes";
 import {
   site,
   localBusinessJsonLd,
@@ -17,15 +19,6 @@ interface Props {
   params: Promise<{ location: string }>;
 }
 
-const heroImages: Record<string, string> = {
-  skokie: "/photos/glickman-family/05-family-walking-plaza.jpg",
-  evanston: "/photos/family-walking-playful.jpg",
-  lincolnwood: "/photos/kids-kiss-couch.jpg",
-  wilmette: "/photos/family-plaza-swinging.jpg",
-  "west-rogers-park": "/photos/west-rogers-park-9-month-family/cover-home.jpg",
-};
-const defaultHero = "/photos/hero-family-baby-smile.jpg";
-
 export function generateStaticParams() {
   return locationSlugs.map((location) => ({ location }));
 }
@@ -36,7 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!data) return {};
   const url = `${site.url}/locations/${location}`;
   return {
-    title: data.title,
+    title: pageTitle(data.title),
     description: data.description,
     alternates: { canonical: url },
     openGraph: {

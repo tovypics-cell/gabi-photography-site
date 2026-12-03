@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -8,7 +9,7 @@ import { locationPages } from "@/lib/locations";
 import { site, breadcrumbJsonLd, serviceJsonLd as buildServiceJsonLd, ogImages } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Skokie Family Photographer, North Shore",
+  title: pageTitle("Skokie Family Photographer, North Shore"),
   description:
     "Lifestyle family photography in Skokie, Evanston and Chicago's North Shore. Outdoor sessions and in-home family photoshoots in natural light, from $300.",
   alternates: {

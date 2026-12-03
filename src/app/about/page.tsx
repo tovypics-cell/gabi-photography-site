@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import ScrollReveal from "@/components/ScrollReveal";
 import { site, personId, businessRef, ogImages } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "About Gabi Tovy, Skokie Family Photographer",
+  title: pageTitle("About Gabi Tovy, Skokie Family Photographer"),
   description:
     "Meet Gabi Tovy, the Skokie family photographer behind Tovy Photography. Natural light family and newborn sessions across the North Shore, from $300.",
   alternates: {

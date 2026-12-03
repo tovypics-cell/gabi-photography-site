@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import ScrollReveal from "@/components/ScrollReveal";
 import { site, serviceJsonLd, ogImages, formatLongDate } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Sessions and Pricing in Skokie",
+  title: pageTitle("Sessions and Pricing in Skokie"),
   description:
     "Family, newborn, maternity, milestone and event photography from $300, plus headshots on request. Sessions in Skokie and the North Shore.",
   alternates: {
@@ -400,8 +401,10 @@ export default function SessionsPage() {
                 { href: "/sessions/maternity-photography", label: "Maternity Sessions" },
                 { href: "/sessions/milestone-photography", label: "Milestone Sessions" },
                 { href: "/sessions/mini-sessions", label: "Mini Sessions" },
+                { href: "/sessions/christmas-mini-sessions", label: "Christmas Mini Sessions" },
                 { href: "/sessions/birthday-party-photography", label: "Birthday Parties" },
                 { href: "/sessions/first-birthday-photography", label: "First Birthdays" },
+                { href: "/sessions/cake-smash-photography", label: "Cake Smash Sessions" },
                 { href: "/sessions/bar-mitzvah-photography", label: "Bar and Bat Mitzvahs" },
                 { href: "/sessions/proposal-photography", label: "Proposal Photography" },
                 { href: "/sessions/extended-family-photography", label: "Extended Family Sessions" },

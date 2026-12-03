@@ -20,6 +20,7 @@ export interface ServicePage {
   why: { heading: string; items: { title: string; body: string }[] };
   pricing: { heading: string; text: string };
   faqs: Faq[];
+  faqHeading?: string; // optional FAQ section heading; defaults to "Common questions about <h1>"
   proof: ProofItem[];
   related: { label: string; href: string }[];
   cta: { heading: string; text: string; button: string };
@@ -312,11 +313,11 @@ export const services: Record<string, ServicePage> = {
   "maternity-photography": {
     slug: "maternity-photography",
     shortName: "Maternity Sessions",
-    title: "Skokie Maternity Photographer, North Shore",
+    title: "Maternity Photographer for Chicago and the North Shore",
     description:
-      "Natural light maternity photography in Skokie, Evanston, Wilmette and Chicago's North Shore. In-home or outdoor, partner and kids welcome. From $300.",
-    eyebrow: "Skokie and Chicago North Shore",
-    h1: "Maternity Photography",
+      "Maternity and pregnancy photographer for Chicago and the North Shore. Natural light sessions at home or outdoors, partner and kids welcome. From $300.",
+    eyebrow: "Chicago, Skokie and the North Shore",
+    h1: "Maternity Photographer for Chicago and the North Shore",
     tagline: "The waiting, the wonder, and the two of you before you become three.",
     heroImage: "/photos/family-bed-portrait.jpg",
     heroAlt: "Parents with their newborn and two young children on a bed during a relaxed in-home session",
@@ -329,11 +330,25 @@ export const services: Record<string, ServicePage> = {
     cardBlurb: "Relaxed maternity photos at home or outdoors around {town}, with your partner and kids if you like.",
     intro: [
       {
+        heading: "Looking for a maternity photographer in Chicago?",
+        paragraphs: [
+          "I am Gabi Tovy of Tovy Photography, a maternity photographer for Chicago and the North Shore based in Skokie, and I offer relaxed, natural light pregnancy sessions at your home or outdoors, with your partner and kids welcome. Sessions run from $300 for 30 minutes and 10+ edited images to $550 for 90 minutes and 40+ images, delivered in a private online gallery with full print rights.",
+          "I have photographed maternity sessions in River North, Skokie and Evanston. Wherever you live in the city or on the North Shore, we will choose the setting together, and if you would like newborn photos that match, you can plan both sessions with me at once.",
+        ],
+      },
+      {
         heading: "What a maternity session feels like",
         paragraphs: [
           "A maternity session with me is not a studio production. It is an hour of slowing down. We walk, we sit, your partner rests a hand on your belly, your toddler climbs into your lap, and I photograph the way you already are with each other.",
           "I photograph maternity sessions outdoors at golden hour in parks around Skokie, Evanston, Wilmette and the North Shore, and at home for parents who want something quieter and more personal. Both work beautifully. The choice usually comes down to how you feel and what you want to remember.",
           "These photos become the first chapter of your baby's story. Many families pair a maternity session with a newborn session a few months later so the two galleries belong together.",
+        ],
+      },
+      {
+        heading: "Where can we take pregnancy photos in Chicago and the North Shore?",
+        paragraphs: [
+          "Pregnancy photos can be taken at your home, in a park near you, or in a garden, and I come to you in Chicago and across the North Shore. At home, we work with daylight from your brightest window, you stay comfortable, and the nursery can be part of the story. It works in every season.",
+          "Outdoors, we can meet at a park close to your home or along the lakefront in the last hour before sunset, when the light is soft and warm. Some parks and gardens have their own rules for professional photography, so we will check the spot you love before the session.",
         ],
       },
       {
@@ -411,7 +426,18 @@ export const services: Record<string, ServicePage> = {
         answer:
           "Throughout Skokie, Evanston, Wilmette, Lincolnwood, Glenview, Northbrook and the North Shore, outdoors or in your home.",
       },
+      {
+        question: "Do you photograph pregnancy and maternity sessions in Chicago?",
+        answer:
+          "Yes. I am based in Skokie and offer maternity sessions in Chicago and across the North Shore, at your home or outdoors in natural light. Sessions run from $300 to $550 depending on the package.",
+      },
+      {
+        question: "How do I find a maternity photographer near me?",
+        answer:
+          "Look for a photographer who comes to you, so the session happens at your home or a park you already love. If you live in Chicago or on the North Shore, tell me your neighborhood or town and your due date, and I will suggest a setting and a time of day.",
+      },
     ],
+    faqHeading: "Common questions about maternity and pregnancy photos in Chicago",
     proof: [
       {
         title: "In-home newborn session in Skokie",
@@ -431,7 +457,10 @@ export const services: Record<string, ServicePage> = {
     ],
     related: [
       { label: "Maternity Photos: When to Book and What to Wear", href: "/blog/maternity-photos-when-to-book-what-to-wear" },
+      { label: "Maternity Photoshoot Cost in Chicago", href: "/blog/maternity-photoshoot-cost-chicago" },
+      { label: "Maternity and Newborn Photography", href: "/sessions/maternity-and-newborn-photography" },
       { label: "Newborn Photography", href: "/sessions/newborn-photography" },
+      { label: "Maternity Photos in Chicago", href: "/locations/chicago" },
       { label: "Sessions and Pricing", href: "/sessions" },
     ],
     cta: {
@@ -553,7 +582,9 @@ export const services: Record<string, ServicePage> = {
       { label: "View the Milestone Gallery", href: "/gallery/milestone" },
       { label: "Birthday Party Photography", href: "/sessions/birthday-party-photography" },
       { label: "First Birthday Photoshoot", href: "/sessions/first-birthday-photography" },
+      { label: "Cake Smash Photography", href: "/sessions/cake-smash-photography" },
       { label: "What Is an Upsherin?", href: "/blog/what-is-an-upsherin" },
+      { label: "Baby's First Year Photo Plan", href: "/blog/babys-first-year-photo-plan" },
       { label: "Newborn Photography", href: "/sessions/newborn-photography" },
       { label: "Engagement Photography", href: "/sessions/engagement-photography" },
       { label: "Sessions and Pricing", href: "/sessions" },
@@ -796,6 +827,7 @@ export const services: Record<string, ServicePage> = {
     related: [
       { label: "Family Photography", href: "/sessions/family-photography" },
       { label: "Best Family Photo Locations in Skokie", href: "/blog/best-family-photo-locations-skokie-north-shore" },
+      { label: "Christmas Mini Sessions", href: "/sessions/christmas-mini-sessions" },
       { label: "Planning Christmas Family Photos", href: "/blog/christmas-holiday-family-photos" },
       { label: "Planning a Hanukkah Photoshoot", href: "/blog/hanukkah-family-photoshoot" },
       { label: "Sessions and Pricing", href: "/sessions" },
@@ -936,26 +968,41 @@ export const services: Record<string, ServicePage> = {
     shortName: "Proposal Photography",
     title: "Chicago Proposal Photographer, North Shore",
     description:
-      "Surprise proposal photographer in Chicago and the North Shore. Hidden and ready at the spot you choose, then a short portrait session after the yes. From $300.",
+      "Proposal photographer for Chicago and the North Shore. I stay hidden at the spot you choose, then photograph relaxed portraits after the yes. From $300.",
     eyebrow: "Chicago and the North Shore",
     h1: "Proposal Photography",
     tagline: "The question, the answer, and the first minute of forever.",
     heroImage: "/photos/hero-engagement-lift.jpg",
-    heroAlt: "Chicago proposal photographer, couple celebrating after a surprise proposal in natural light",
+    heroAlt: "Engaged couple embracing under hanging flower baskets at the Garfield Park Conservatory in Chicago",
     cardBlurb: "Surprise proposal coverage in Chicago or near {town}, hidden until the yes, with portraits right after.",
     intro: [
       {
-        heading: "How a surprise proposal session works",
+        heading: "Looking for a proposal photographer in Chicago?",
+        paragraphs: [
+          "I am Gabi Tovy of Tovy Photography, a proposal photographer for Chicago and the North Shore based in Skokie: I stay out of sight at the spot you choose, photograph the question and the answer, then step out for relaxed portraits of the two of you. Proposal coverage uses my standard packages, from $300 for 30 minutes and 10+ edited images to $550 for 90 minutes and 40+ images, delivered in a private online gallery with full print rights.",
+        ],
+      },
+      {
+        heading: "How does a surprise proposal photo session work?",
         paragraphs: [
           "You tell me the spot, the plan and the timing. I arrive early, blend in with a long lens from a distance, and photograph the walk up, the kneel, the reaction and the first hug without anyone knowing I am there. Once the answer is yes, I step out, say congratulations, and we spend twenty or thirty minutes on relaxed portraits while you are both still glowing.",
-          "I photograph proposals throughout Chicago and the North Shore: the lakefront in Evanston and Wilmette, the Chicago Riverwalk and skyline spots, the Garfield Park Conservatory, quiet park corners in Skokie and Glenview, and the places that already mean something to the two of you.",
+          "I can photograph your proposal anywhere in Chicago and on the North Shore: the lakefront in Evanston and Wilmette, the Chicago Riverwalk and skyline spots, the Garfield Park Conservatory, quiet park corners in Skokie and Glenview, and the places that already mean something to the two of you.",
           "Proposal coverage uses the same packages as an engagement session, starting at $300, and every package includes edited images in a private gallery with full print rights.",
         ],
       },
       {
-        heading: "Choosing where to propose",
+        heading: "What time of day is best for a proposal?",
+        paragraphs: [
+          "The last hour before sunset is the best time for an outdoor proposal, because the light is soft and warm on both of your faces and the lake and the skyline start to glow. Sunset comes early in a Chicago winter, so a December proposal often happens in the late afternoon, which is easier to explain to your partner anyway.",
+          "Early morning is the other good choice. The light is gentle, the Riverwalk and the lakefront are quiet, and there are fewer people walking through the moment. Midday sun is the hardest light for faces, so if the plan has to happen at noon, an indoor spot like a conservatory is the better choice.",
+        ],
+      },
+      {
+        heading: "Where to propose in Chicago and the North Shore",
         paragraphs: [
           "The best proposal spots have three things: a clear place for you to stand, somewhere natural for me to be, and good light at the time you plan to arrive. A bench under a tree, the end of a pier, a garden path with a bend in it. Wide open lawns and crowded plazas make hiding harder and the photos busier.",
+          "In the city, the Alfred Caldwell Lily Pool in Lincoln Park is a quiet stone and water garden that is open in the warmer months, and the Lincoln Park Conservancy takes permit bookings there for proposals and photography. The Chicago Riverwalk gives you the river and the skyline, with railings and stairs that make easy places for me to wait. For a cold or rainy day, the Garfield Park Conservatory and the Lincoln Park Conservatory keep the greenery indoors. I photographed an engagement session at the Garfield Park Conservatory, so I know how its glass houses fill a photo with soft, green light.",
+          "On the North Shore, we can meet on the lakefront near the Grosse Point Lighthouse in Evanston, along the beach paths at Gillson Park in Wilmette, or in the gardens of the Chicago Botanic Garden in Glencoe, which requires a photography permit for posed sessions.",
           "If you want ideas, I keep a short list of favorite spots on the North Shore and in the city, and I will scout the exact location before the day.",
         ],
       },
@@ -998,13 +1045,14 @@ export const services: Record<string, ServicePage> = {
     },
     pricing: {
       heading: "Proposal photography pricing",
-      text: `Proposal coverage uses the standard packages: $300 for a 30-minute mini, $425 for a 60-minute Classic, which is the usual choice because it covers the wait, the moment and the portraits, and $550 for a 90-minute Full session with a second location. ${pricingNote}`,
+      text: `Proposal coverage uses the standard packages: $300 for a 30-minute mini, $425 for a 60-minute Classic, which is the usual choice because it covers the wait, the moment and the portraits, and $550 for a 90-minute Full session with location scouting. A proposal that moves between more than one spot is a Tailored session, priced for your plan. ${pricingNote}`,
     },
+    faqHeading: "Common questions about proposal photography in Chicago",
     faqs: [
       {
         question: "How much does a proposal photographer cost in Chicago?",
         answer:
-          "My proposal coverage runs from $300 to $550 with edited images and print rights included. Published Chicago guides put standalone engagement and proposal sessions with an experienced photographer at roughly $450 to $1,200, so a natural light session with me is on the affordable end.",
+          "My proposal coverage runs from $300 to $550, with edited images in a private online gallery and full print rights included. The $300 Mini is 30 minutes with 10+ images, the $425 Classic is 60 minutes with 25+ images and a planning call, and the $550 Full is 90 minutes with 40+ images and location scouting.",
       },
       {
         question: "How do you stay hidden during a proposal?",
@@ -1025,6 +1073,11 @@ export const services: Record<string, ServicePage> = {
         question: "Where are the best places to propose in Chicago and the North Shore?",
         answer:
           "The lakefront at sunset in Evanston or Wilmette, the Chicago Riverwalk, the Garfield Park Conservatory for an indoor option, and quiet garden paths or benches in North Shore parks. The best spot is one that already means something to you.",
+      },
+      {
+        question: "What happens if it rains on the day of the proposal?",
+        answer:
+          "We plan for it from the start. For an outdoor proposal I hold a covered backup nearby and a rain date, and the Garfield Park Conservatory and the Lincoln Park Conservatory are good all-weather choices. If the forecast turns, I text you that morning and we pick the plan together.",
       },
       {
         question: "How far in advance should I book a proposal photographer?",
@@ -1304,6 +1357,7 @@ export const services: Record<string, ServicePage> = {
       { label: "Newborn Photography", href: "/sessions/newborn-photography" },
       { label: "When to Take Maternity Photos", href: "/blog/maternity-photos-when-to-book-what-to-wear" },
       { label: "When to Book Newborn Photos", href: "/blog/when-to-book-newborn-photos-what-to-expect" },
+      { label: "Baby's First Year Photo Plan", href: "/blog/babys-first-year-photo-plan" },
     ],
     cta: {
       heading: "Expecting?",
@@ -1435,6 +1489,7 @@ export const services: Record<string, ServicePage> = {
     related: [
       { label: "Milestone Photography", href: "/sessions/milestone-photography" },
       { label: "First Birthday Photoshoot", href: "/sessions/first-birthday-photography" },
+      { label: "Cake Smash Photography", href: "/sessions/cake-smash-photography" },
       { label: "Bar and Bat Mitzvahs", href: "/sessions/bar-mitzvah-photography" },
       { label: "What Is an Upsherin?", href: "/blog/what-is-an-upsherin" },
       { label: "View the Milestone Gallery", href: "/gallery/milestone" },
@@ -1583,6 +1638,8 @@ export const services: Record<string, ServicePage> = {
       { label: "Milestone Photography", href: "/sessions/milestone-photography" },
       { label: "Newborn Photography", href: "/sessions/newborn-photography" },
       { label: "Birthday Party Photography", href: "/sessions/birthday-party-photography" },
+      { label: "Cake Smash Photography", href: "/sessions/cake-smash-photography" },
+      { label: "Baby's First Year Photo Plan", href: "/blog/babys-first-year-photo-plan" },
       { label: "Sessions and Pricing", href: "/sessions" },
     ],
     cta: {
@@ -1591,6 +1648,298 @@ export const services: Record<string, ServicePage> = {
       button: "Plan the Session",
     },
     serviceType: "Milestone Photography",
+  },
+
+  "cake-smash-photography": {
+    slug: "cake-smash-photography",
+    shortName: "Cake Smash Sessions",
+    title: "Cake Smash Photographer in Skokie and the North Shore",
+    description:
+      "Cake smash photographer for Skokie, Evanston, Wilmette and Chicago's North Shore. Sessions at home or outdoors in natural light, from $300.",
+    eyebrow: "Skokie and Chicago North Shore",
+    h1: "Cake Smash Photography",
+    tagline: "A few clean portraits, one cake, and whatever your baby decides to do with it.",
+    heroImage: "/photos/shilo-upshirin-birthday/05-grandma-kiss-cake.jpg",
+    heroAlt: "Grandmother kissing her granddaughter's cheek while the little girl still has frosting on her face after birthday cake",
+    cardBlurb: "A cake smash session at home in {town} or at a park nearby, with clean portraits first and the cake at the end.",
+    intro: [
+      {
+        heading: "Looking for a cake smash photographer near me?",
+        paragraphs: [
+          "I am a cake smash photographer for families in Skokie, Evanston, Lincolnwood, Wilmette and across Chicago's North Shore, and I come to you: your home or a park nearby, in natural light, with no studio. Cake smash sessions use my regular packages, starting at $300 for a 30-minute mini session.",
+          "A cake smash photoshoot is a short session around your baby's first birthday where they meet a cake of their very own, usually for the first time. Some babies dive in with both hands. Some poke it once and look at you for help. Either way, the photos end up looking like your baby at one.",
+        ],
+      },
+      {
+        heading: "How does a cake smash session work?",
+        paragraphs: [
+          "A cake smash session runs in three parts: a few clean portraits first, then the cake, then a bath or cleanup moment if your family wants it. Starting clean means you get photos of your baby's face and outfit before the frosting arrives, plus a few with parents and siblings while everyone is still presentable.",
+          "Then the cake comes out, and I follow your baby's lead. I stay low and close, and nobody needs to direct anything. If you want the bath at the end, those bubbly, frosting-streaked photos are often the sweetest of the whole session.",
+        ],
+      },
+      {
+        heading: "What is the best age for a cake smash photoshoot?",
+        paragraphs: [
+          "The best time for a cake smash is around the first birthday, when your baby can sit up steadily, grab with both hands and is curious about everything in front of them. A few weeks before or after the birthday works just as well, and a session before the party means the photos can be ready to share.",
+          "Timing within the day matters even more than the date. A baby who just woke up from a nap and had a little something to eat is the happiest version of themselves, so we plan the session around naps instead of the other way around.",
+        ],
+      },
+      {
+        heading: "Can we do a cake smash at home or outdoors?",
+        paragraphs: [
+          "Yes, a cake smash can happen at home or outdoors. At home we work near your brightest window, on a floor or spot you do not mind getting messy, with the bath just down the hall. Outdoors works well in warmer months at a backyard or a quiet park with shade, where a little frosting on the grass is no big deal.",
+          "We will talk through the spot, the cake and the outfit before the day, so the session itself can be easy.",
+        ],
+      },
+    ],
+    includes: {
+      heading: "What you get",
+      items: [
+        { label: "At home or outdoors", text: "your living room, your backyard, or a park nearby" },
+        { label: "Clean portraits first", text: "your baby and family before the frosting arrives" },
+        { label: "The cake smash itself", text: "every grab, taste and surprised face" },
+        { label: "Optional bath or cleanup photos", text: "if your family wants that part too" },
+        { label: "Professionally edited images", text: "delivered in a private online gallery" },
+        { label: "Full print rights", text: "for the first birthday album, cards and the wall" },
+      ],
+    },
+    why: {
+      heading: "What makes cake smash photos work",
+      items: [
+        {
+          title: "Plan around the nap, not the clock.",
+          body: "A rested, fed baby is curious about the cake. A tired one is not. Tell me your baby's schedule and we will pick the time that fits it.",
+        },
+        {
+          title: "Clean first, cake last.",
+          body: "Once the frosting starts, there is no going back. Portraits and family photos come first, so you have both versions of the day.",
+        },
+        {
+          title: "A simple cake photographs best.",
+          body: "Soft colors and a plain shape keep the attention on your baby's face, not on the decorations.",
+        },
+        {
+          title: "There is no wrong reaction.",
+          body: "Some babies smash, some taste politely, some cry for a minute and then laugh. Every one of those is a real photo of your baby at one.",
+        },
+        {
+          title: "Expect a mess, and plan where it goes.",
+          body: "We choose a spot you do not mind getting sticky, and keep the bath or cleanup close by.",
+        },
+      ],
+    },
+    pricing: {
+      heading: "How much does a cake smash photographer cost?",
+      text: `Cake smash sessions use my standard packages: $300 for a 30-minute mini with 10+ edited images, $425 for a 60-minute Classic with 25+, and $550 for a 90-minute Full session with 40+. There is no separate cake smash price. The Classic usually fits best, because it leaves time for clean portraits, the cake and the cleanup without rushing your baby. ${pricingNote}`,
+    },
+    faqs: [
+      {
+        question: "How much does a cake smash photoshoot cost?",
+        answer:
+          "My cake smash sessions use the standard packages, from $300 for a 30-minute mini to $550 for a 90-minute Full session, with edited images and full print rights included. The $425 Classic usually fits best, with time for portraits, the cake and the cleanup.",
+      },
+      {
+        question: "Can a cake smash be done at home or outdoors?",
+        answer:
+          "Yes, both work. At home we set up near your brightest window with the bath close by, and outdoors a backyard or a quiet park with shade works well in warmer months. I do not use a studio.",
+      },
+      {
+        question: "How messy does a cake smash get?",
+        answer:
+          "Usually very messy, and that is part of the fun. We do the clean portraits first, pick a spot you do not mind getting sticky, and keep the bath or cleanup close by.",
+      },
+      {
+        question: "How long is a cake smash session?",
+        answer:
+          "A cake smash can fit a 30-minute mini, but most families choose the 60-minute Classic. It leaves time for clean portraits first, the cake, and a bath or cleanup without rushing your baby.",
+      },
+      {
+        question: "When should I book a cake smash session?",
+        answer:
+          "Reach out a few weeks before your baby's first birthday so we can find a date and a time that fits their naps. A session before the party means your photos can be ready to share.",
+      },
+      {
+        question: "What is the best age for cake smash photos?",
+        answer:
+          "Around the first birthday, when your baby sits steadily, grabs with both hands and is curious about everything. A few weeks either side of the birthday works just as well.",
+      },
+    ],
+    faqHeading: "Common questions about cake smash photography",
+    proof: [
+      {
+        title: "Birthday party and first haircut celebration",
+        href: "/gallery/milestone/shilo-3rd-birthday-upshirin",
+        blurb: "Shilo's third birthday and upsherin, from the farm cake and candles to a frosting-covered kiss from grandma.",
+      },
+      {
+        title: "In-home family session in West Rogers Park",
+        href: "/gallery/family/west-rogers-park-9-month-family-session",
+        blurb: "A nine-month milestone at home: couch cuddles, crib peekaboo and a lot of laughing.",
+      },
+      {
+        title: "In-home newborn session in Skokie",
+        href: "/gallery/newborn/cooper-family-welcome-baby-billie",
+        blurb: "Where the first year starts: baby Billie at home by the window light.",
+      },
+    ],
+    related: [
+      { label: "First Birthday Photoshoot", href: "/sessions/first-birthday-photography" },
+      { label: "Birthday Party Photography", href: "/sessions/birthday-party-photography" },
+      { label: "Milestone Photography", href: "/sessions/milestone-photography" },
+      { label: "Sessions and Pricing", href: "/sessions" },
+    ],
+    cta: {
+      heading: "Planning a cake smash?",
+      text: "Tell me your baby's birthday, their nap schedule, and whether home or a park feels right. I will suggest a time and a package.",
+      button: "Plan the Session",
+    },
+    serviceType: "Cake Smash Photography",
+  },
+
+  "christmas-mini-sessions": {
+    slug: "christmas-mini-sessions",
+    shortName: "Christmas Mini Sessions",
+    title: "Christmas Mini Sessions in Skokie and the North Shore",
+    description:
+      "Christmas mini sessions in Skokie, Evanston, Wilmette and Chicago's North Shore: 30 minutes at home by the tree or at a park, 10+ edited images, $300.",
+    eyebrow: "Skokie and Chicago North Shore",
+    h1: "Christmas Mini Sessions",
+    tagline: "Thirty minutes by your tree or at a park nearby, and a photo for this year's card.",
+    heroImage: "/photos/family-bed-portrait.jpg",
+    heroAlt: "Parents with a newborn and two young daughters in soft sweaters smiling together on a bed at home",
+    featureImage: {
+      src: "/photos/west-rogers-park-9-month-family/18.jpg",
+      alt: "Mom kissing her smiling baby's cheek while dad laughs and holds him in a knit sweater at home",
+      width: 1415,
+      height: 2048,
+    },
+    cardBlurb: "A 30-minute Christmas or holiday session at home in {town} by the tree, or at a park nearby. Timed for holiday cards.",
+    intro: [
+      {
+        heading: "Where can I book Christmas mini sessions near me?",
+        paragraphs: [
+          "I offer Christmas mini sessions for families in Skokie, Evanston, Wilmette, Lincolnwood and across Chicago's North Shore: 30 minutes at your home by the tree or at a park near you, with 10+ edited images for $300. We pick a date that works for your family, so there is no set mini day to squeeze into.",
+          "A Christmas mini session is my regular Mini Session, planned around the holidays. It is the same natural light and gentle direction I bring to every family session, just shorter, and timed so your gallery arrives before your holiday cards need to go out. If you want more time or more images, the Classic and Full sessions work for Christmas photos too.",
+        ],
+      },
+      {
+        heading: "Should we do Christmas photos at home or outdoors?",
+        paragraphs: [
+          "At home is the coziest choice for most families. We turn the tree lights on, turn the overhead lights off, and work with daylight from your brightest window, so faces stay soft and natural while the tree glows behind you. The kids can be in socks, nobody is cold, and the room does not need to be spotless. I need one bright window and a little clear space near the tree.",
+          "If you would rather be outside, a park near your home in November or early December gives you bare branches, warm dry grass and soft, low light. Outdoor minis in winter stay short and simple, so little ones stay happy, and we can move the date if the weather turns.",
+        ],
+      },
+      {
+        heading: "When should I book Christmas mini sessions for holiday cards?",
+        paragraphs: [
+          "Book at least three weeks before your card print deadline. Galleries are delivered within 2 to 3 weeks, and you will want a few days to choose a favorite and design the card. If you have a firm deadline, tell me when you book and I will plan the session date around it.",
+          "For more on timing, setups and ideas for the whole season, my guide to planning Christmas family photos is linked at the bottom of this page.",
+        ],
+      },
+      {
+        heading: "Do you do Hanukkah family photos too?",
+        paragraphs: [
+          "Yes. A holiday mini works just as well around the menorah as around a tree, and some families do both. My guide to planning a Hanukkah photoshoot, linked below, covers candlelight, timing and what to wear.",
+        ],
+      },
+    ],
+    includes: {
+      heading: "What a Christmas mini session includes",
+      items: [
+        { label: "30-minute session", text: "at your home by the tree or at a park near you" },
+        { label: "10+ edited digital images", text: "in a private online gallery" },
+        { label: "Full print rights", text: "for holiday cards, prints and gifts for grandparents" },
+        { label: "A date that works for you", text: "we pick it together, no set mini day" },
+        { label: "Gallery in 2 to 3 weeks", text: "planned around your card deadline" },
+      ],
+    },
+    why: {
+      heading: "What makes Christmas mini sessions work",
+      items: [
+        {
+          title: "Get the card photo first.",
+          body: "We start with one frame where everyone looks at the camera. Once the card is covered, everyone can relax, and the rest of the session is cuddles, tickles and real moments.",
+        },
+        {
+          title: "Tree lights on, overhead lights off.",
+          body: "Daylight from a window keeps skin tones true, and the tree turns into a warm glow behind you instead of a bright spot.",
+        },
+        {
+          title: "Coordinate, do not match.",
+          body: "Two or three colors like cream, forest green, burgundy and navy, in soft knits, look like the holidays without a single reindeer. Matching pajamas are fun for the last few frames.",
+        },
+        {
+          title: "Thirty minutes suits an immediate family.",
+          body: "For grandparents and cousins, a new baby, or a toddler who needs time to warm up, the Classic or Full session gives everyone room. I will tell you honestly which one fits.",
+        },
+      ],
+    },
+    pricing: {
+      heading: "How much is a Christmas mini session?",
+      text: `A Christmas mini session is $300 for 30 minutes at one location with 10+ edited images. For a bigger family or a slower pace, the Classic is $425 for 60 minutes and 25+ images, and the Full is $550 for 90 minutes and 40+ images. ${pricingNote}`,
+    },
+    faqs: [
+      {
+        question: "What is included in a Christmas mini session?",
+        answer:
+          "A Christmas mini session is 30 minutes at one location, at your home by the tree or at a park near you, with 10+ edited digital images in a private online gallery and full print rights. We pick the date together.",
+      },
+      {
+        question: "How much are Christmas mini sessions?",
+        answer:
+          "My Christmas mini sessions are $300 for 30 minutes and 10+ edited images. If you want more time, the Classic is $425 for 60 minutes and 25+ images, and the Full is $550 for 90 minutes and 40+ images. A $50 travel fee may apply. If you're curious, just ask!",
+      },
+      {
+        question: "Can we do Christmas mini session photos at home?",
+        answer:
+          "Yes, and it is my favorite setup for the holidays. We turn the tree lights on and the overhead lights off and work by your brightest window, so the tree glows softly behind you.",
+      },
+      {
+        question: "When should I book Christmas photos for holiday cards?",
+        answer:
+          "Book at least three weeks before your card print deadline, because galleries are delivered within 2 to 3 weeks. If your deadline is firm, tell me when you book and I will plan the date around it.",
+      },
+      {
+        question: "What should we wear for Christmas mini session photos?",
+        answer:
+          "Pick two or three colors like cream, forest green, burgundy and navy, and let everyone wear them in different pieces. Soft knits photograph beautifully, and big logos and novelty prints are best left for another day.",
+      },
+      {
+        question: "Is a mini session long enough for Christmas photos?",
+        answer:
+          "For an immediate family, yes. Thirty minutes gives you a card photo and a few extras to frame, while extended family, a new baby or a shy toddler usually do better with a 60 or 90-minute session.",
+      },
+    ],
+    proof: [
+      {
+        title: "In-home family session in West Rogers Park",
+        href: "/gallery/family/west-rogers-park-9-month-family-session",
+        blurb: "Not a holiday session, but the same idea at home: window light, the couch and a lot of laughing.",
+      },
+      {
+        title: "Outdoor family session at the Skokie Public Library",
+        href: "/gallery/family/glickman-family-skokie-library",
+        blurb: "Short, relaxed and full of movement, close to home in Skokie.",
+      },
+      {
+        title: "Family session at Keay Nature Center in Wilmette",
+        href: "/gallery/family/keay-nature-center-wilmette-family-session",
+        blurb: "Wooded paths and soft light at a North Shore park.",
+      },
+    ],
+    related: [
+      { label: "Mini Sessions", href: "/sessions/mini-sessions" },
+      { label: "Planning Christmas Family Photos", href: "/blog/christmas-holiday-family-photos" },
+      { label: "What to Wear for Family Photos", href: "/blog/what-to-wear-family-photo-session" },
+      { label: "Planning a Hanukkah Photoshoot", href: "/blog/hanukkah-family-photoshoot" },
+      { label: "Sessions and Pricing", href: "/sessions" },
+    ],
+    cta: {
+      heading: "Want photos for this year's card?",
+      text: "Tell me when your cards need to go out and whether you are picturing the tree at home or a walk in the park. I will suggest a date and a package.",
+      button: "Plan a Christmas Mini",
+    },
+    serviceType: "Family Photography",
   },
 };
 

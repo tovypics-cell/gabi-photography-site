@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import ContactForm from "@/components/ContactForm";
 import ScrollReveal from "@/components/ScrollReveal";
 import { ogImages } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Contact and Book Your Photography Session",
+  title: pageTitle("Contact and Book Your Photography Session"),
   description:
     "Ready to capture your family's story? Contact Tovy Photography to book a family, newborn, milestone, or event session in Skokie, IL and Chicago's North Shore.",
   alternates: {

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!data || data.hasOwnPage) return {};
   const url = `${site.url}/sessions/${service}`;
   return {
-    title: data.title,
+    title: pageTitle(data.title),
     description: data.description,
     alternates: { canonical: url },
     openGraph: {
@@ -267,7 +268,7 @@ export default async function ServicePage({ params }: Props) {
       <section className="bg-white px-6 py-16 md:py-20 lg:px-8">
         <div className="mx-auto max-w-3xl">
           <h2 className="font-[family-name:var(--font-cormorant)] text-3xl md:text-4xl mb-10 text-charcoal">
-            Common questions about {data.h1.toLowerCase()}
+            {data.faqHeading ?? `Common questions about ${data.h1.toLowerCase()}`}
           </h2>
           <div className="space-y-8">
             {data.faqs.map((f, i) => (
