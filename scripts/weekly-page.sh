@@ -6,7 +6,7 @@
 # to main. Publishing is a human merging the PR.
 #
 # Usage:
-#   scripts/weekly-page.sh              normal weekly run (launchd, Mondays 9:00)
+#   scripts/weekly-page.sh              normal run (launchd, Mon, Wed and Thu 8:00)
 #   scripts/weekly-page.sh --dry-run    full run, but the queue item stays "queued"
 #                                       and the PR is a draft on a --dry-run- branch
 #   scripts/weekly-page.sh --base BR    start from branch BR instead of main
@@ -14,8 +14,11 @@
 #                                       item and build main. Writes nothing, opens no PR.
 #
 # Mondays take the first queued rewrite (improve a page that already exists), Thursdays the
-# first queued new page. Either day falls back to queue order when nothing of that kind is
-# available. Other days use plain queue order. TOVY_PREFER=rewrite|new|none overrides.
+# first queued new page. Wednesdays (since 2026-11-15) take the next item in queue order that
+# is not a town page (no rewrite-location-* and no new location), so the queue's priority order
+# moves faster while look-alike town pages stay at about one a week. Each day falls back to
+# queue order when nothing of its kind is available. Other days use plain queue order.
+# TOVY_PREFER=rewrite|new|priority|none overrides.
 #
 # Runs from its own clone (~/.tovy-loop/site since 2026-10-25) that no Claude session uses,
 # so other work never leaves it on the wrong branch or with stray files.
@@ -221,6 +224,7 @@ skip_all="$(printf '%s\n%s\n%s\n' "$existing_branches" "$blocked_slugs" "$(echo 
 case "${TOVY_PREFER:-$(date +%u)}" in
   rewrite|1) PREFER="rewrite" ;;
   new|4)     PREFER="new" ;;
+  priority|3) PREFER="priority" ;;
   *)         PREFER="none" ;;
 esac
 item="$(jq -c --arg skip "$skip_all" --arg prefer "$PREFER" '
@@ -228,6 +232,7 @@ item="$(jq -c --arg skip "$skip_all" --arg prefer "$PREFER" '
   | [.items[] | select(.status == "queued") | select((.slug as $x | $s | index($x)) == null)] as $q
   | (if $prefer == "rewrite" then [$q[] | select(.type == "rewrite")]
      elif $prefer == "new" then [$q[] | select(.type != "rewrite")]
+     elif $prefer == "priority" then [$q[] | select((.slug | startswith("rewrite-location-")) | not) | select(.type != "location")]
      else [] end) as $p
   | ($p[0] // $q[0]) // empty' "$QUEUE")"
 log "today's preference: $PREFER"
@@ -326,6 +331,13 @@ fi
 
 if git diff "$BASE...HEAD" -U0 -- src content | grep '^+' | grep -v '^+++' | grep -q $'\xe2\x80\x94'; then
   die "new content contains an em dash (brand rule). Fix on $BRANCH, then open the PR by hand."
+fi
+
+# Travel fees are Gabi's call (rule set 2026-11-13): new copy may never promise that a town,
+# distance or session has no travel fee or that travel is included.
+if git diff "$BASE...HEAD" -U0 -- src | grep '^+' | grep -v '^+++' \
+  | grep -qiE 'no travel fee|never a travel fee|without a travel fee|no-fee radius|free travel|travel (fee )?is (free|included|waived)|include[sd]? travel|miles (of [a-z ]+ )?(are|is) included|travel fee (applies|is charged|will apply)|within [0-9]+ miles|[0-9]+[- ]mile radius'; then
+  die "new content makes a travel-fee claim (brand rule: travel fees are Gabi's call; only her one sentence is allowed). Fix on $BRANCH, then open the PR by hand."
 fi
 
 if ! node scripts/check-pricing.mjs > "$RUN_DIR/pricing.log" 2>&1; then

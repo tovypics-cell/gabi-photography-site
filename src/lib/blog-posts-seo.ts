@@ -53,7 +53,7 @@ export const seoBlogPosts: BlogPost[] = [
 </tbody>
 </table>
 
-<p>These are in-home sessions. Every package includes a private online gallery with full print rights, and there is no travel fee within 10 miles of Skokie.</p>
+<p>These are in-home sessions. Every package includes a private online gallery with full print rights. A $50 travel fee may apply. If you're curious, just ask!</p>
 
 <img src="/photos/cooper-family/03-parents-baby-closeup.jpg" alt="Newborn baby girl in a floral headband asleep between her parents during an in-home newborn session in Skokie" loading="lazy" />
 
@@ -70,7 +70,7 @@ export const seoBlogPosts: BlogPost[] = [
 <li><strong>Session fee versus all-inclusive.</strong> Some photographers charge a lower fee up front and then price each image or product afterward. Others, like me, include the images in the package. Always ask what the number you are quoted actually gets you.</li>
 <li><strong>Length and number of images.</strong> A 30-minute mini with 10+ images costs less than a 90-minute session with 40+ images and sibling photos.</li>
 <li><strong>Products.</strong> Albums, wall art and prints can add several hundred dollars. If you only want digital files, say so.</li>
-<li><strong>Travel.</strong> I include travel within 10 miles of Skokie. Farther than that, a $50 travel fee applies.</li>
+<li><strong>Travel.</strong> A $50 travel fee may apply. If you're curious, just ask!</li>
 </ul>
 
 <h2>What my newborn sessions cost</h2>
@@ -96,19 +96,24 @@ export const seoBlogPosts: BlogPost[] = [
     excerpt:
       "What family photos cost in Skokie and the North Shore, what the national averages look like in 2026, and how to compare packages that are structured differently.",
     date: "2026-09-16",
-    updated: "2026-11-01",
+    updated: "2026-12-02",
     category: "Tips",
     image: "/photos/family-plaza-swinging.jpg",
     imageAlt: "Parents swinging their toddler between them as two kids run ahead across a brick plaza in Skokie",
     showsPrices: true,
-    seoTitle: "Family Photography Prices and Costs | Tovy Photography",
+    seoTitle: "Family Photography Pricing 2026: North Shore Session Cost",
     seoDescription:
-      "How much do family photos cost? 2026 guides put a typical session at $300 to $750. My Skokie and North Shore family sessions run $300 to $550, images included.",
+      "$300 to $550 for a family photo session on Chicago's North Shore, edited images included. 2026 cost guides put a typical session at $300 to $750.",
     faqs: [
       {
         question: "How much do family photos cost?",
         answer:
           "Published 2026 cost guides put a typical professional family session in the United States between about $300 and $750, with big-city studios higher. My family sessions in Skokie and the North Shore run from $300 for a 30-minute mini to $550 for a 90-minute full session, edited images and print rights included.",
+      },
+      {
+        question: "How much does a family photo session cost near Chicago?",
+        answer:
+          "My family sessions on Chicago's North Shore cost $300 for a 30-minute Mini, $425 for a 60-minute Classic and $550 for a 90-minute Full session. Every package includes edited images in a private online gallery with full print rights.",
       },
       {
         question: "Is a mini session enough for a family?",
@@ -154,7 +159,7 @@ export const seoBlogPosts: BlogPost[] = [
 </tbody>
 </table>
 
-<p>Every package includes a private online gallery and full print rights. There is no travel fee within 10 miles of Skokie.</p>
+<p>Every package includes a private online gallery and full print rights. A $50 travel fee may apply. If you're curious, just ask!</p>
 
 <h3>What is included in every family session?</h3>
 
@@ -163,7 +168,6 @@ export const seoBlogPosts: BlogPost[] = [
 <li>A private online gallery to view, download and share</li>
 <li>Full print rights, so you can print anywhere you like</li>
 <li>Wardrobe guidance with the Classic and Full sessions</li>
-<li>No travel fee within 10 miles of Skokie</li>
 </ul>
 
 <img src="/photos/glickman-family/05-family-walking-plaza.jpg" alt="Parents swinging their toddler between them while his brother and sister run across a winter plaza during a family session in Skokie" loading="lazy" />
@@ -179,10 +183,14 @@ export const seoBlogPosts: BlogPost[] = [
 <li><strong>Images included or sold separately.</strong> Some photographers charge a session fee and then price each image. Others include a set number of edited images. Both are legitimate, but they are not comparable until you add up the total.</li>
 <li><strong>Location.</strong> Studio sessions carry overhead. Outdoor and in-home sessions do not, though a park may require a photography permit.</li>
 <li><strong>Products.</strong> Albums and wall art are wonderful and they are also where a $400 session becomes a $1,500 invoice. Decide in advance whether you want them.</li>
-<li><strong>Travel.</strong> Sessions within 10 miles of Skokie carry no travel fee with me. Beyond that, $50.</li>
+<li><strong>Travel.</strong> A $50 travel fee may apply. If you're curious, just ask!</li>
 </ul>
 
 <h2>What my family sessions cost</h2>
+
+<h3>How much does a family photo session cost near Chicago?</h3>
+
+<p>My family photo sessions on Chicago's North Shore cost $300, $425 or $550, depending on how much time your family needs.</p>
 
 <p>The Mini is $300 for 30 minutes at one location with 10+ edited images. The Classic is $425 for 60 minutes and 25+ images, and it is the most popular choice for families with young kids because it leaves room to play. The Full is $550 for 90 minutes and 40+ images, the right fit for extended family and multigenerational groups. Every package includes a private online gallery and full print rights. Wardrobe guidance is included with the Classic and Full sessions.</p>
 
@@ -198,7 +206,7 @@ export const seoBlogPosts: BlogPost[] = [
 <li><strong>What is the total for the session plus the images I want?</strong> With me, the package price is the total: $300, $425 or $550, with the edited images included.</li>
 <li><strong>How many edited images are included?</strong> 10+ with the Mini, 25+ with the Classic and 40+ with the Full.</li>
 <li><strong>Do I get the digital files and the right to print them?</strong> Yes. Every gallery is delivered online with full print rights.</li>
-<li><strong>Are there travel or permit fees?</strong> There is no travel fee within 10 miles of Skokie and $50 beyond that. Some parks require a photography permit, so ask about the location you have in mind.</li>
+<li><strong>Are there travel or permit fees?</strong> A $50 travel fee may apply. If you're curious, just ask! Some parks require a photography permit, so ask about the location you have in mind.</li>
 <li><strong>How long until we see the photos?</strong> Two to three weeks for most sessions.</li>
 <li><strong>What happens if it rains?</strong> For outdoor sessions I build in a rain date.</li>
 <li><strong>Can we see full galleries from real families, not styled shoots?</strong> Every <a href="/gallery/family">family gallery</a> on this site is a real session, and each gallery page names its location.</li>
@@ -207,7 +215,7 @@ export const seoBlogPosts: BlogPost[] = [
 
 <h2>Ways to keep the cost reasonable</h2>
 
-<p>Book a mini session for yearly updates and save the longer session for the years when something is changing. Pick a park close to home so there is no travel fee. Skip products until you have seen the gallery. And book fall dates early, because the best light of the year is also the busiest.</p>
+<p>Book a mini session for yearly updates and save the longer session for the years when something is changing. Pick a park close to home. Skip products until you have seen the gallery. And book fall dates early, because the best light of the year is also the busiest.</p>
 
 <p>If you are planning family photos in Skokie, Evanston, Wilmette or anywhere on the North Shore, <a href="/contact">tell me about your family</a> and I will suggest the package that fits.</p>
 `,
@@ -341,7 +349,7 @@ export const seoBlogPosts: BlogPost[] = [
 
 <h3>How much does Tovy Photography charge for engagement photos?</h3>
 
-<p>Engagement sessions use my standard packages. The Mini is $300 for 30 minutes at one location with 10+ edited images. The Classic is $425 for 60 minutes and 25+ images, and it is what most couples choose. The Full is $550 for 90 minutes and 40+ images with two locations, which works well for a lakefront-plus-neighborhood plan. Every package includes a private online gallery and full print rights, and sessions within 10 miles of Skokie carry no travel fee. Details are on the <a href="/sessions/engagement-photography">engagement photography page</a> and the <a href="/sessions">Sessions and Pricing page</a>.</p>
+<p>Engagement sessions use my standard packages. The Mini is $300 for 30 minutes at one location with 10+ edited images. The Classic is $425 for 60 minutes and 25+ images, and it is what most couples choose. The Full is $550 for 90 minutes and 40+ images with two locations, which works well for a lakefront-plus-neighborhood plan. Every package includes a private online gallery and full print rights. A $50 travel fee may apply. If you're curious, just ask! Details are on the <a href="/sessions/engagement-photography">engagement photography page</a> and the <a href="/sessions">Sessions and Pricing page</a>.</p>
 
 <h2>What you should get for the money</h2>
 
@@ -409,7 +417,7 @@ export const seoBlogPosts: BlogPost[] = [
 </tbody>
 </table>
 
-<p>Sessions happen outdoors at North Shore parks and beaches or in your home. Every package includes a private online gallery with full print rights, and there is no travel fee within 10 miles of Skokie.</p>
+<p>Sessions happen outdoors at North Shore parks and beaches or in your home. Every package includes a private online gallery with full print rights. A $50 travel fee may apply. If you're curious, just ask!</p>
 
 <img src="/photos/maternity-side-profile-bw.jpg" alt="Black and white maternity portrait of an expecting mother in profile, hands resting on her belly" loading="lazy" />
 
@@ -430,7 +438,7 @@ export const seoBlogPosts: BlogPost[] = [
 <li><strong>Wardrobe, hair and makeup.</strong> Beautiful, and often the difference between a $400 session and a $1,200 one. If you already have a dress you love, you do not need them.</li>
 <li><strong>Images included or sold separately.</strong> Add up the session fee plus the images you actually want before comparing.</li>
 <li><strong>Length.</strong> A 30-minute session at golden hour covers you and your partner. A 60 or 90-minute session leaves time for older kids and a second outfit.</li>
-<li><strong>Travel.</strong> Sessions within 10 miles of Skokie carry no travel fee with me. Beyond that, $50.</li>
+<li><strong>Travel.</strong> A $50 travel fee may apply. If you're curious, just ask!</li>
 </ul>
 
 <h2>What my maternity sessions cost</h2>
@@ -532,7 +540,7 @@ export const seoBlogPosts: BlogPost[] = [
 
 <h3>How much does a fall family photoshoot cost?</h3>
 
-<p>My family sessions run from $300 for a 30-minute mini session with 10+ edited images, up to $550 for a 90-minute full session with 40+ images. The Classic session, $425 for 60 minutes and 25+ images, is what most families choose for a fall shoot since it gives enough time for both posed and candid moments without rushing anyone. You can see the full breakdown on the <a href="/sessions/family-photography">family photography page</a>.</p>
+<p>My family sessions run from $300 for a 30-minute mini session with 10+ edited images, up to $550 for a 90-minute full session with 40+ images. The Classic session, $425 for 60 minutes and 25+ images, is what most families choose for a fall shoot since it gives enough time for both posed and candid moments without rushing anyone. You can see the full breakdown on the <a href="/sessions/family-photography">family photography page</a>, and how family photography pricing compares on the North Shore in <a href="/blog/how-much-do-family-photos-cost-north-shore">how much family photos cost</a>.</p>
 
 <h2>Let's plan your fall session</h2>
 
@@ -636,11 +644,11 @@ export const seoBlogPosts: BlogPost[] = [
 
 <h3>How much do Christmas family photos cost?</h3>
 
-<p>My holiday family sessions use my regular packages. The Mini is $300 for 30 minutes at one location with 10+ edited images. The Classic is $425 for 60 minutes and 25+ images. The Full is $550 for 90 minutes and 40+ images. Every package includes a private online gallery and full print rights, so you can print your cards anywhere you like. Sessions within 10 miles of Skokie carry no travel fee, and beyond that there is a $50 travel fee.</p>
+<p>My holiday family sessions use my regular packages. The Mini is $300 for 30 minutes at one location with 10+ edited images. The Classic is $425 for 60 minutes and 25+ images. The Full is $550 for 90 minutes and 40+ images. Every package includes a private online gallery and full print rights, so you can print your cards anywhere you like. A $50 travel fee may apply. If you're curious, just ask!</p>
 
 <h3>Is a mini session enough for a Christmas card?</h3>
 
-<p>For an immediate family, yes. Thirty minutes and 10+ edited images gives you a card photo and a few extras to frame. You can read how <a href="/sessions/mini-sessions">mini sessions</a> work. For a new baby, a shy toddler who needs time to warm up, or a big family gathering, the Classic or Full session is the better fit. The full breakdown is on the <a href="/sessions/family-photography">family photography page</a>. If your family lights the menorah too, here is how I plan a <a href="/blog/hanukkah-family-photoshoot">Hanukkah photoshoot</a>.</p>
+<p>For an immediate family, yes. Thirty minutes and 10+ edited images gives you a card photo and a few extras to frame. You can read how <a href="/sessions/mini-sessions">mini sessions</a> work, and how I plan <a href="/sessions/christmas-mini-sessions">Christmas mini sessions</a> at home by the tree or at a park. For a new baby, a shy toddler who needs time to warm up, or a big family gathering, the Classic or Full session is the better fit. The full breakdown is on the <a href="/sessions/family-photography">family photography page</a>. If your family lights the menorah too, here is how I plan a <a href="/blog/hanukkah-family-photoshoot">Hanukkah photoshoot</a>.</p>
 
 <h2>Let's plan your Christmas family photos</h2>
 
@@ -737,7 +745,7 @@ export const seoBlogPosts: BlogPost[] = [
 
 <p>If you want an outdoor card photo, a North Shore park in November gives you bare branches and low, soft light before the deep cold arrives. We can meet at a park close to your home for the card photo and finish with a few frames by the menorah inside.</p>
 
-<p>Family celebrations in the Jewish calendar are some of my favorite things to photograph. I have photographed an <a href="/gallery/milestone/shilo-3rd-birthday-upshirin">upsherin and third birthday</a> and a <a href="/sessions/bar-mitzvah-photography">Bar Mitzvah</a>, and I bring the same care for tradition and family to a Hanukkah session.</p>
+<p>Family celebrations in the Jewish calendar are some of my favorite things to photograph. I have photographed an <a href="/gallery/milestone/shilo-3rd-birthday-upshirin">upsherin and third birthday</a> (here is <a href="/blog/what-is-an-upsherin">what an upsherin is</a> and how I photograph one) and a <a href="/sessions/bar-mitzvah-photography">Bar Mitzvah</a>, and I bring the same care for tradition and family to a Hanukkah session.</p>
 
 <h2>What to wear for Hanukkah family photos</h2>
 
@@ -751,7 +759,7 @@ export const seoBlogPosts: BlogPost[] = [
 
 <h3>How much does a Hanukkah photoshoot cost?</h3>
 
-<p>My Hanukkah sessions use my regular packages. The Mini is $300 for 30 minutes at one location with 10+ edited images. The Classic is $425 for 60 minutes and 25+ images. The Full is $550 for 90 minutes and 40+ images. Every package includes a private online gallery and full print rights, so you can print your cards anywhere you like. Sessions within 10 miles of Skokie carry no travel fee, and beyond that there is a $50 travel fee.</p>
+<p>My Hanukkah sessions use my regular packages. The Mini is $300 for 30 minutes at one location with 10+ edited images. The Classic is $425 for 60 minutes and 25+ images. The Full is $550 for 90 minutes and 40+ images. Every package includes a private online gallery and full print rights, so you can print your cards anywhere you like. A $50 travel fee may apply. If you're curious, just ask!</p>
 
 <p>For a card photo of an immediate family, a <a href="/sessions/mini-sessions">mini session</a> is often enough. For candlelight on a real night of Hanukkah, or a gathering with grandparents and cousins, the Classic or Full session gives everyone time. The full breakdown is on the <a href="/sessions/family-photography">family photography page</a>. If your family celebrates both Hanukkah and Christmas, my guide to <a href="/blog/christmas-holiday-family-photos">Christmas family photos</a> covers the tree side of the season.</p>
 
@@ -863,13 +871,262 @@ export const seoBlogPosts: BlogPost[] = [
 
 <h3>How much do family photos with a dog cost?</h3>
 
-<p>A dog joins a regular family session, so the packages are the same. The Mini is $300 for 30 minutes at one location with 10+ edited images. The Classic is $425 for 60 minutes and 25+ images. The Full is $550 for 90 minutes and 40+ images. Every package includes a private online gallery and full print rights. Sessions within 10 miles of Skokie carry no travel fee, and beyond that there is a $50 travel fee.</p>
+<p>A dog joins a regular family session, so the packages are the same. The Mini is $300 for 30 minutes at one location with 10+ edited images. The Classic is $425 for 60 minutes and 25+ images. The Full is $550 for 90 minutes and 40+ images. Every package includes a private online gallery and full print rights. A $50 travel fee may apply. If you're curious, just ask!</p>
 
 <p>Most dogs are ready to be done before the kids are. A Mini works well if the photos are mostly about the dog and one or two people. For the whole family, the Classic gives the dog the first part of the session and the kids the rest. The full breakdown is on the <a href="/sessions/family-photography">family photography page</a>.</p>
 
 <h2>Let's plan photos with your whole family</h2>
 
 <p>If your dog is the one who greets everyone at the door, they belong in the pictures. <a href="/contact">Tell me about your family and your dog</a>, and I will suggest a place, a time and a package that works for all of you.</p>
+`,
+  },
+  {
+    slug: "what-is-an-upsherin",
+    title: "What Is an Upsherin? The First Haircut at Three, and How to Photograph It",
+    excerpt:
+      "An upsherin is a Jewish boy's first haircut, held around his third birthday. Here is what the day means, what happens, and how to plan photos of it.",
+    date: "2026-11-12",
+    category: "Milestone",
+    image: "/photos/shilo-upshirin-birthday/01-first-haircut-family.jpg",
+    imageAlt: "Father cutting the first lock of a three-year-old's long hair at an upsherin while the child sits on mom's lap",
+    imagePortrait: true,
+    showsPrices: true,
+    seoTitle: "What Is an Upsherin? First Haircut at Three | Tovy Photography",
+    seoDescription:
+      "An upsherin is a Jewish boy's first haircut, held around his third birthday. What happens, when it is held, and how I photograph one near Skokie.",
+    faqs: [
+      {
+        question: "What is an upsherin?",
+        answer:
+          "An upsherin is a Jewish boy's first haircut, traditionally held on or near his third birthday. Family and friends gather to cut his hair for the first time, and he begins wearing a kippah and tzitzit. The word is Yiddish for \"to shear off.\"",
+      },
+      {
+        question: "When is an upsherin held?",
+        answer:
+          "Most families hold the upsherin on or close to the boy's third birthday. Some communities hold it earlier or later, and in Israel many families wait for Lag BaOmer. If the birthday falls at a time when haircuts are not customary, your rabbi can help you choose the date.",
+      },
+      {
+        question: "What happens at an upsherin?",
+        answer:
+          "Family and friends take turns cutting a small lock of hair, and the sidelocks, the peyos, are left in place. The boy puts on a kippah and tzitzit, many families have him taste honey from a card of Hebrew letters, and there are blessings, charity and sweets.",
+      },
+      {
+        question: "Why do Jewish boys wait until three for a first haircut?",
+        answer:
+          "The custom follows the Torah's rule that the fruit of a new tree is left alone for its first three years. A child's hair is left to grow the same way, and three is also the age when a boy traditionally begins learning Torah.",
+      },
+      {
+        question: "Is upsherin the same as upshirin or upshernish?",
+        answer:
+          "Yes. Upsherin, upshirin, upsheren and upshernish are all English spellings of the same Yiddish word. Many Sephardic and Israeli families call the first haircut a chalaka.",
+      },
+      {
+        question: "How much does an upsherin photographer cost?",
+        answer:
+          "A small upsherin at home usually fits my Classic session, $425 for 60 minutes with 25+ edited images, or my Full session, $550 for 90 minutes with 40+ images. An upsherin inside a larger party is quoted per event, based on the hours and the schedule.",
+      },
+    ],
+    content: `
+<p>An upsherin is a Jewish boy's first haircut, traditionally held on or near his third birthday, when family and friends gather to cut his hair for the first time and he begins wearing a kippah and tzitzit. The word is Yiddish for "to shear off," and you will also see it spelled upshirin, upsheren or upshernish. I am a family photographer in Skokie, and I have photographed an upsherin and third birthday party. Here is what the day means, what happens at one, and how to plan photos of it.</p>
+
+<img src="/photos/shilo-upshirin-birthday/01-first-haircut-family.jpg" alt="Father cutting the first lock of a three-year-old's long hair at an upsherin while the child sits on mom's lap" loading="lazy" />
+
+<h2>What is an upsherin?</h2>
+
+<p>An upsherin is the celebration of a boy's first haircut. Until then his hair is left to grow, so the day marks a real change: he arrives with long hair and leaves looking like a big boy, with his sidelocks, his first kippah and his first tzitzit. It is a custom, not a law, and families keep it in their own way. Some hold a quiet gathering at home with grandparents. Others fold it into a third birthday party with friends, cake and a full room.</p>
+
+<h3>Is it upsherin, upshirin or upshernish?</h3>
+
+<p>They are all the same thing. The word comes from Yiddish, so there is no single English spelling, and upsherin, upshirin, upsheren and upshernish are all in use. Many Sephardic and Israeli families call the first haircut a chalaka.</p>
+
+<h3>Why do Jewish boys wait until three for a first haircut?</h3>
+
+<p>The custom follows the Torah's rule about fruit trees. In Leviticus, the fruit of a newly planted tree is left alone for its first three years, and many families leave a child's hair alone for the same three years. Three is also the age when a boy traditionally begins learning Torah, which is why the haircut, the kippah, the tzitzit and the first Hebrew letters all arrive together.</p>
+
+<h2>When is an upsherin held?</h2>
+
+<h3>When does an upsherin take place?</h3>
+
+<p>Most families hold the upsherin on or close to the boy's third birthday. Customs vary. Some communities hold it earlier or later, and in Israel many families wait for Lag BaOmer and cut their sons' hair at Meron. Haircuts are traditionally not given during the weeks between Passover and Lag BaOmer, so a boy who turns three in that stretch often has his upsherin on Lag BaOmer. If you are not sure about your date, your rabbi is the right person to ask.</p>
+
+<h2>What happens at an upsherin?</h2>
+
+<h3>What happens at an upsherin ceremony?</h3>
+
+<p>Family and friends take turns cutting a small lock of the boy's hair, and the rest of the day grows around that. Every family does it a little differently, but these are the parts I would expect to see:</p>
+
+<ul>
+<li><strong>The first snips.</strong> Parents, grandparents and guests each cut a small lock. Many families begin at the front of the head.</li>
+<li><strong>The peyos.</strong> The hair at the sides of the head is left in place, long or short, as his sidelocks.</li>
+<li><strong>A kippah and tzitzit.</strong> He puts them on, often for the first time, and wears them from then on.</li>
+<li><strong>Aleph-bet and honey.</strong> In many families the boy says the Hebrew letters from a card and tastes a little honey from each one, so that learning Torah is sweet.</li>
+<li><strong>Blessings and charity.</strong> The people who love him bless him. Some families give charity for the hair that was cut, or let him drop a coin in the tzedakah box for each lock.</li>
+<li><strong>Sweets.</strong> There is usually something sweet for the children, and often a meal or a birthday cake.</li>
+</ul>
+
+<img src="/photos/shilo-upshirin-birthday/07-family-embrace-bw.jpg" alt="Black and white photo of a mother draping tzitzit over her child's shoulders at an upsherin while the father holds the child on his lap" loading="lazy" />
+
+<h2>How is an upsherin photographed?</h2>
+
+<h3>How do you photograph an upsherin?</h3>
+
+<p>I photograph an upsherin quietly and close to the child, without flash and without stopping the ceremony, and I plan for three parts: the long hair before, the haircut itself, and the new look after. At Shilo's upsherin, the first haircut happened in the middle of a farm-themed third birthday party. I photographed Shilo on mom's lap while dad cut the first lock, the tzitzit going on, the cut hair being saved, and later the candles on the cake and a frosting-covered kiss from grandma. You can see the whole day in the <a href="/gallery/milestone/shilo-3rd-birthday-upshirin">upsherin and third birthday gallery</a>.</p>
+
+<p>A three-year-old does not sit still for long, and that is fine. I follow the child and do not pose them. The sideways glance at the scissors is usually the photo parents love most.</p>
+
+<h3>What photos should we get at an upsherin?</h3>
+
+<p>Start with the hair, because it will not look like this again. A short list I like to work from:</p>
+
+<ul>
+<li><strong>The long hair before the first cut</strong>, from the front and from behind, loose or in a ponytail.</li>
+<li><strong>Each person who cuts a lock</strong>, especially parents and grandparents.</li>
+<li><strong>The details</strong>: the scissors, a lock of hair in a hand, the new kippah, the tzitzit, the aleph-bet card and the honey.</li>
+<li><strong>The first look after</strong>, with his peyos showing.</li>
+<li><strong>The family together</strong>, once before the haircut and once after.</li>
+<li><strong>The party</strong>: the table, the cake and the friends who came.</li>
+</ul>
+
+<h3>How should we set up the room for upsherin photos?</h3>
+
+<p>Put the chair near your brightest window, facing the light. Party rooms and basements are often dim, and window light keeps faces clear without flash. Tell me ahead of time who will cut and in what order, and where the kippah and tzitzit will be put on, so I can be in the right place for each one. If the upsherin is part of a birthday party, my <a href="/sessions/birthday-party-photography">birthday party photography page</a> explains how I plan the cake, the family groupings and the rest of the day.</p>
+
+<h2>What an upsherin photographer costs</h2>
+
+<h3>How much does an upsherin photographer cost?</h3>
+
+<p>A small upsherin at home usually fits one of my regular sessions. The Classic is $425 for 60 minutes with 25+ edited images, and the Full is $550 for 90 minutes with 40+ images. If the upsherin is part of a larger party and you want the whole celebration covered, I quote it per event as a Tailored session, based on the hours and the schedule. Every session includes a private online gallery and full print rights. A $50 travel fee may apply. If you're curious, just ask! All of my packages are on the <a href="/sessions">sessions and pricing page</a>.</p>
+
+<p>An upsherin is often the first of the family celebrations I get to photograph for a child. Years later comes the next one, and you can read how I approach it on my <a href="/sessions/bar-mitzvah-photography">Bar and Bat Mitzvah photography page</a>.</p>
+
+<h2>Planning an upsherin?</h2>
+
+<p>Mazel tov. <a href="/contact">Tell me the date, the place and who will be there</a>, and I will suggest a session and a simple plan for the photos, so you can be in the moment while the first lock is cut.</p>
+`,
+  },
+  {
+    slug: "babys-first-year-photo-plan",
+    title: "Baby's First Year Photo Plan: From a Newborn and Family Photoshoot to the First Birthday",
+    excerpt:
+      "When to photograph your baby's first year: a newborn and family photoshoot at 5 to 14 days, smiles at 3 months, a sitter session at 6 to 9 months, and the first birthday.",
+    date: "2026-11-26",
+    category: "Newborn",
+    image: "/photos/hoffman-family/02-family-couch.jpg",
+    imageAlt: "Parents on a couch by a bright window holding their two-week-old baby while kissing and hugging their two older children",
+    showsPrices: true,
+    seoTitle: "Baby's First Year Photo Plan: Newborn to One | Tovy Photography",
+    seoDescription:
+      "Plan your baby's first year of photos: a newborn and family photoshoot at 5 to 14 days, 3 months, a 6 to 9 month sitter session and the first birthday.",
+    faqs: [
+      {
+        question: "When should you take baby photos in the first year?",
+        answer:
+          "The four ages I suggest are newborn at 5 to 14 days, about 3 months for the first real smiles, 6 to 9 months when baby can sit on their own, and the first birthday. You do not need all four. Even two of them, the newborn session and the first birthday, show how much a year changes.",
+      },
+      {
+        question: "When is the best time for a newborn and family photoshoot?",
+        answer:
+          "The best time is when your baby is 5 to 14 days old, when they are still sleepy and curl up easily. I photograph newborn sessions at home, with parents and older siblings in the photos too, and we hold a tentative date during your third trimester and confirm it once the baby arrives.",
+      },
+      {
+        question: "What is a sitter session?",
+        answer:
+          "A sitter session is a baby milestone session at about 6 to 9 months, once your baby can sit up without help. Babies at this age are smiley and curious but not yet crawling away, so it is one of the easiest and happiest sessions of the first year.",
+      },
+      {
+        question: "How much does a first year photo plan cost?",
+        answer:
+          "Each session uses my standard packages: $300 for a 30-minute mini with 10+ edited images, $425 for a 60-minute Classic with 25+, and $550 for a 90-minute Full session with 40+. Many families choose a Classic or Full for the newborn session and a mini for the 3 and 6 to 9 month sessions.",
+      },
+      {
+        question: "Should first year photos be taken at home?",
+        answer:
+          "For most babies, yes. Home keeps naps and feeds on schedule, and photographing every session by the same window makes the year read like one story. Older babies and first birthdays can also be photographed at a park nearby.",
+      },
+      {
+        question: "When should I book first year photos?",
+        answer:
+          "Book the newborn session during your third trimester, ideally around 30 to 34 weeks. The later sessions can be planned a few weeks ahead, and I am happy to pencil in the next age at the end of each session.",
+      },
+    ],
+    content: `
+<p>A newborn and family photoshoot at 5 to 14 days is the first of four sessions I suggest for a baby's first year: newborn, about 3 months, a sitter session at 6 to 9 months, and the first birthday. I am a family and newborn photographer in Skokie, and I photograph these sessions at home across Chicago's North Shore. Here is what each age looks like, why it is worth photographing, and how to plan the year without it feeling like a project.</p>
+
+<img src="/photos/hoffman-family/02-family-couch.jpg" alt="Parents on a couch by a bright window holding their two-week-old baby while kissing and hugging their two older children" loading="lazy" />
+
+<h2>When should you take baby photos in the first year?</h2>
+
+<p>Take them at the ages when your baby changes the most: newborn, 3 months, 6 to 9 months and one year. Each of those stages lasts only a few weeks, and each one looks completely different from the one before. You do not need all four. A newborn session and a first birthday session alone tell a whole year. Adding a sitter session in the middle is the one most families tell me they are glad they did.</p>
+
+<h3>Do we need a session every month?</h3>
+
+<p>No. Monthly photos on a blanket at home are lovely, and you should keep taking them on your phone. Professional sessions work best spaced out, at the stages where your baby has truly become someone new.</p>
+
+<h2>Newborn and family photoshoot: 5 to 14 days</h2>
+
+<h3>When is the best time for a newborn and family photoshoot?</h3>
+
+<p>The best time is when your baby is 5 to 14 days old. During this window babies are sleepier, curlier, and still have that brand-new softness. I come to your home, so you do not need to pack a diaper bag or drive anywhere, and I work around feeds, diaper changes and naps.</p>
+
+<p>It is a family session as much as a newborn session. Parents, older siblings and grandparents if they are nearby are all part of it, and I photograph the family frames first while everyone is fresh. In the Hoffman family's session, baby Ava was two weeks old and her big brother and sister held her, lay next to her and squeezed onto the couch for the family photos. You can see the whole session in the <a href="/gallery/newborn/hoffman-family-welcome-baby-ava">in-home newborn lifestyle gallery</a>.</p>
+
+<h3>What if my baby is older than two weeks?</h3>
+
+<p>We can still do a beautiful session. Baby Henry was one month old for his <a href="/gallery/newborn/nemsick-family-welcome-baby-henry">downtown Chicago newborn session</a>, more awake and just as sweet. The photos just look a little different, with more open eyes and fewer tucked, curled poses.</p>
+
+<h3>When should I book the newborn session?</h3>
+
+<p>Book during your third trimester, ideally around 30 to 34 weeks. We set a tentative date around your due date and confirm it once your baby arrives. If you would also like maternity photos, my <a href="/sessions/maternity-and-newborn-photography">maternity and newborn page</a> explains how I plan the two sessions together. For more on timing, read <a href="/blog/when-to-book-newborn-photos-what-to-expect">when to take newborn photos and when to book</a>.</p>
+
+<h2>3 months: the first smiles</h2>
+
+<h3>Why take photos at 3 months?</h3>
+
+<p>Three months is when most babies start smiling back at you, holding their heads up and reaching for faces. The sleepy newborn becomes a little person who looks right into the camera. This session is usually short, at home, and mostly in a parent's arms or on a soft blanket for tummy time.</p>
+
+<p>A 30-minute mini session is usually enough at this age. Babies tire quickly, and the best photos come in the first stretch after a nap and a feed.</p>
+
+<h2>Sitter session: 6 to 9 months</h2>
+
+<h3>What is a sitter session?</h3>
+
+<p>A sitter session is a milestone session at about 6 to 9 months, once your baby can sit up on their own. Sitter sessions are my favorite. Baby is sturdy enough to sit, delighted by everything, and not yet fast enough to crawl out of frame.</p>
+
+<img src="/photos/west-rogers-park-9-month-family/11.jpg" alt="Smiling nine-month-old baby in a knit sweater sitting on a cream blanket held up behind him by his parents at home" loading="lazy" />
+
+<p>I photographed a nine-month milestone session for a family at home in West Rogers Park: cuddles on the couch, peekaboo through the crib, and a blanket held up behind him like a little backdrop. The parents were in it too, lifting him over the couch and tickling him until he laughed. See the <a href="/gallery/family/west-rogers-park-9-month-family-session">West Rogers Park nine-month session</a>.</p>
+
+<h3>What should my baby wear for a sitter session?</h3>
+
+<p>Soft, simple clothes in neutral or warm colors photograph best, like a knit sweater with plain pants or a simple romper. Skip big logos and anything that needs constant fixing, and bring one change of clothes in case of a spill.</p>
+
+<h2>First birthday: 12 months</h2>
+
+<h3>When should we take first birthday photos?</h3>
+
+<p>Any time in the weeks around the birthday works, and a few days before the party is often easiest, so the photos are ready to share and nobody is trying to pose a tired baby in the middle of the celebration. A first birthday session includes portraits of your one-year-old, photos with the family, and, if you want it, a cake at the end.</p>
+
+<p>We do the clean portraits first, then bring out the cake. My <a href="/sessions/first-birthday-photography">first birthday photography page</a> covers how I plan the session, and the <a href="/sessions/cake-smash-photography">cake smash page</a> covers the messy part.</p>
+
+<h2>How to plan the whole first year</h2>
+
+<h3>Should first year photos be taken at home?</h3>
+
+<p>For most babies, yes. Home means naps on schedule, favorite toys within reach, and photos in the space they are growing up in. If we photographed your newborn session by the nursery window, we come back to it. The same home and the same light are what make a first-year set feel like a story instead of four separate galleries.</p>
+
+<p>Older babies and first birthdays can also be photographed outdoors in spring, summer and early fall, at a quiet park with shade and soft grass. We can meet at a park near you, or I will suggest one when we plan.</p>
+
+<h3>How much does a first year photo plan cost?</h3>
+
+<p>Each session uses my standard packages. The Mini is $300 for 30 minutes with 10+ edited images, the Classic is $425 for 60 minutes with 25+, and the Full is $550 for 90 minutes with 40+. Many families choose a Classic or Full for the newborn session, when siblings and family frames need more time, and a Mini for the 3 month and sitter sessions. Every session includes a private online gallery and full print rights. A $50 travel fee may apply. If you're curious, just ask! All of my packages are on the <a href="/sessions">sessions and pricing page</a>, and my <a href="/sessions/milestone-photography">milestone photography page</a> has more on the sessions after the newborn one.</p>
+
+<h3>Do I have to book all four sessions at once?</h3>
+
+<p>No. Most families book the newborn session first and decide about the rest as the year goes on. At the end of each session I am happy to pencil in the next age, so you are not trying to remember it in the middle of a busy month.</p>
+
+<h2>Planning your baby's first year?</h2>
+
+<p><a href="/contact">Tell me your due date or your baby's age</a>, and which stages matter most to you. I will suggest a simple plan for the year, starting with the session that comes next.</p>
 `,
   },
 ];

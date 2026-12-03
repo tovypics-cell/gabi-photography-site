@@ -1,7 +1,7 @@
 # CLAUDE.md - Tovy Photography Project Context
 
 ## Quick Reference
-- **Business:** Tovy Photography (Gabi Amrami)
+- **Business:** Tovy Photography. On the site the photographer is always **Gabi Tovy**. Never write "Gabi Amrami" on a page, in a title or in schema (two loop rewrites did, fixed 2026-11-29).
 - **Site:** https://tovyphotography.com
 - **Local path:** /Users/gabiamrami/gabi-photography-site
 - **Stack:** Next.js 16.1.7, React 19, TypeScript, Tailwind CSS v4, App Router
@@ -25,13 +25,14 @@ npx vercel deploy --prod --yes
 No Vercel token is stored anywhere in this repo. Do NOT add one.
 
 ## Content Loop (SEO pages)
-Runs on **Omer's Mac mini**, not on Gabi's MacBook (since 2026-09-22), because OpenSEO and its keyword data live there. Since 2026-10-25 it runs from its **own clone at `~/.tovy-loop/site`**, which no Claude session uses; do site work in `~/tovy-photography-seo` or a worktree, never in the loop clone. `scripts/weekly-page.sh --check` is a no-write health check (sync, pricing, next item, build). A launchd job (`com.tovy.weekly-page`, **Mondays and Thursdays 8:00**) runs `scripts/weekly-page.sh`, which writes the next `"queued"` item from `content/queue.json` with `claude -p` (Mondays the first queued rewrite of an existing page, Thursdays the first queued new page; `hold` items are skipped), verifies the build, and opens a PR on a `content/<slug>` branch. Since 2026-10-05 the loop is fully automated: it **merges its own PR as soon as the build passes**, which publishes the page, then tells Gabi by mentioning @tovypics-cell in a comment on the merged PR (GitHub emails the mention to her account, so no mail password is involved), and sends Omer a Telegram with the live link and the writer's notes. Gabi reviews live pages and asks for changes. Set `AUTO_MERGE=0` in the host config to go back to a person merging each PR. Details:
+Runs on **Omer's Mac mini**, not on Gabi's MacBook (since 2026-09-22), because OpenSEO and its keyword data live there. Since 2026-10-25 it runs from its **own clone at `~/.tovy-loop/site`**, which no Claude session uses; do site work in `~/tovy-photography-seo` or a worktree, never in the loop clone. `scripts/weekly-page.sh --check` is a no-write health check (sync, pricing, next item, build). A launchd job (`com.tovy.weekly-page`, **Mondays, Wednesdays and Thursdays 8:00**) runs `scripts/weekly-page.sh`, which writes the next `"queued"` item from `content/queue.json` with `claude -p` (Mondays the first queued rewrite of an existing page, Thursdays the first queued new page; `hold` items are skipped), verifies the build, and opens a PR on a `content/<slug>` branch. Since 2026-10-05 the loop is fully automated: it **merges its own PR as soon as the build passes**, which publishes the page, then tells Gabi by mentioning @tovypics-cell in a comment on the merged PR (GitHub emails the mention to her account, so no mail password is involved), and sends Omer a Telegram with the live link and the writer's notes. Gabi reviews live pages and asks for changes. Set `AUTO_MERGE=0` in the host config to go back to a person merging each PR. Details:
 - Roadmap and phase order: `content/seo-roadmap.md`. Page list and ground rules: `content/seo-plan.md`. Queue order is the publish order.
 - Writer rules: `scripts/weekly-page-prompt.md` (brand rules, answer-first format, no invented numbers, only sessions and places Gabi has actually photographed, keep her existing copy on rewrites).
 - `scripts/mark-published.sh` flips queue items to `"published"` once their PR is merged. It runs at the start of every run.
 - One loop host only. The host has `~/.config/tovy-weekly/loop-host` (written by `scripts/install-launchd.sh`). A scheduled run on any other machine, including an old job on this MacBook, removes its own launchd job on its first run. Do not install the loop on this MacBook.
 - Host-only settings (Telegram, Claude token) live in `~/.config/tovy-weekly/env` on the Mac mini, not in git.
 - To skip or reorder a page, edit `content/queue.json` on a branch and merge it.
+- **Fix run (since 2026-11-29):** a Claude scheduled task on the loop host runs Tuesdays at about 10:30, from its own worktree. It merges mechanical fixes to main after a build (titles, descriptions, internal links, image alt text, headings, structured data, typos) and opens a PR titled "Needs Omer:" for anything else. Its list lives outside git at `~/tovy-seo/fix-list.md`. See "Fixing what the review finds" in `content/seo-roadmap.md`.
 
 ## Inquiry Source Tracking
 Every contact-form email ends with four lines the visitor never sees: how they found the site, the first page they saw, the page right before Contact, and the date of their first visit (remembered 30 days). Code: `src/lib/visit-source.ts`, `src/components/VisitSourceTracker.tsx`, `src/components/ContactForm.tsx`. Vercel Web Analytics is in the layout (`<Analytics />`); it also has to be enabled in the Vercel project settings.
@@ -40,6 +41,7 @@ Every contact-form email ends with four lines the visitor never sees: how they f
 - **Tagline:** "Seeing the good in your world"
 - **Voice:** Warm, emotional but not cheesy, calm, family-centered, natural, grounded, not salesy
 - **Focus:** Family, newborn, milestone, and event photography
+- **Sessions offered (confirmed by Omer 2026-11-15):** maternity, Christmas and holiday sessions, and cake smash, alongside family, newborn, milestones and birthdays, mini sessions, engagement and proposal, and Bar and Bat Mitzvah. Offering a session type is not the same as having a gallery of it: say she offers it, and say she has photographed it only where gallery-data.ts (or a queue note confirmed by Omer) shows it.
 - **Service area:** Skokie, Evanston, Lincolnwood, Wilmette, Chicago North Shore
 - **Email:** tovypics@gmail.com
 - **Instagram:** @tovyphotography
@@ -50,6 +52,7 @@ Every contact-form email ends with four lines the visitor never sees: how they f
 - NO "link in bio" phrasing
 - NO freelance-style copy without approval
 - Do NOT claim experience at locations Gabi hasn't actually shot
+- Travel fees are Gabi's call, per booking (rule set 2026-11-13). NEVER write that a town, distance, radius or session has no travel fee, that travel is included or free, or that a fee does or does not apply to a town (no "within 10 miles" radius either). If travel must be mentioned, use exactly Gabi's sentence and nothing more: "A $50 travel fee may apply. If you're curious, just ask!" Every page, including /sessions and the town pages, uses that one sentence. Do not reword it without asking her.
 - Prefer real photos over stock
 - About page hero MUST stay solid rose pink - do not change it
 - Use keyword-rich SEO when publishing galleries

@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import ScrollReveal from "@/components/ScrollReveal";
 import { businessRef, ogImages } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Reviews from Skokie and North Shore Families",
+  title: pageTitle("Reviews from Skokie and North Shore Families"),
   description:
     "Real reviews from newborn, family and event sessions with Tovy Photography in Skokie, Evanston and Chicago\'s North Shore.",
   alternates: {

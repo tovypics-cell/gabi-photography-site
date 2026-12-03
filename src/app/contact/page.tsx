@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import ContactForm from "@/components/ContactForm";
 import ScrollReveal from "@/components/ScrollReveal";
 import { ogImages } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Contact and Book Your Photography Session",
+  title: pageTitle("Contact and Book Your Photography Session"),
   description:
     "Ready to capture your family's story? Contact Tovy Photography to book a family, newborn, milestone, or event session in Skokie, IL and Chicago's North Shore.",
   alternates: {
@@ -165,8 +166,7 @@ export default function ContactPage() {
               </h3>
               <p className="text-charcoal-light leading-relaxed">
                 Skokie, Evanston, Lincolnwood, Wilmette, Morton Grove, Glenview, Niles, Northbrook,
-                Park Ridge, Winnetka, Highland Park, West Rogers Park and Chicago. Sessions within 10 miles of
-                Skokie carry no travel fee.
+                Park Ridge, Winnetka, Highland Park, West Rogers Park and Chicago.
               </p>
             </div>
             <div>

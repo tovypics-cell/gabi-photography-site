@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { getLocation, locationPages, locationSlugs } from "@/lib/locations";
 import { services } from "@/lib/services";
 import { getShootBySlug } from "@/lib/gallery-data";
+import { heroImages, defaultHero } from "@/lib/location-heroes";
 import {
   site,
   localBusinessJsonLd,
@@ -17,15 +19,6 @@ interface Props {
   params: Promise<{ location: string }>;
 }
 
-const heroImages: Record<string, string> = {
-  skokie: "/photos/glickman-family/05-family-walking-plaza.jpg",
-  evanston: "/photos/family-walking-playful.jpg",
-  lincolnwood: "/photos/kids-kiss-couch.jpg",
-  wilmette: "/photos/family-plaza-swinging.jpg",
-  "west-rogers-park": "/photos/west-rogers-park-9-month-family/cover-home.jpg",
-};
-const defaultHero = "/photos/hero-family-baby-smile.jpg";
-
 export function generateStaticParams() {
   return locationSlugs.map((location) => ({ location }));
 }
@@ -36,7 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!data) return {};
   const url = `${site.url}/locations/${location}`;
   return {
-    title: data.title,
+    title: pageTitle(data.title),
     description: data.description,
     alternates: { canonical: url },
     openGraph: {
@@ -92,6 +85,8 @@ export default async function LocationPage({ params }: Props) {
     { name: data.name, url },
   ]);
   const serviceList = Object.values(services);
+  // "an Evanston session", not "a Evanston session".
+  const aTown = `${/^[aeiou]/i.test(data.name) ? "an" : "a"} ${data.name}`;
 
   return (
     <>
@@ -150,12 +145,24 @@ export default async function LocationPage({ params }: Props) {
               <p key={i}>{paragraph}</p>
             ))}
           </div>
+          {data.sections?.map((section) => (
+            <div key={section.heading} className="mt-12">
+              <h2 className="font-[family-name:var(--font-cormorant)] text-2xl md:text-3xl mb-4 text-charcoal">
+                {section.heading}
+              </h2>
+              <div className="space-y-6 text-charcoal-light leading-relaxed">
+                {section.paragraphs.map((paragraph, i) => (
+                  <p key={i}>{paragraph}</p>
+                ))}
+              </div>
+            </div>
+          ))}
           <div className="mt-10 flex flex-wrap gap-4">
             <Link
               href="/contact"
               className="inline-block bg-charcoal px-8 py-3 text-sm font-medium tracking-wider uppercase text-white transition-colors hover:bg-sage-dark"
             >
-              Book a {data.name} Session
+              Book {aTown} Session
             </Link>
             <Link
               href="/sessions"
@@ -240,7 +247,7 @@ export default async function LocationPage({ params }: Props) {
                   {svc.shortName}
                 </h3>
                 <p className="text-sm text-charcoal-light leading-relaxed">
-                  {svc.cardBlurb.replace("{town}", data.name)}
+                  {svc.cardBlurb.replace("a {town}", aTown).replace("{town}", data.name)}
                 </p>
               </Link>
             ))}

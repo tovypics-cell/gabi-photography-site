@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import ScrollReveal from "@/components/ScrollReveal";
 import { site, serviceJsonLd, ogImages, formatLongDate } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Sessions and Pricing in Skokie",
+  title: pageTitle("Sessions and Pricing in Skokie"),
   description:
     "Family, newborn, maternity, milestone and event photography from $300, plus headshots on request. Sessions in Skokie and the North Shore.",
   alternates: {
@@ -141,7 +142,7 @@ const faqs = [
   },
   {
     q: "Is there a travel fee?",
-    a: "I am based in Skokie, and sessions within 10 miles are included. A $50 travel fee applies for locations beyond that.",
+    a: "I am based in Skokie. A $50 travel fee may apply. If you're curious, just ask!",
   },
   {
     q: "Can I add more time to my session?",
@@ -400,8 +401,10 @@ export default function SessionsPage() {
                 { href: "/sessions/maternity-photography", label: "Maternity Sessions" },
                 { href: "/sessions/milestone-photography", label: "Milestone Sessions" },
                 { href: "/sessions/mini-sessions", label: "Mini Sessions" },
+                { href: "/sessions/christmas-mini-sessions", label: "Christmas Mini Sessions" },
                 { href: "/sessions/birthday-party-photography", label: "Birthday Parties" },
                 { href: "/sessions/first-birthday-photography", label: "First Birthdays" },
+                { href: "/sessions/cake-smash-photography", label: "Cake Smash Sessions" },
                 { href: "/sessions/bar-mitzvah-photography", label: "Bar and Bat Mitzvahs" },
                 { href: "/sessions/proposal-photography", label: "Proposal Photography" },
                 { href: "/sessions/extended-family-photography", label: "Extended Family Sessions" },
@@ -418,7 +421,7 @@ export default function SessionsPage() {
             </div>
           </div>
           <p className="text-center text-sm text-charcoal-light mt-10">
-            Based in Skokie. Sessions within 10 miles are included. A $50 travel fee applies for locations beyond that. Just ask if you&apos;re not sure!
+            Based in Skokie. A $50 travel fee may apply. If you&apos;re curious, just ask!
           </p>
           <p className="text-center text-sm text-charcoal-light mt-3">
             Additional time beyond your booked session is available at $100 per 15-minute block, subject to availability.

@@ -1,4 +1,4 @@
-import type { Faq } from "./site";
+import { site, type Faq } from "./site";
 import { legacyLocationData } from "./locations-legacy";
 
 export interface ProofItem {
@@ -17,6 +17,9 @@ export interface LocationPage {
   heroLabel: string;
   intro: string[]; // two citable sentences: who, what, where
   content: string[]; // body paragraphs
+  // Optional H2 subsections shown after `content`, e.g. "Newborn photos in Evanston".
+  // They give the newborn and maternity searches in a town a heading of their own.
+  sections?: { heading: string; paragraphs: string[] }[];
   landmarks: string[];
   why: { title: string; body: string }[]; // what makes sessions here work
   faqs: Faq[];
@@ -74,7 +77,7 @@ const proofBarMitzvah: ProofItem = {
 // FAQ builders keep answers consistent across towns while staying specific.
 const faqCost = (town: string): Faq => ({
   question: `How much does a family photographer in ${town} cost?`,
-  answer: `My sessions start at $300 for a 30-minute mini session and go up to $550 for a 90-minute full session. Every package includes professionally edited images in a private online gallery with full print rights. Sessions within 10 miles of Skokie carry no travel fee.`,
+  answer: `My sessions start at $300 for a 30-minute mini session and go up to $550 for a 90-minute full session. Every package includes professionally edited images in a private online gallery with full print rights. A $50 travel fee may apply. If you're curious, just ask!`,
 });
 const faqInHome = (town: string): Faq => ({
   question: `Do you photograph in-home sessions in ${town}?`,
@@ -112,7 +115,7 @@ export const locationPages: Record<string, LocationPage> = {
     heroLabel: legacyLocationData.skokie.heroLabel,
     intro: [
       "Tovy Photography is a Skokie-based family, newborn and milestone photographer working in natural light, at your home or at a Skokie park.",
-      "Skokie is where I live, so sessions here mean no travel fee, familiar parks, and a photographer who knows which corner of Emily Oaks glows at 6 pm.",
+      "Skokie is where I live, so sessions here mean familiar parks and a photographer who knows which corner of Emily Oaks glows at 6 pm.",
     ],
     content: legacyLocationData.skokie.content.filter((p) => !p.startsWith("Tovy Photography is a Skokie-based")),
     landmarks: legacyLocationData.skokie.landmarks,
@@ -149,32 +152,60 @@ export const locationPages: Record<string, LocationPage> = {
     ],
     proof: [proofSkokieLibrary, proofSkokieNewborn, proofHoffmanNewborn],
     nearby: ["lincolnwood", "evanston", "morton-grove", "niles", "west-rogers-park"],
-    driveNote: "Based in Skokie. No travel fee anywhere in the village.",
+    driveNote: "Based in Skokie.",
   },
 
   evanston: {
     slug: "evanston",
-    updated: "2026-10-28",
+    updated: "2026-11-15",
     name: "Evanston",
-    title: "Evanston Family and Newborn Photographer",
+    title: "Evanston Family, Newborn and Maternity Photographer",
     description:
-      "Evanston family, newborn and maternity photographer. Lakefront, park and in-home sessions in natural light, minutes from Skokie. Sessions from $300.",
+      "Family photographer in Evanston, IL for family, newborn and maternity sessions at home, Ladd Arboretum or the lakefront. Ten minutes from Skokie. From $300.",
     h1: "Evanston Family Photographer",
     heroLabel: legacyLocationData.evanston.heroLabel,
     intro: [
-      "Tovy Photography photographs families, newborns and expecting parents throughout Evanston, from the lakefront beaches to the tree-lined blocks of South Evanston.",
-      "I am based in neighboring Skokie, about ten minutes away, so Evanston sessions carry no travel fee.",
+      "Tovy Photography is a family photographer in Evanston, IL for families, newborns and expecting parents, with newborn sessions in your own Evanston home and family and maternity sessions in natural light at Ladd Arboretum, the Merrick Rose Garden, the Shakespeare Garden or the lakefront.",
+      `I am based in neighboring Skokie, about ten minutes away, and packages start at $${site.pricing.mini}.`,
     ],
-    content: legacyLocationData.evanston.content.filter((p) => !p.startsWith("Tovy Photography serves")),
-    landmarks: legacyLocationData.evanston.landmarks,
+    content: [
+      "Evanston is one of my favorite places to photograph families. With its beautiful lakefront, tree-lined streets, and charming neighborhoods, this North Shore gem provides endless inspiration for natural, authentic family photography sessions.",
+      "Lighthouse Beach and the Evanston lakefront offer some of the most dramatic photography backdrops on the North Shore. The combination of water, sky, and sand creates a timeless setting for family portraits, especially during the golden hour when the light over Lake Michigan is absolutely breathtaking.",
+      "Beyond the lakefront, Evanston's beautiful parks and green spaces provide lush, natural settings for family sessions. The Shakespeare Garden at Northwestern University is a hidden gem for intimate portraits, while the sprawling grounds of Centennial Park offer room for playful, active family sessions. During fall, the Maple Avenue corridor transforms into a canopy of warm golds and reds, perfect for cozy autumn family photos.",
+      "I serve families throughout Evanston's diverse neighborhoods, from the bustling downtown area near Davis Street to the quiet, tree-lined blocks of South Evanston, and the stately homes along Sheridan Road. Each neighborhood has its own character, and I love incorporating these authentic backdrops into your family's story.",
+      "For a family session in summer, when the city keeps photo shoots off the beach, Ladd Arboretum is where I would start. It runs along the canal on McCormick Boulevard with trees, open grass and the International Friendship Garden, and there is room for toddlers to wander. The Merrick Rose Garden, at Oak Avenue and Lake Street near downtown, is smaller and blooms from May into October, which suits a short mini session.",
+    ],
+    sections: [
+      {
+        heading: "Newborn photos in Evanston",
+        paragraphs: [
+          "Newborn sessions in Evanston happen at home. We stay in whichever room has the softest daylight, the baby eats, sleeps and wakes on their own schedule, and I photograph the family around them as the morning unfolds. Nothing gets set up and nothing needs styling. A condo near downtown, an older apartment in South Evanston or a house a few blocks from the lake all work, because one good window is enough.",
+        ],
+      },
+      {
+        heading: "Maternity photos in Evanston",
+        paragraphs: [
+          "For maternity photos in Evanston, the gardens are my first suggestion. The Shakespeare Garden's hedges and the roses at Merrick give soft, sheltered light from late spring into fall, and a long dress moves beautifully on the garden paths. In spring and fall, Lighthouse Beach adds the lake and a wide open sky. A maternity session at home, in the nursery you are getting ready, is always an option too.",
+        ],
+      },
+    ],
+    landmarks: [
+      "Lighthouse Beach",
+      "Centennial Park",
+      "Shakespeare Garden at Northwestern",
+      "Clark Street Beach",
+      "Ladd Arboretum",
+      "Merrick Rose Garden",
+      "Dawes Park",
+    ],
     why: [
       {
         title: "Lake Michigan wind changes everything.",
-        body: "Lighthouse Beach and Clark Street Beach are stunning, but an onshore breeze turns hair, dresses and toddler moods unpredictable. I check the wind before we commit to the beach and keep Dawes Park or Ladd Arboretum as a sheltered backup.",
+        body: "Lighthouse Beach and Clark Street Beach are stunning, but an onshore breeze turns hair, dresses and toddler moods unpredictable. I check the wind before we commit to the beach and keep the Merrick Rose Garden or Ladd Arboretum as a sheltered backup.",
       },
       {
-        title: "Beach parking is limited in summer.",
-        body: "Evanston beaches have seasonal parking rules and fill up on warm weekends. Sunrise sessions and weekday evenings avoid the crowds, and I will tell you exactly where to park.",
+        title: "The lakefront is off limits for photo shoots all summer.",
+        body: "The City of Evanston does not allow productions of any kind on the beach or along the lakefront from Memorial Day through Labor Day, and it asks for a photo shoot application at least 15 days ahead. I check what applies to our session before we book, and summer sessions move inland or into your home.",
       },
       {
         title: "The lakefront light is strongest at sunset.",
@@ -187,20 +218,43 @@ export const locationPages: Record<string, LocationPage> = {
     ],
     faqs: [
       faqCost("Evanston"),
-      faqInHome("Evanston"),
+      {
+        question: "Do you photograph newborns at home in Evanston?",
+        answer:
+          "Yes. Every newborn session in Evanston happens in your own home, in the room with the best window light, and the baby sets the pace. Your home does not need to be tidy or styled.",
+      },
+      {
+        question: "Where can we take maternity photos in Evanston?",
+        answer:
+          "The Shakespeare Garden at Northwestern and the Merrick Rose Garden are my first suggestions, for flowers and soft, sheltered light from late spring into fall. Lighthouse Beach works in spring and fall, and your home or nursery is a lovely choice in any season.",
+      },
       {
         question: "Where are the best places for family photos in Evanston?",
         answer:
-          "Lighthouse Beach for the lake and dunes, Dawes Park and the Clark Street Beach path for lakefront with shade, Ladd Arboretum for woods and a canal, and the Shakespeare Garden at Northwestern for a small, intimate garden setting.",
+          "Lighthouse Beach for the lake and dunes, Dawes Park and the Clark Street Beach path for lakefront with shade, Ladd Arboretum for woods and a canal, and the Shakespeare Garden at Northwestern for a small, intimate garden setting. In summer, Ladd Arboretum, the Merrick Rose Garden and your home are the places to plan around.",
       },
-      faqBestTime("Evanston"),
+      {
+        question: "Can we take family photos on the beach in Evanston in summer?",
+        answer:
+          "Not between Memorial Day and Labor Day. The City of Evanston does not allow productions of any kind on the beach or along the lakefront in that window, so summer sessions go to Ladd Arboretum, the Merrick Rose Garden or your home, and beach sessions happen in spring and fall.",
+      },
+      {
+        question: "What is the best time of day for family photos in Evanston?",
+        answer:
+          "For parks and gardens, the last hour or so before sunset, when the light is soft and warm. On the lakefront, sunrise is worth considering too, because the sun comes up over Lake Michigan and the beach is quiet.",
+      },
       faqNewbornTiming,
-      faqBookAhead,
-      faqKids,
     ],
-    proof: [proofWilmetteKeay, proofSkokieNewborn, proofSkokieLibrary],
+    proof: [
+      {
+        ...proofWilmetteKeay,
+        blurb: "Shot in neighboring Wilmette, my closest family gallery to Evanston: wooded paths, soft light, and kids who set the pace.",
+      },
+      proofSweetBabyGirl,
+      proofWestRogersPark,
+    ],
     nearby: ["skokie", "wilmette", "lincolnwood", "west-rogers-park"],
-    driveNote: "About ten minutes from Skokie. No travel fee.",
+    driveNote: "About ten minutes from Skokie.",
   },
 
   lincolnwood: {
@@ -214,7 +268,7 @@ export const locationPages: Record<string, LocationPage> = {
     heroLabel: legacyLocationData.lincolnwood.heroLabel,
     intro: [
       "Tovy Photography is a family, newborn and milestone photographer serving Lincolnwood, IL, working in natural light at your home or at Lincolnwood's parks.",
-      "Lincolnwood borders Skokie, so I am usually less than ten minutes from your door and there is never a travel fee.",
+      "Lincolnwood borders Skokie, so I am usually less than ten minutes from your door.",
     ],
     content: legacyLocationData.lincolnwood.content,
     landmarks: legacyLocationData.lincolnwood.landmarks,
@@ -247,7 +301,7 @@ export const locationPages: Record<string, LocationPage> = {
     ],
     proof: [proofSkokieNewborn, proofWestRogersPark, proofSkokieLibrary],
     nearby: ["skokie", "west-rogers-park", "evanston", "morton-grove"],
-    driveNote: "Next door to Skokie. No travel fee.",
+    driveNote: "Next door to Skokie.",
   },
 
   wilmette: {
@@ -261,7 +315,7 @@ export const locationPages: Record<string, LocationPage> = {
     heroLabel: legacyLocationData.wilmette.heroLabel,
     intro: [
       "Tovy Photography photographs families, newborns and expecting parents in Wilmette, IL, at Gillson Beach, the Keay Nature Center, and in Wilmette homes.",
-      "I am based in Skokie, about fifteen minutes away, so there is no travel fee for Wilmette sessions.",
+      "I am based in Skokie, about fifteen minutes from Wilmette.",
     ],
     content: legacyLocationData.wilmette.content,
     landmarks: legacyLocationData.wilmette.landmarks,
@@ -298,7 +352,7 @@ export const locationPages: Record<string, LocationPage> = {
     ],
     proof: [proofWilmetteKeay, proofSkokieNewborn, proofSkokieLibrary],
     nearby: ["evanston", "winnetka", "glenview", "skokie"],
-    driveNote: "About fifteen minutes from Skokie. No travel fee.",
+    driveNote: "About fifteen minutes from Skokie.",
   },
 
   "morton-grove": {
@@ -312,7 +366,7 @@ export const locationPages: Record<string, LocationPage> = {
     heroLabel: "Morton Grove Hero Photo",
     intro: [
       "Tovy Photography is a family, newborn and milestone photographer serving Morton Grove, IL, in natural light at your home, at village parks, or in the forest preserves along the North Branch.",
-      "Morton Grove sits right next to Skokie, so I am about ten minutes away and there is no travel fee.",
+      "Morton Grove sits right next to Skokie, so I am about ten minutes away.",
     ],
     content: [
       "Morton Grove is one of the easiest places on the North Shore to photograph a family, because the forest preserves run right through the village. St. Paul Woods, Linne Woods and Miami Woods give you tall trees, a river, open meadows and quiet trails within a few minutes of each other, and none of them feel like a backdrop. They feel like a Sunday walk.",
@@ -349,7 +403,7 @@ export const locationPages: Record<string, LocationPage> = {
     ],
     proof: [proofSkokieLibrary, proofSkokieNewborn, proofWilmetteKeay],
     nearby: ["skokie", "niles", "glenview", "lincolnwood"],
-    driveNote: "About ten minutes from Skokie. No travel fee.",
+    driveNote: "About ten minutes from Skokie.",
   },
 
   glenview: {
@@ -363,7 +417,7 @@ export const locationPages: Record<string, LocationPage> = {
     heroLabel: "Glenview Hero Photo",
     intro: [
       "Tovy Photography photographs families, newborns and expecting parents in Glenview, IL, in natural light at your home or at Glenview's parks and prairies.",
-      "I am based in Skokie, roughly fifteen minutes from most of Glenview, and sessions here carry no travel fee.",
+      "I am based in Skokie, roughly fifteen minutes from most of Glenview.",
     ],
     content: [
       "Glenview has more variety in one village than almost anywhere on the North Shore. The Grove is a historic woodland with a pond and log buildings that feels like a different century. Gallery Park in The Glen has a lake, a boardwalk and long open lawns. Wagner Farm gives you fields and a working farm feel, and the Air Station Prairie is tall grass and big sky in late summer.",
@@ -400,7 +454,7 @@ export const locationPages: Record<string, LocationPage> = {
     ],
     proof: [proofWilmetteKeay, proofSkokieNewborn, proofSkokieLibrary],
     nearby: ["northbrook", "wilmette", "morton-grove", "skokie"],
-    driveNote: "About fifteen minutes from Skokie. No travel fee.",
+    driveNote: "About fifteen minutes from Skokie.",
   },
 
   niles: {
@@ -414,7 +468,7 @@ export const locationPages: Record<string, LocationPage> = {
     heroLabel: "Niles Hero Photo",
     intro: [
       "Tovy Photography is a family, newborn and milestone photographer serving Niles, IL, working in natural light at your home, at Niles parks, or in the forest preserves along the North Branch.",
-      "Niles is about ten minutes from my home base in Skokie, so there is no travel fee.",
+      "Niles is about ten minutes from my home base in Skokie.",
     ],
     content: [
       "Niles is easy to overlook for family photos, and that is part of what makes it work. The forest preserves that run along the river on the village's edge, Bunker Hill and the groves near Caldwell Avenue, are quieter than the better-known North Shore spots and just as green. Jozwiak Park and Oakton Manor Park give you open lawns and playgrounds for families who want a park session close to home.",
@@ -451,7 +505,7 @@ export const locationPages: Record<string, LocationPage> = {
     ],
     proof: [proofSkokieNewborn, proofSkokieLibrary, proofWestRogersPark],
     nearby: ["skokie", "morton-grove", "park-ridge", "lincolnwood"],
-    driveNote: "About ten minutes from Skokie. No travel fee.",
+    driveNote: "About ten minutes from Skokie.",
   },
 
   northbrook: {
@@ -465,7 +519,7 @@ export const locationPages: Record<string, LocationPage> = {
     heroLabel: "Northbrook Hero Photo",
     intro: [
       "Tovy Photography photographs families, newborns and expecting parents in Northbrook, IL, in natural light at your home or at Northbrook's parks, prairies and gardens.",
-      "I am based in Skokie, about twenty minutes from Northbrook, and sessions here carry no travel fee.",
+      "I am based in Skokie, about thirty minutes from Northbrook. A $50 travel fee may apply. If you're curious, just ask!",
     ],
     content: [
       "Northbrook gives families a lot of choices. Wood Oaks Green Park and Meadowhill Park have the open lawns and mature trees that make golden hour easy. Techny Prairie Park and Fields has tall grass and long sightlines in late summer, and the Village Green in the downtown has a classic small-town feel with a gazebo and old trees.",
@@ -506,7 +560,7 @@ export const locationPages: Record<string, LocationPage> = {
     ],
     proof: [proofWilmetteKeay, proofSkokieNewborn, proofSkokieLibrary],
     nearby: ["glenview", "winnetka", "highland-park", "wilmette"],
-    driveNote: "About twenty minutes from Skokie. No travel fee.",
+    driveNote: "About thirty minutes from Skokie.",
   },
 
   "park-ridge": {
@@ -520,7 +574,7 @@ export const locationPages: Record<string, LocationPage> = {
     heroLabel: "Park Ridge Hero Photo",
     intro: [
       "Tovy Photography is a family, newborn and milestone photographer serving Park Ridge, IL, in natural light at your home, at Park Ridge parks, or in Uptown.",
-      "Park Ridge is about fifteen minutes from my home base in Skokie, so there is no travel fee.",
+      "Park Ridge is about fifteen minutes from my home base in Skokie.",
     ],
     content: [
       "Park Ridge has a small-town feel that photographs beautifully. Hinkley Park and Northwest Park have big lawns and mature trees, Hodges Park sits right next to the historic Uptown blocks, and the streets around the Pickwick Theatre give you brick, awnings and a classic downtown backdrop for families who want something a little different from a park.",
@@ -557,7 +611,7 @@ export const locationPages: Record<string, LocationPage> = {
     ],
     proof: [proofSkokieLibrary, proofSkokieNewborn, proofWestRogersPark],
     nearby: ["niles", "morton-grove", "skokie", "glenview"],
-    driveNote: "About fifteen minutes from Skokie. No travel fee.",
+    driveNote: "About fifteen minutes from Skokie.",
   },
 
   winnetka: {
@@ -571,7 +625,7 @@ export const locationPages: Record<string, LocationPage> = {
     heroLabel: "Winnetka Hero Photo",
     intro: [
       "Tovy Photography photographs families, newborns and expecting parents in Winnetka, IL, in natural light at the lakefront, at the Skokie Lagoons, or at home.",
-      "I am based in Skokie, about twenty minutes from Winnetka, and sessions here carry no travel fee.",
+      "I am based in Skokie, about twenty minutes from Winnetka.",
     ],
     content: [
       "Winnetka has two very different looks, and both are wonderful. The lakefront at Tower Road Beach and Elder Lane Beach gives you bluffs, water and big sky. The Skokie Lagoons and Crow Island Woods on the west side of the village give you still water, tall trees and quiet trails.",
@@ -608,7 +662,7 @@ export const locationPages: Record<string, LocationPage> = {
     ],
     proof: [proofWilmetteKeay, proofSkokieNewborn, proofSkokieLibrary],
     nearby: ["wilmette", "northbrook", "highland-park", "glenview"],
-    driveNote: "About twenty minutes from Skokie. No travel fee.",
+    driveNote: "About twenty minutes from Skokie.",
   },
 
   "highland-park": {
@@ -622,7 +676,7 @@ export const locationPages: Record<string, LocationPage> = {
     heroLabel: "Highland Park Hero Photo",
     intro: [
       "Tovy Photography photographs families, newborns and expecting parents in Highland Park, IL, in natural light at the lakefront, in the ravines and woods, or at home.",
-      "I am based in Skokie, about twenty-five minutes away, and a $50 travel fee applies to most Highland Park sessions.",
+      "I am based in Skokie, about twenty-five minutes from Highland Park.",
     ],
     content: [
       "Highland Park is the North Shore at its most dramatic. Rosewood Beach has a long boardwalk, dunes and a wide stretch of sand. The ravines and woods at Heller Nature Center and Millard Park feel like a forest, and Sunset Woods Park sits right in the middle of town with lawns and old trees for a classic golden hour session.",
@@ -643,10 +697,6 @@ export const locationPages: Record<string, LocationPage> = {
         body: "Heller and Millard are beautiful, but the paths down to the water are not stroller friendly. For families with a newborn or a grandparent along, Sunset Woods is the easier choice.",
       },
       {
-        title: "The drive from Skokie is long enough to matter.",
-        body: "Highland Park is past my 10-mile no-fee radius, so a $50 travel fee applies. I mention it up front because I would rather you know before you book.",
-      },
-      {
         title: "Golden hour has to end by sunset in the parks.",
         body: "The Park District's photography permit covers its parks, including Rosewood Beach and Sunset Woods Park, and park use before sunrise or after sunset needs special permission. I plan evening sessions so we finish as the sun goes down. Fort Sheridan is a Lake County forest preserve, and I check its rules separately.",
       },
@@ -655,7 +705,7 @@ export const locationPages: Record<string, LocationPage> = {
       {
         question: "How much does a family photographer in Highland Park cost?",
         answer:
-          "My sessions start at $300 for a 30-minute mini session and go up to $550 for a 90-minute full session, plus a $50 travel fee for Highland Park because it is beyond 10 miles from Skokie. Every package includes edited images in a private online gallery with full print rights.",
+          "My sessions start at $300 for a 30-minute mini session and go up to $550 for a 90-minute full session. Every package includes edited images in a private online gallery with full print rights. A $50 travel fee may apply. If you're curious, just ask!",
       },
       {
         question: "Where are the best places for family photos in Highland Park?",
@@ -690,7 +740,7 @@ export const locationPages: Record<string, LocationPage> = {
       proofSkokieNewborn,
     ],
     nearby: ["winnetka", "northbrook", "wilmette", "glenview"],
-    driveNote: "About twenty-five minutes from Skokie. A $50 travel fee applies.",
+    driveNote: "About twenty-five minutes from Skokie.",
   },
 
   "west-rogers-park": {
@@ -704,7 +754,7 @@ export const locationPages: Record<string, LocationPage> = {
     heroLabel: "West Rogers Park Hero Photo",
     intro: [
       "Tovy Photography is a family, newborn and milestone photographer serving West Rogers Park and West Ridge on Chicago's far north side, in natural light at your home or at neighborhood parks.",
-      "West Rogers Park borders Skokie and Lincolnwood, so I am usually less than ten minutes away and there is no travel fee.",
+      "West Rogers Park borders Skokie and Lincolnwood, so I am usually less than ten minutes away.",
     ],
     content: [
       "West Rogers Park is right next door to Skokie, and in-home sessions are the heart of it. Two-flats, courtyard buildings, bungalows and condos all photograph beautifully when you work with the window light. Staying home means the baby naps on schedule, the toddler has their toys, and the photos look like your real life.",
@@ -740,8 +790,112 @@ export const locationPages: Record<string, LocationPage> = {
       faqKids,
     ],
     proof: [proofWestRogersPark, proofSkokieNewborn, proofDowntownNewborn],
-    nearby: ["skokie", "lincolnwood", "evanston"],
-    driveNote: "Borders Skokie and Lincolnwood. No travel fee.",
+    nearby: ["skokie", "lincolnwood", "evanston", "chicago"],
+    driveNote: "Borders Skokie and Lincolnwood.",
+  },
+
+  chicago: {
+    slug: "chicago",
+    updated: "2026-11-19",
+    name: "Chicago",
+    title: "Chicago Family Photographer, Newborn and Maternity",
+    description:
+      "Chicago family photographer for family, newborn and maternity sessions on the North Side, at home or in a city park, next door to Skokie. From $300.",
+    h1: "Chicago Family Photographer, Newborns and Maternity",
+    heroLabel: "Chicago Hero Photo",
+    intro: [
+      "Tovy Photography is a family photographer in Chicago for families, newborns and expecting parents on the city's North Side, with in-home newborn and family sessions and outdoor sessions in natural light at neighborhood parks and along the lakefront.",
+      `I am based in Skokie, right on the city's northern edge, and packages start at $${site.pricing.mini} for a 30-minute session with 10+ edited images in a private online gallery with full print rights.`,
+    ],
+    content: [
+      "Most of the Chicago families I photograph live on the North Side, in the neighborhoods closest to my home in Skokie: West Ridge and West Rogers Park, Rogers Park, Edgewater, North Park, Albany Park, Lincoln Square and the blocks around them. Two-flats, courtyard buildings, condos and bungalows all work for an in-home family session. I find the brightest window, turn off the overhead lights, and let the morning go the way it usually does.",
+      "I photographed a nine-month family session in a West Rogers Park home that shows what this looks like in the city: a couch, a play mat, a laughing baby lifted up over their parents' heads, and soft light from one big window. Nothing was staged, and the photos look like that family's real life.",
+      "For outdoor family photos in Chicago, we can meet at Loyola Park in Rogers Park, where a walking path runs along Loyola Beach and the lake and sky open up behind you. Legion Park follows the North Branch of the Chicago River and the North Shore Channel Trail, with trees, a riverside path and a prairie natural area that feels far from the city. Indian Boundary Park in West Ridge has a lagoon and old trees, and the West Rogers Park page has more about that corner of the city.",
+      "In the colder months, the Lincoln Park Conservatory and the Garfield Park Conservatory keep the greenery going indoors. I photographed an engagement session at the Garfield Park Conservatory, and the soft light under the glass suits a small family just as well. Both conservatories require a Chicago Park District photography permit for portrait sessions, and Lincoln Park also asks for an entry reservation, so we plan that part ahead.",
+    ],
+    sections: [
+      {
+        heading: "Newborn photos in Chicago",
+        paragraphs: [
+          "Newborn sessions in Chicago happen in your home. A high-rise downtown, a condo in Edgewater or a two-flat in West Ridge all work, because one good window is enough. The baby eats, sleeps and wakes on their own schedule, a big sibling is welcome to help, and nothing needs to be styled or set up. My downtown Chicago newborn gallery shows how that window light can look, with the city right behind the family.",
+          "The sweetest window for newborn photos is 5 to 14 days after birth, so I suggest reaching out in your third trimester to hold a tentative date. Older newborns photograph beautifully too, and the session simply follows the baby.",
+        ],
+      },
+      {
+        heading: "Maternity photos in Chicago",
+        paragraphs: [
+          "For maternity photos in Chicago, the lakefront is where I would start. At Loyola Beach in the last hour before sunset, a long dress, the sand and a wide open sky are all a maternity session needs. When the wind off Lake Michigan is strong, the riverside trail at Legion Park is calmer and greener, and in the colder months the conservatories give you plants and warmth instead of a coat.",
+          "A maternity session at home works in every season. We can photograph you in the nursery you are getting ready, by your brightest window, with your partner and kids if you want them there, and plan your newborn session at the same time.",
+        ],
+      },
+    ],
+    landmarks: [
+      "Loyola Park and Loyola Beach",
+      "Legion Park and the North Shore Channel Trail",
+      "Indian Boundary Park",
+      "Lincoln Park Conservatory (reservation and permit required)",
+      "Garfield Park Conservatory (permit required)",
+    ],
+    why: [
+      {
+        title: "Chicago Park District parks have their own photography rules.",
+        body: "The Park District issues photography permits, and the conservatories require one for every portrait session. I keep sessions simple, one camera and no equipment, and I check what applies to the park we pick before we book.",
+      },
+      {
+        title: "Lakefront wind changes the plan.",
+        body: "Loyola Beach is beautiful, but a breeze off the lake turns hair, dresses and toddler moods unpredictable. I check the forecast the day before and keep Legion Park or your home as the backup.",
+      },
+      {
+        title: "City apartments have more light than you think.",
+        body: "One tall window in a condo or a courtyard building is enough for a newborn or family session. Small rooms make for close, cozy photos, and nobody needs to move furniture across the room.",
+      },
+      {
+        title: "Warm weekends on the lakefront are busy.",
+        body: "Beaches and lakefront paths fill up on sunny Saturday afternoons. Weekday evenings and early weekend mornings give us the light and the space without the crowd.",
+      },
+    ],
+    faqs: [
+      faqCost("Chicago"),
+      {
+        question: "Do you photograph newborns at home in Chicago?",
+        answer:
+          "Yes. Newborn sessions in Chicago happen in your own home, whether that is a high-rise downtown or a two-flat on the North Side, in the room with the best window light. The baby sets the pace, and your home does not need to be tidy or styled.",
+      },
+      {
+        question: "Where can we take maternity photos in Chicago?",
+        answer:
+          "Loyola Beach in Rogers Park is my first suggestion, for sand, water and open sky in the last hour before sunset. Legion Park's riverside trail is calmer when the lake is windy, the Lincoln Park and Garfield Park conservatories work in the colder months with a permit, and your home or nursery is lovely in any season.",
+      },
+      {
+        question: "Where are the best places for family photos in Chicago?",
+        answer:
+          "On the North Side, Loyola Park and Loyola Beach for the lakefront, Legion Park and the North Shore Channel Trail for trees and the river, and Indian Boundary Park for a lagoon and old trees. In winter the Lincoln Park and Garfield Park conservatories keep things green, and your own home is the best spot for newborns and everyday family photos.",
+      },
+      {
+        question: "Do I need a permit for family photos in a Chicago park?",
+        answer:
+          "Often, yes. The Chicago Park District issues photography permits, and the Lincoln Park and Garfield Park conservatories require one for portrait sessions, with an entry reservation at Lincoln Park too. I check the rules for the park we choose before we book.",
+      },
+      {
+        question: "Which parts of Chicago do you photograph?",
+        answer:
+          "Mostly the North Side, closest to my home in Skokie: West Ridge and West Rogers Park, Rogers Park, Edgewater, North Park, Albany Park and Lincoln Square, plus in-home newborn sessions downtown. If you live somewhere else in the city, just ask and I will tell you honestly whether it works.",
+      },
+      faqNewbornTiming,
+    ],
+    proof: [
+      {
+        ...proofWestRogersPark,
+        blurb: "Shot in a home on Chicago's North Side: a nine-month milestone with cuddles, play and window light.",
+      },
+      proofDowntownNewborn,
+      {
+        ...proofGarfield,
+        blurb: "An engagement session under the glass at the Garfield Park Conservatory, soft indoor light in any season.",
+      },
+    ],
+    nearby: ["west-rogers-park", "skokie", "evanston", "lincolnwood"],
+    driveNote: "Skokie borders Chicago's North Side.",
   },
 };
 
