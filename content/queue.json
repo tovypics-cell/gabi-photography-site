@@ -906,6 +906,70 @@
       "searchVolume": null
     },
     {
+      "slug": "rewrite-outdoor-family-locations-2",
+      "type": "rewrite",
+      "primaryKeyword": "outdoor family photo locations",
+      "target": {
+        "url": "/blog/outdoor-family-photo-locations-north-shore-chicago",
+        "file": "src/lib/blog-data.ts"
+      },
+      "sourceDraft": null,
+      "status": "queued",
+      "pr": null,
+      "phase": 0,
+      "notes": "From the 2026-11-29 weekly review (fix list F-003). Search Console 11-01 to 11-28: 96 impressions at 7.4, 2 clicks. Second pass (the first was PR #32, 2026-10-12). Add a short permit note per park only where the park's own site states one, and link each town that has a town page. The post also showed at 2.3 for 'maternity photos outside in north shore', so add one maternity line that links /sessions/maternity-photography. Keep Gabi's paragraphs and the existing H3s. Say she has photographed a place only if gallery-data.ts shows it. Set updated to the publish date.",
+      "addedAt": "2026-12-01",
+      "searchVolume": null
+    },
+    {
+      "slug": "rewrite-maternity-cost-guide",
+      "type": "rewrite",
+      "primaryKeyword": "maternity photoshoot cost",
+      "target": {
+        "url": "/blog/maternity-photoshoot-cost-chicago",
+        "file": "src/lib/blog-posts-seo.ts"
+      },
+      "sourceDraft": null,
+      "status": "queued",
+      "pr": null,
+      "phase": 0,
+      "notes": "From the 2026-11-29 weekly review (fix list F-003). Search Console 11-01 to 11-28: 29 impressions at 4.5, 1 click. Mostly a snippet fix: the title carries no price, so put the $300 to $550 range in seoTitle (60 characters or fewer in total, no brand) and keep it first in seoDescription. Link the rewritten /sessions/maternity-photography if the post does not already. Prices only from site.pricing ($300, $425, $550); keep the outside price range already on the page and add no new figures. Keep every section and FAQ. Set updated to the publish date. npm run check:pricing and check:headings must pass.",
+      "addedAt": "2026-12-01",
+      "searchVolume": 210
+    },
+    {
+      "slug": "rewrite-newborn-cost-guide",
+      "type": "rewrite",
+      "primaryKeyword": "newborn photography cost",
+      "target": {
+        "url": "/blog/newborn-photography-cost-chicago-north-shore",
+        "file": "src/lib/blog-posts-seo.ts"
+      },
+      "sourceDraft": null,
+      "status": "queued",
+      "pr": null,
+      "phase": 0,
+      "notes": "From the 2026-11-29 weekly review (fix list F-003). Search Console 11-01 to 11-28: 24 impressions at 8.0, 1 click. Same snippet fix as rewrite-family-cost-guide: the $300 to $550 range in seoTitle (60 characters or fewer in total, no brand) and in the first sentence. Link the rewritten /sessions/newborn-photography if the post does not already. Prices only from site.pricing; keep the outside price range already on the page and add no new figures. Keep every section and FAQ. Set updated to the publish date. npm run check:pricing and check:headings must pass.",
+      "addedAt": "2026-12-01",
+      "searchVolume": 320
+    },
+    {
+      "slug": "rewrite-what-to-wear-family",
+      "type": "rewrite",
+      "primaryKeyword": "family photo outfits",
+      "target": {
+        "url": "/blog/what-to-wear-family-photo-session",
+        "file": "src/lib/blog-data.ts"
+      },
+      "sourceDraft": null,
+      "status": "queued",
+      "pr": null,
+      "phase": 0,
+      "notes": "From the 2026-11-29 weekly review (fix list F-003). Search Console 11-01 to 11-28: 22 impressions at 14.8, 0 clicks. The page already covers the seasons; strengthen the winter and holiday card part and link /sessions/christmas-mini-sessions while that page is live. Keep Gabi's paragraphs, and keep the title unless it goes over 60 characters. A national how-to topic, so it sits last among the rewrites. Set updated to the publish date.",
+      "addedAt": "2026-12-01",
+      "searchVolume": 12100
+    },
+    {
       "slug": "how-to-prepare-for-family-photos",
       "type": "guide",
       "primaryKeyword": "how to prepare for family photos",
