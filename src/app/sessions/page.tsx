@@ -8,7 +8,7 @@ import { site, serviceJsonLd, ogImages, formatLongDate } from "@/lib/site";
 export const metadata: Metadata = {
   title: pageTitle("Sessions and Pricing in Skokie"),
   description:
-    "Family, newborn, maternity, milestone and event photography from $300, plus headshots on request. Sessions in Skokie and the North Shore.",
+    "Family photography pricing and newborn photography pricing in Skokie: $300, $425 or $550 with edited images included. Events and headshots on request.",
   alternates: {
     canonical: "https://tovyphotography.com/sessions",
   },
@@ -127,10 +127,43 @@ const packages = [
   },
 ];
 
-const faqs = [
+const familyCostGuide = "/blog/how-much-do-family-photos-cost-north-shore";
+const newbornCostGuide = "/blog/newborn-photography-cost-chicago-north-shore";
+
+// One row per package for the price table, read from the packages list above so the
+// table can never disagree with the cards.
+const priceRows = packages.map((pkg) => {
+  const text = pkg.features.map((f) => f.text).join(" ");
+  const minutes = text.match(/(\d+)-minute/);
+  const images = text.match(/(\d+\+) edited/);
+  return {
+    name: pkg.name,
+    price: pkg.price,
+    length: minutes ? `${minutes[1]} minutes` : "Custom",
+    images: images ? images[1] : "Custom",
+  };
+});
+
+const faqs: { q: string; a: string; link?: { href: string; label: string } }[] = [
   {
     q: "How much does a photo session cost?",
     a: "Sessions start at $300 for a 30-minute Mini Session with 10+ edited images. The Classic Session is $425 for 60 minutes and 25+ images, and the Full Session is $550 for 90 minutes and 40+ images. Tailored sessions for events and special occasions are quoted on request.",
+  },
+  {
+    q: "How much do family photos cost with Tovy Photography?",
+    a: "Family photos with Tovy Photography cost $300 for a 30-minute Mini Session with 10+ edited images, $425 for a 60-minute Classic Session with 25+ images, or $550 for a 90-minute Full Session with 40+ images. Every session includes an online gallery and full rights to print and share. The Classic Session is the most popular.",
+    link: {
+      href: familyCostGuide,
+      label: "See how family photo prices compare on the North Shore",
+    },
+  },
+  {
+    q: "How much does newborn photography cost?",
+    a: "My newborn sessions cost $300 for a 30-minute Mini Session with 10+ edited images, $425 for a 60-minute Classic Session with 25+ images, or $550 for a 90-minute Full Session with 40+ images. I come to your home, and every session includes an online gallery and full rights to print and share.",
+    link: {
+      href: newbornCostGuide,
+      label: "See what newborn photography costs in Chicago and the North Shore",
+    },
   },
   {
     q: "Do you offer headshots?",
@@ -206,6 +239,15 @@ export default function SessionsPage() {
           <h1 className="font-[family-name:var(--font-cormorant)] text-4xl md:text-6xl mb-6 text-charcoal">
             Sessions &amp; Pricing
           </h1>
+          <p className="text-charcoal text-lg leading-relaxed mb-4">
+            My family photography pricing and newborn photography pricing are
+            the same: $300 for a 30-minute Mini Session with 10+ edited images,
+            $425 for a 60-minute Classic Session with 25+ images, or $550 for a
+            90-minute Full Session with 40+ images. Family sessions happen at
+            your home or outdoors, newborn sessions happen in your home, and
+            every session includes an online gallery and full rights to print
+            and share.
+          </p>
           <p className="text-charcoal text-lg leading-relaxed mb-4">
             I&apos;m Gabi, a Skokie-based photographer offering family, newborn,
             maternity, milestone and event sessions, plus headshots on request,
@@ -359,6 +401,67 @@ export default function SessionsPage() {
           </div>
           <div className="mx-auto max-w-3xl my-16 border-t border-charcoal/10 pt-12">
             <h3 className="font-[family-name:var(--font-cormorant)] text-2xl md:text-3xl mb-4 text-charcoal">
+              How much do family photos cost?
+            </h3>
+            <p className="mb-6 text-charcoal-light leading-relaxed">
+              My family photo sessions cost $300, $425 or $550, depending on how
+              much time your family needs. The edited digital images, an online
+              gallery and full rights to print and share are included in every
+              package. To see how that compares with other photographers nearby,
+              read my guide to{" "}
+              <Link
+                href={familyCostGuide}
+                className="text-sage-dark underline underline-offset-4"
+              >
+                how much family photos cost on the North Shore
+              </Link>
+              .
+            </p>
+            <div className="mb-10 overflow-x-auto">
+              <table className="w-full border-collapse text-left text-sm text-charcoal-light">
+                <caption className="sr-only">
+                  Tovy Photography session prices, lengths and edited image counts
+                </caption>
+                <thead>
+                  <tr className="border-b border-charcoal/20 text-xs uppercase tracking-wider text-charcoal">
+                    <th scope="col" className="py-3 pr-4 font-medium">Session</th>
+                    <th scope="col" className="py-3 pr-4 font-medium">Price</th>
+                    <th scope="col" className="py-3 pr-4 font-medium">Length</th>
+                    <th scope="col" className="py-3 font-medium">Edited images</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {priceRows.map((row) => (
+                    <tr key={row.name} className="border-b border-charcoal/10">
+                      <th scope="row" className="py-3 pr-4 font-medium text-charcoal">
+                        {row.name}
+                      </th>
+                      <td className="py-3 pr-4">{row.price}</td>
+                      <td className="py-3 pr-4">{row.length}</td>
+                      <td className="py-3">{row.images}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <h3 className="font-[family-name:var(--font-cormorant)] text-2xl md:text-3xl mb-4 text-charcoal">
+              How much does newborn photography cost?
+            </h3>
+            <p className="mb-8 text-charcoal-light leading-relaxed">
+              My newborn sessions cost the same as every other session: $300 for
+              a 30-minute Mini Session, $425 for a 60-minute Classic Session or
+              $550 for a 90-minute Full Session. I come to your home, and the
+              edited digital images are included. For the wider picture, read my
+              guide to{" "}
+              <Link
+                href={newbornCostGuide}
+                className="text-sage-dark underline underline-offset-4"
+              >
+                newborn photography cost in Chicago and the North Shore
+              </Link>
+              .
+            </p>
+            <h3 className="font-[family-name:var(--font-cormorant)] text-2xl md:text-3xl mb-4 text-charcoal">
               Do you take headshots near Skokie?
             </h3>
             <p className="mb-8 text-charcoal-light leading-relaxed">
@@ -453,7 +556,21 @@ export default function SessionsPage() {
                       <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
                     </svg>
                   </summary>
-                  <p className="px-6 pb-5 text-charcoal-light leading-relaxed">{f.a}</p>
+                  <p className="px-6 pb-5 text-charcoal-light leading-relaxed">
+                    {f.a}
+                    {f.link && (
+                      <>
+                        {" "}
+                        <Link
+                          href={f.link.href}
+                          className="text-sage-dark underline underline-offset-4"
+                        >
+                          {f.link.label}
+                        </Link>
+                        .
+                      </>
+                    )}
+                  </p>
                 </details>
               </ScrollReveal>
             ))}

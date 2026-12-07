@@ -455,7 +455,10 @@
     {
       "slug": "rewrite-sessions-pricing",
       "type": "rewrite",
-      "status": "queued",
+      "status": "in_review",
+      "branch": "content/rewrite-sessions-pricing",
+      "pr": 88,
+      "updatedAt": "2026-12-07",
       "phase": 4,
       "primaryKeyword": "how much do family photos cost",
       "target": {
@@ -502,14 +505,15 @@
       "type": "guide",
       "primaryKeyword": "maternity photo locations north shore",
       "sourceDraft": null,
-      "status": "in_review",
+      "status": "published",
       "branch": "content/best-maternity-photo-locations-north-shore",
       "pr": 87,
       "updatedAt": "2026-12-03",
       "plan": 43,
       "notes": "The plan says a draft exists, but it is not on this Mac. Moved up 2026-12-02 (Omer): Search Console 11-03 to 11-30 shows about 10 North Shore maternity and newborn searches just off page one: /sessions/maternity-photography is at 6.1 for 'north shore outdoor maternity photos', 10 for 'maternity photographer in north shore', 16 to 21 for 'north shore maternity photoshoot', 'north shore outside maternity photographer' and 'maternity photo session in north shore', and the outdoor family locations post is at 3.1 for 'maternity photos outside in north shore'. 'when to take maternity photos' has 1,300 US searches a month. This guide answers where to take maternity photos on the North Shore (use the words 'North Shore' and 'outdoor maternity photos' in the title or H1). Link to /sessions/maternity-photography for booking and do not compete with it for 'maternity photographer' searches. Name only places she has photographed in past tense; others in future tense.",
       "phase": 0,
-      "searchVolume": null
+      "searchVolume": null,
+      "publishedAt": "2026-12-03"
     },
     {
       "slug": "rewrite-mini-sessions",
