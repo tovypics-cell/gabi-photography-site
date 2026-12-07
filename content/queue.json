@@ -455,7 +455,10 @@
     {
       "slug": "rewrite-sessions-pricing",
       "type": "rewrite",
-      "status": "queued",
+      "status": "in_review",
+      "branch": "content/rewrite-sessions-pricing",
+      "pr": null,
+      "updatedAt": "2026-12-07",
       "phase": 4,
       "primaryKeyword": "how much do family photos cost",
       "target": {
