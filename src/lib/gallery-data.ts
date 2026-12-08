@@ -8,6 +8,8 @@ export interface Shoot {
   category: string;
   coverImage: string | null; // null = placeholder
   description: string;
+  // Optional search-result description (meta + share card). The visible page keeps `description`.
+  seoDescription?: string;
   images: GalleryImage[];
 }
 
@@ -25,6 +27,7 @@ export const shoots: Shoot[] = [
     category: "Family",
     coverImage: "/photos/keay-nature-center-wilmette-family-session/cover-family.jpg",
     description: "Wooded trails, golden light, and a family that came to have fun. Keay Nature Center in Wilmette did the rest.",
+    seoDescription: "Family photography at Keay Nature Center in Wilmette: wooded trails, golden light and a relaxed outdoor session with Tovy Photography on the North Shore.",
     images: [
       { src: "/photos/keay-nature-center-wilmette-family-session/01.jpg", alt: "Wilmette family photographer at Keay Nature Center, family of four cheek to cheek under green canopy in summer light" },
       { src: "/photos/keay-nature-center-wilmette-family-session/02.jpg", alt: "Family of four cuddling on white blanket in tall prairie grasses during Wilmette outdoor family photo session" },
@@ -90,6 +93,7 @@ export const shoots: Shoot[] = [
     category: "Family",
     coverImage: "/photos/glickman-family/05-family-walking-plaza.jpg",
     description: "Inside the stacks and outside on the library grounds, an afternoon full of giggles and exploration.",
+    seoDescription: "Family photography at the Skokie Public Library, inside the stacks and out on the library grounds, from Tovy Photography, a Skokie family photographer.",
     images: [
       { src: "/photos/glickman-family/05-family-walking-plaza.jpg", alt: "Parents swinging toddler between them on brick plaza, playful family session" },
       { src: "/photos/glickman-family/04-family-sculpture.jpg", alt: "Family portrait by sculpture outside Skokie Library, outdoor family photography" },
@@ -149,6 +153,7 @@ export const shoots: Shoot[] = [
     category: "Newborn",
     coverImage: "/photos/cooper-family/12-parents-newborn-window.jpg",
     description: "A cozy in-home newborn session in Skokie, the whole family meeting their newest addition.",
+    seoDescription: "An in-home newborn session in Skokie: natural window light and the whole family meeting baby Billie. Newborn photography by Tovy Photography.",
     images: [
       { src: "/photos/cooper-family/12-parents-newborn-window.jpg", alt: "Parents holding newborn by window, natural light newborn photography" },
       { src: "/photos/cooper-family/06-siblings-baby.jpg", alt: "Big sisters smiling with newborn baby, sibling newborn photography" },
@@ -175,6 +180,7 @@ export const shoots: Shoot[] = [
     category: "Newborn",
     coverImage: "/photos/nemsick-family/06-dad-baby-window.jpg",
     description: "A dreamy downtown session with city skyline views and baby Henry at one month old.",
+    seoDescription: "A downtown Chicago newborn session with city skyline views and baby Henry at one month old. Natural light newborn photography by Tovy Photography.",
     images: [
       { src: "/photos/nemsick-family/06-dad-baby-window.jpg", alt: "Father holding newborn by window with city skyline, downtown newborn photography" },
       { src: "/photos/nemsick-family/04-baby-skyline-window.jpg", alt: "Newborn held by parents with city skyline, urban newborn photography" },
@@ -198,6 +204,7 @@ export const shoots: Shoot[] = [
     category: "Newborn",
     coverImage: "/photos/hoffman-family/08-parents-baby-window.jpg",
     description: "Warm neutrals, big sibling energy, and tiny baby Ava at just two weeks old.",
+    seoDescription: "An in-home newborn lifestyle session with warm neutrals, a proud big sibling and baby Ava at two weeks old. Natural light newborn photography.",
     images: [
       { src: "/photos/hoffman-family/08-parents-baby-window.jpg", alt: "Parents holding newborn between them by window, intimate newborn photography" },
       { src: "/photos/hoffman-family/04-dad-baby-window.jpg", alt: "Father gazing at newborn by window, dad and baby portrait" },
@@ -250,6 +257,7 @@ export const shoots: Shoot[] = [
     category: "Milestone",
     coverImage: "/photos/shilo-upshirin-birthday/10-farm-cake-candles.jpg",
     description: "A farm-themed birthday party and Upshirin celebration: first haircut, family love, and frosting-covered smiles.",
+    seoDescription: "A farm-themed third birthday and upsherin (first haircut) celebration with family, tradition and frosting. Milestone photography by Tovy Photography.",
     images: [
       { src: "/photos/shilo-upshirin-birthday/05-grandma-kiss-cake.jpg", alt: "Grandmother kissing birthday girl with cake on her face, emotional milestone photography" },
       { src: "/photos/shilo-upshirin-birthday/07-family-embrace-bw.jpg", alt: "Family embracing during Upshirin ceremony in black and white, first haircut tradition" },
@@ -270,6 +278,7 @@ export const shoots: Shoot[] = [
     category: "Event",
     coverImage: "/photos/stolberg-bar-mitzvah/01-opening-the-ark.jpg",
     description: "An NFL-themed celebration with all the tradition, pride, and joy of becoming a Bar Mitzvah.",
+    seoDescription: "Bar Mitzvah photography at the synagogue and the NFL-themed celebration that followed: the tradition, the pride and the joy of the day.",
     images: [
       { src: "/photos/stolberg-bar-mitzvah/01-opening-the-ark.jpg", alt: "Bar Mitzvah boy opening the Torah ark, dramatic synagogue photography" },
       { src: "/photos/stolberg-bar-mitzvah/02-family-portrait-ark.jpg", alt: "Family portrait in front of the Torah ark, Bar Mitzvah family photography" },

@@ -107,13 +107,17 @@ export default function HeroSlideshow() {
               
               {/* Text — left side */}
               <div className="relative z-20 py-28 lg:py-36 pr-8">
-                <p className="mb-6 text-sm font-medium uppercase tracking-[0.25em] text-charcoal/50">
+                {/* SEO: the search line is the H1; the inline style keeps the global heading font and line height off it so it looks like the old eyebrow */}
+                <h1
+                  className="mb-6 text-sm font-medium uppercase tracking-[0.25em] text-charcoal/50"
+                  style={{ fontFamily: "var(--font-sans)", lineHeight: "1.25rem" }}
+                >
                   Skokie Family &amp; Newborn Photographer
-                </p>
-                
-                <h1 className="font-[family-name:var(--font-cormorant)] text-5xl lg:text-6xl xl:text-7xl leading-[0.95] text-white mb-10">
-                  Seeing the good in <em className="italic">your</em> world
                 </h1>
+                
+                <p className="font-[family-name:var(--font-cormorant)] text-5xl lg:text-6xl xl:text-7xl leading-[1.2] text-white mb-10">
+                  Seeing the good in <em className="italic">your</em> world
+                </p>
 
                 <p className="mb-3 text-sm font-medium uppercase tracking-[0.2em] text-charcoal/60">
                   Families. Newborns.
