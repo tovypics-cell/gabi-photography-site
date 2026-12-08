@@ -110,7 +110,7 @@ export default function HeroSlideshow() {
                 {/* SEO: the search line is the H1; the inline style keeps the global heading font and line height off it so it looks like the old eyebrow */}
                 <h1
                   className="mb-6 text-sm font-medium uppercase tracking-[0.25em] text-charcoal/50"
-                  style={{ fontFamily: "var(--font-sans)", lineHeight: "1.25rem" }}
+                  style={{ fontFamily: "var(--font-sans)", lineHeight: "1.25rem", fontWeight: 500 }}
                 >
                   Skokie Family &amp; Newborn Photographer
                 </h1>
