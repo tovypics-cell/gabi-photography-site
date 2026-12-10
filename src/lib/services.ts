@@ -951,6 +951,7 @@ export const services: Record<string, ServicePage> = {
     ],
     related: [
       { label: "View the Event Gallery", href: "/gallery/event" },
+      { label: "Bar Mitzvah Photo Timeline", href: "/blog/bar-mitzvah-photo-timeline" },
       { label: "Milestone Photography", href: "/sessions/milestone-photography" },
       { label: "Birthday Party Photography", href: "/sessions/birthday-party-photography" },
       { label: "What Is an Upsherin?", href: "/blog/what-is-an-upsherin" },

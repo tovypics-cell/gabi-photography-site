@@ -654,8 +654,10 @@
       "type": "guide",
       "primaryKeyword": "bar mitzvah photos",
       "sourceDraft": null,
-      "status": "queued",
+      "status": "in_review",
+      "branch": "content/bar-mitzvah-photo-timeline",
       "pr": null,
+      "updatedAt": "2026-12-10",
       "phase": 2,
       "notes": "A photo timeline for the day: tallit, Torah, family groupings, the party. Built from the Stolberg gallery. Answer 'what photos do you take at a bar mitzvah'.",
       "searchVolume": 170

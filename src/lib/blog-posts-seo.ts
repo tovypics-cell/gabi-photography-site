@@ -997,7 +997,7 @@ export const seoBlogPosts: BlogPost[] = [
 
 <p>A small upsherin at home usually fits one of my regular sessions. The Classic is $425 for 60 minutes with 25+ edited images, and the Full is $550 for 90 minutes with 40+ images. If the upsherin is part of a larger party and you want the whole celebration covered, I quote it per event as a Tailored session, based on the hours and the schedule. Every session includes a private online gallery and full print rights. A $50 travel fee may apply. If you're curious, just ask! All of my packages are on the <a href="/sessions">sessions and pricing page</a>.</p>
 
-<p>An upsherin is often the first of the family celebrations I get to photograph for a child. Years later comes the next one, and you can read how I approach it on my <a href="/sessions/bar-mitzvah-photography">Bar and Bat Mitzvah photography page</a>.</p>
+<p>An upsherin is often the first of the family celebrations I get to photograph for a child. Years later comes the next one, and you can read how I approach it on my <a href="/sessions/bar-mitzvah-photography">Bar and Bat Mitzvah photography page</a>, or walk through the day in my <a href="/blog/bar-mitzvah-photo-timeline">Bar Mitzvah photo timeline</a>.</p>
 
 <h2>Planning an upsherin?</h2>
 
@@ -1262,6 +1262,122 @@ export const seoBlogPosts: BlogPost[] = [
 <h2>Not sure which location fits you?</h2>
 
 <p>Tell me your due date, your town and whether you picture water, flowers, trees or your own living room. I will suggest a place and a time of day that fit how you are feeling. You can read how my sessions work on the <a href="/sessions/maternity-photography">maternity photography page</a>, or <a href="/contact">get in touch</a> and we will plan it together.</p>
+`,
+  },
+  {
+    slug: "bar-mitzvah-photo-timeline",
+    title: "Bar Mitzvah Photos: A Photo Timeline for the Day",
+    excerpt:
+      "The Bar Mitzvah photos I plan for, in the order they happen: getting ready, the tallit and the Torah, family groupings, and the party.",
+    date: "2026-12-10",
+    category: "Events",
+    image: "/photos/stolberg-bar-mitzvah/03-father-son-torah.jpg",
+    imageAlt: "A Bar Mitzvah boy in a tallit and his father smiling together behind an open Torah scroll",
+    showsPrices: true,
+    seoTitle: "Bar Mitzvah Photos: A Timeline From Tallit to Party",
+    seoDescription:
+      "What Bar Mitzvah photos should you plan for? A simple timeline: getting ready, the tallit and Torah, family groupings, the party and the details.",
+    faqs: [
+      {
+        question: "What photos do you take at a Bar Mitzvah?",
+        answer:
+          "I plan Bar Mitzvah photos in the order the day happens: getting ready, the tallit going on, the Torah, family groupings, the celebration and the details. Where photography is not allowed during the service, those moments move to a portrait session before the day.",
+      },
+      {
+        question: "Can you take Bar Mitzvah photos during a Shabbat service?",
+        answer:
+          "That depends on your synagogue, and many do not allow photography during a Shabbat service. In that case we photograph the tallit and Torah portraits on a weekday before, sometimes on the bimah with the rabbi's permission, and I cover the celebration afterward.",
+      },
+      {
+        question: "When should Bar Mitzvah family photos be taken?",
+        answer:
+          "Early, before the party starts. Everyone is fresh and dressed, and grandparents and out-of-town relatives are all in one place. Once the music starts, people scatter and the groupings get much harder to gather.",
+      },
+      {
+        question: "What should be on a Bar Mitzvah photo list?",
+        answer:
+          "Start with the honoree alone, then with each parent, with siblings, with grandparents, and with the whole immediate family. Add the extended family groups and the honoree's friends, and the details you chose for the day, like the program and the table settings.",
+      },
+      {
+        question: "How much do Bar Mitzvah photos cost?",
+        answer:
+          "I quote each celebration on the hours of coverage and the schedule. A portrait session before the day uses my standard session packages, which start at $300.",
+      },
+    ],
+    content: `
+<p>Bar Mitzvah photos follow the day in order: getting ready, the tallit going on, the Torah, the family groupings, and then the party and its details. I am Gabi, a photographer in Skokie, and this is the timeline I plan with families, built from <a href="/gallery/event/stolberg-bar-mitzvah-noam">Noam's Bar Mitzvah</a>, which I photographed at the synagogue and through the NFL-themed celebration that followed.</p>
+
+<img src="/photos/stolberg-bar-mitzvah/10-putting-on-tallit.jpg" alt="Black and white photo of a Bar Mitzvah boy putting on his tallit beside the Torah scroll, with an adult's hand helping at his shoulder" loading="lazy" />
+
+<h2>What photos do you take at a Bar Mitzvah?</h2>
+
+<p>I take the photos that tell the whole day, not just the posed ones. That means the quiet moments before anything starts, the tradition itself, the people who came for him, and the celebration. A Bar Mitzvah has its own rhythm, and when the photo plan follows that rhythm, nobody has to stop the day for the camera.</p>
+
+<p>Most families ask for one of three things: a portrait session before the big day, coverage of a ceremony where photography is permitted, or coverage of the party. Many combine them. Here is how the photos fall across the day.</p>
+
+<h2>A Bar Mitzvah photo timeline, from getting ready to the party</h2>
+
+<h3>What Bar Mitzvah photos are taken before the ceremony?</h3>
+
+<p>Getting-ready photos come first. A tie being straightened, a jacket being buttoned by the window, a parent's hand on a shoulder. At Noam's Bar Mitzvah, some of my favorite frames are from these few minutes, while his dad was helping him get ready. These photos are calm and close, and they set the tone for the gallery.</p>
+
+<h3>When do you take the tallit and Torah photos?</h3>
+
+<p>The tallit and Torah photos happen at the heart of the day: the tallit going on, the ark opening, the Torah being read and held. If your synagogue allows photography during the ceremony, I photograph these as they happen, quietly and without flash. If it does not, we recreate them in a portrait session before the day, which often gives us more time and better angles.</p>
+
+<img src="/photos/stolberg-bar-mitzvah/03-father-son-torah.jpg" alt="A Bar Mitzvah boy in a tallit and his father smiling together behind an open Torah scroll" loading="lazy" />
+
+<p>Ask for the frames that matter to your family: the honoree with each parent at the Torah, with the rabbi, holding the Torah on his own. Those are the ones families come back to.</p>
+
+<h3>When should we take Bar Mitzvah family photos?</h3>
+
+<p>Take the family photos early, before the party pulls everyone away. Everyone is fresh, dressed and in one place, including the grandparents and the cousins who traveled in. We build a short list in advance, so nobody is missed and nobody waits long. The ark or the sanctuary makes a beautiful backdrop when the synagogue allows it.</p>
+
+<img src="/photos/stolberg-bar-mitzvah/02-family-portrait-ark.jpg" alt="A Bar Mitzvah family of five smiling together in front of the synagogue ark" loading="lazy" />
+
+<p>Leave a little room on the list for fun. Some of the best photos from Noam's day came right after the formal groupings, when the men around him lifted him up in the air and everyone burst out laughing.</p>
+
+<img src="/photos/stolberg-bar-mitzvah/04-men-carrying-noam.jpg" alt="Five men in suits lifting a laughing Bar Mitzvah boy in front of the synagogue ark" loading="lazy" />
+
+<h3>What Bar Mitzvah party photos should we plan for?</h3>
+
+<p>Plan for the moments your celebration is built around. If you have a hora, candle lighting or speeches, tell me when they happen, so I am in the right spot before they start. Between those, I photograph the room as it fills, the honoree with his friends, and the grandparents watching from the side. I blend in and keep the energy fun, so people forget the camera.</p>
+
+<h3>Which Bar Mitzvah details should be photographed?</h3>
+
+<p>Photograph the details you chose for the day, ideally before guests arrive. At Noam's Bar Mitzvah that meant an NFL-themed program, a custom football, gold name letters and navy and gold table settings. Details are the first things to be moved or cleared, so I photograph them early while the room is still set.</p>
+
+<img src="/photos/stolberg-bar-mitzvah/15-table-setting-detail.jpg" alt="A white napkin with a gold monogram letter N beside gold forks and a stack of navy plates with gold rims" loading="lazy" />
+
+<h2>Planning Bar Mitzvah photos around the synagogue</h2>
+
+<h3>Can you take Bar Mitzvah photos during a Shabbat service?</h3>
+
+<p>That depends on your synagogue, and many do not allow photography during a Shabbat service. When that is the case, we photograph the tallit and Torah portraits on a weekday before the Bar Mitzvah, sometimes on the bimah with the rabbi's permission, and I cover the celebration afterward. I will ask what your synagogue allows before we plan anything.</p>
+
+<h3>Should we do Bar Mitzvah portraits before the day?</h3>
+
+<p>Yes, if the service is on Shabbat or if you want relaxed photos without the pressure of the day. A portrait session before the Bar Mitzvah gives the honoree time to settle in front of the camera, and it means the tallit, Torah and family photos are already done when the day comes. Pre-event portrait sessions use my standard session packages, starting at $300. The day itself is quoted per event, based on the hours of coverage and the schedule.</p>
+
+<h2>A Bar Mitzvah family photo list to start from</h2>
+
+<p>This is the list I send families to edit. Cross off what does not fit and add who I am missing.</p>
+
+<ul>
+<li>The honoree on his own, in the tallit and with the Torah</li>
+<li>The honoree with each parent, and with both parents together</li>
+<li>The honoree with his siblings</li>
+<li>The immediate family together</li>
+<li>Each set of grandparents with the honoree</li>
+<li>Aunts, uncles and cousins, side by side</li>
+<li>The honoree with the rabbi or the tutor who prepared him</li>
+<li>The honoree with his friends</li>
+<li>The details: the program, the table settings, anything made just for the day</li>
+</ul>
+
+<h2>Planning your Bar Mitzvah photos</h2>
+
+<p>Send me the date, the venue and a rough schedule, and I will reply with a plan for the photos and a quote. You can read how I cover celebrations on my <a href="/sessions/bar-mitzvah-photography">Bar and Bat Mitzvah photography page</a>, see the whole day in <a href="/gallery/event/stolberg-bar-mitzvah-noam">Noam's Bar Mitzvah gallery</a>, or <a href="/contact">get in touch</a> and we will plan it together. If you have a younger child too, my post on <a href="/blog/what-is-an-upsherin">what an upsherin is</a> covers an earlier family celebration.</p>
 `,
   },
 ];
