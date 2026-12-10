@@ -455,7 +455,7 @@
     {
       "slug": "rewrite-sessions-pricing",
       "type": "rewrite",
-      "status": "in_review",
+      "status": "published",
       "branch": "content/rewrite-sessions-pricing",
       "pr": 88,
       "updatedAt": "2026-12-07",
@@ -468,7 +468,8 @@
       "sourceDraft": null,
       "notes": "From the OpenSEO AI tracker 2026-11-04: no AI engine named or cited Tovy for 'how much do family photos cost in Chicago', and only Gemini cited her for newborn and maternity cost. The pages AI cites for these questions are photographers' own pricing pages (abigailjoycephotography.com/prices/family-photo-prices/, thekidographer.com/pricing, jennygrimm.com/pricing, marleneclaytonphoto.com/pricing, taylorlynnstudios.com/pricing) and Thumbtack's Chicago cost page, not blog cost guides. This page is her pricing page already. Make it the citable answer: under the H1 add a two-sentence summary that states what a family session and a newborn session cost and what each includes, using only the packages list on this page (site.pricing mirrors it); add a compact price table if the page does not already have one; add two FAQs, 'How much do family photos cost with Tovy Photography?' and 'How much does newborn photography cost?', each answered from the packages list, with a link to the matching cost guide for outside ranges. Keep the title 'Sessions and Pricing in Skokie', the URL, every package, the 'Prices current as of' line and all existing copy. npm run check:pricing must pass. ChatGPT search test 2026-11-29 (clean runs): 'photography pricing' was in ChatGPT's own searches in 25% of all runs, 'photographer pricing' 14%, 'family photography pricing' 8%, 'newborn photography pricing' 7%. For the five cost questions (10 runs) /sessions came back in 2 runs, and no business was named. Use the words 'family photography pricing' and 'newborn photography pricing' in the two-sentence summary and in the description. The title and H1 stay as they are.",
       "addedAt": "2026-11-04",
-      "searchVolume": 140
+      "searchVolume": 140,
+      "publishedAt": "2026-12-07"
     },
     {
       "slug": "rewrite-bar-mitzvah-photography",
