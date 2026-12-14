@@ -106,19 +106,45 @@ const faqKids: Faq = {
 export const locationPages: Record<string, LocationPage> = {
   skokie: {
     slug: "skokie",
-    updated: "2026-10-28",
+    updated: "2026-12-14",
     name: "Skokie",
     title: "Skokie Family and Newborn Photographer",
     description:
-      "Skokie family, newborn and milestone photographer. Natural light sessions at home or at Skokie parks. Sessions from $300 with full print rights.",
+      "Family, newborn and maternity photo sessions in Skokie, IL, at home, at Emily Oaks, the Sculpture Park or the library. Sessions from $300.",
     h1: "Skokie Family Photographer",
     heroLabel: legacyLocationData.skokie.heroLabel,
     intro: [
-      "Tovy Photography is a Skokie-based family, newborn and milestone photographer working in natural light, at your home or at a Skokie park.",
-      "Skokie is where I live, so sessions here mean familiar parks and a photographer who knows which corner of Emily Oaks glows at 6 pm.",
+      "Tovy Photography is a photographer in Skokie, IL for families, newborns and expecting parents, with newborn sessions in your own Skokie home and family and maternity sessions in natural light at Emily Oaks Nature Center, the Skokie Northshore Sculpture Park, Laramie Park or the Skokie Public Library.",
+      `Skokie is where I live, so sessions here mean familiar parks and a photographer who knows which corner of Emily Oaks glows at 6 pm. Packages start at $${site.pricing.mini}, and my [sessions and pricing page](/sessions) has the full list.`,
     ],
-    content: legacyLocationData.skokie.content.filter((p) => !p.startsWith("Tovy Photography is a Skokie-based")),
-    landmarks: legacyLocationData.skokie.landmarks,
+    // Gabi's legacy paragraphs, word for word (em dashes replaced per the brand rule), with the
+    // Skokie Public Library session and the homepage link added between them.
+    content: [
+      "As a Skokie-based family and newborn photographer, I'm deeply rooted in this community. Skokie is home. It's where I raise my family, where I know every park's best golden hour spot, and where I've built relationships with families who trust me to capture their most meaningful moments.",
+      "Skokie offers some of the most beautiful locations for family photography sessions. From the lush green spaces of Emily Oaks Nature Center to the vibrant gardens at the Skokie Northshore Sculpture Park, there's no shortage of stunning natural backdrops right in our neighborhood. I love shooting at Laramie Park during golden hour, where the light filters through the trees in the most magical way.",
+      "One Skokie family session I photographed happened at the Skokie Public Library on Oakton Street. We started inside the stacks, with three kids peeking out from between the books, and finished outside on the brick plaza by the sculpture. The library is also my rainy day plan for Skokie families, because its big windows give soft, even light in any weather.",
+      "For families who prefer the comfort and authenticity of home, I specialize in in-home lifestyle sessions throughout Skokie. There's something irreplaceable about capturing your family in your own space, the nursery where you rock your baby to sleep, the kitchen where Saturday morning pancakes happen, the backyard where your kids run wild. These are the real moments that make your family uniquely yours.",
+      "Whether you're a new family in Skokie welcoming a baby, celebrating a milestone birthday, or simply wanting to freeze time with your growing kids, I bring the same calm, playful energy to every session. My approach is naturally guided, meaning I'll gently direct without over-posing, letting the real interactions shine through. The result? Photos that feel like your family, not a staged version of it.",
+      "Sessions are available throughout Skokie and surrounding areas including downtown Skokie, Old Orchard, and the residential neighborhoods that make this village so special. I'm proud to serve the diverse, vibrant community of Skokie with photography that truly sees the good in every family's story.",
+      "This page is about the places and the real sessions in Skokie. For who I am and how I work as a [family photographer in Skokie](/), my homepage is the place to start.",
+    ],
+    sections: [
+      {
+        heading: "Newborn photos in Skokie",
+        paragraphs: [
+          "Newborn sessions in Skokie happen in your home, in whichever room has the brightest window. I photographed baby Billie's session in a Skokie home where her big sisters met her on their parents' bed, held her in front of their playhouse and then went back to jumping on the bed. All of it belongs in the gallery, because that is what the first weeks with a new baby and two big sisters look like.",
+          "Another Skokie newborn session moved from the nursery glider to a spot by the window and then outside, for a few family photos under a tree in summer light. The baby sets the pace either way, and nothing in your home needs to be styled. My newborn page has the details on timing and what to expect from a [newborn photographer in Skokie](/sessions/newborn-photography).",
+        ],
+      },
+      {
+        heading: "Maternity photos in Skokie",
+        paragraphs: [
+          "For maternity photos in Skokie, we can meet at Emily Oaks Nature Center, where the paths through the trees and prairie grass give soft, sheltered light late in the day. The Skokie Northshore Sculpture Park is the more open choice. It runs along the east side of McCormick Boulevard between Dempster Street and Touhy Avenue, beside the channel, with long paths, a wide sky and sculptures that add a little color behind you.",
+          "A maternity session at home works in every season. We can photograph you in the nursery you are getting ready, by your brightest window, with your partner and kids if you want them there. My [maternity photography page](/sessions/maternity-photography) explains how those sessions run.",
+        ],
+      },
+    ],
+    landmarks: [...legacyLocationData.skokie.landmarks, "Skokie Public Library (indoors, a rainy day backup)"],
     why: [
       {
         title: "Emily Oaks fills up on weekend evenings.",
@@ -136,21 +162,53 @@ export const locationPages: Record<string, LocationPage> = {
         title: "Fall in Skokie is short and booked early.",
         body: "Peak color on the Sculpture Park and the residential streets runs about two to three weeks in October. If you want fall photos, book in August.",
       },
+      {
+        title: "Emily Oaks does not allow pets.",
+        body: "It is a nature center with its own rules, and pets are on the list. If the family dog is part of the photos, we choose a different park, and my guide to [family photos with a dog](/blog/family-photos-with-dog) covers how to plan that session.",
+      },
+      {
+        title: "The Skokie Park District has a permit for photo shoots.",
+        body: "The district has a media permit for still photography in its parks. I check what applies to the park and the kind of session we are planning before we book, so the day itself stays simple.",
+      },
     ],
     faqs: [
       faqCost("Skokie"),
-      faqInHome("Skokie"),
-      faqNewbornTiming,
-      faqBestTime("Skokie"),
+      {
+        question: "Do you photograph newborns at home in Skokie?",
+        answer:
+          "Yes. Newborn sessions in Skokie happen in your own home, in the room with the best window light, and the baby sets the pace. I come to Skokie homes for family sessions too, and your home does not need to be tidy or styled.",
+      },
+      {
+        question: "Where can we take maternity photos in Skokie?",
+        answer:
+          "Emily Oaks Nature Center is my first suggestion, for paths through trees and prairie grass and soft light late in the day. The Skokie Northshore Sculpture Park along McCormick Boulevard is a more open choice, and your home or nursery works in any season.",
+      },
       {
         question: "Where are the best places for family photos in Skokie?",
         answer:
-          "Emily Oaks Nature Center for woods and prairie, the Skokie Northshore Sculpture Park for open space along the canal, Laramie Park for golden hour under mature trees, and your own backyard or living room for photos that feel like your real life.",
+          "Emily Oaks Nature Center for woods and prairie, the Skokie Northshore Sculpture Park for open space along the canal, Laramie Park for golden hour under mature trees, and your own backyard or living room for photos that feel like your real life. On a rainy day, the Skokie Public Library is my indoor backup.",
       },
+      faqBestTime("Skokie"),
+      {
+        question: "Do I need a permit for family photos in a Skokie park?",
+        answer:
+          "Sometimes. The Skokie Park District has a media permit for photo shoots in its parks, so I check what applies to the park and the session we are planning before we book. Photos in your own home or backyard do not need one.",
+      },
+      faqNewbornTiming,
       faqBookAhead,
-      faqKids,
     ],
-    proof: [proofSkokieLibrary, proofSkokieNewborn, proofHoffmanNewborn],
+    proof: [
+      {
+        ...proofSkokieLibrary,
+        title: "Family session at the Skokie Public Library",
+        blurb: "Photographed in Skokie: inside the stacks and out on the library plaza, an afternoon of giggles between the books.",
+      },
+      {
+        ...proofSkokieNewborn,
+        blurb: "Photographed in a Skokie home: baby Billie with her parents and big sisters, all in window light.",
+      },
+      proofSweetBabyGirl,
+    ],
     nearby: ["lincolnwood", "evanston", "morton-grove", "niles", "west-rogers-park"],
     driveNote: "Based in Skokie.",
   },
@@ -159,7 +217,7 @@ export const locationPages: Record<string, LocationPage> = {
     slug: "evanston",
     updated: "2026-11-15",
     name: "Evanston",
-    title: "Evanston Family, Newborn and Maternity Photographer",
+    title: "Evanston Family and Newborn Photographer",
     description:
       "Family photographer in Evanston, IL for family, newborn and maternity sessions at home, Ladd Arboretum or the lakefront. Ten minutes from Skokie. From $300.",
     h1: "Evanston Family Photographer",

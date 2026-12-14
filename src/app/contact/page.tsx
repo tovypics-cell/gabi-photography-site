@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { pageTitle } from "@/lib/seo";
 import ContactForm from "@/components/ContactForm";
 import ScrollReveal from "@/components/ScrollReveal";
-import { ogImages } from "@/lib/site";
+import { site, breadcrumbJsonLd, ogImages } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: pageTitle("Contact and Book Your Photography Session"),
@@ -21,8 +21,17 @@ export const metadata: Metadata = {
 };
 
 export default function ContactPage() {
+  const breadcrumbLd = breadcrumbJsonLd([
+    { name: "Home", url: site.url },
+    { name: "Contact", url: `${site.url}/contact` },
+  ]);
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
+      />
       <section className="pt-32 pb-20 md:pb-32 px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="grid gap-16 md:grid-cols-5">

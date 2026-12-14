@@ -455,6 +455,9 @@ export default function FamilyPhotographyPage() {
             <Link href="/blog/best-family-photo-locations-skokie-north-shore" className="text-sage-dark hover:underline underline-offset-4">
               Family Photo Locations in Skokie &rarr;
             </Link>
+            <Link href="/blog/outdoor-family-photo-locations-north-shore-chicago" className="text-sage-dark hover:underline underline-offset-4">
+              Outdoor Family Photo Locations &rarr;
+            </Link>
           </div>
         </div>
       </section>

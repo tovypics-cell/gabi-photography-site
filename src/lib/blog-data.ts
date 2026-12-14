@@ -743,6 +743,8 @@ export const blogPosts: BlogPost[] = [
 
 <p><strong>Best time to shoot:</strong> A weekday, by the windows, while there is still daylight outside.</p>
 
+<p>You can see that library session, along with the parks and in-home sessions close to home, on my <a href="/locations/skokie">Skokie photo sessions page</a>.</p>
+
 <h2>8. Your Own Home</h2>
 
 <p>Home is the shortest drive there is. No one packs a bag, nobody watches the forecast, and a child who is done can go and get a toy. I ask which rooms get the most daylight and we work there, usually in the morning.</p>
