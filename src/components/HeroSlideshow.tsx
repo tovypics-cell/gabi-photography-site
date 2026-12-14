@@ -67,23 +67,6 @@ const heroSlides: { src: string; alt: string; objectPosition?: string }[] = [
 export default function HeroSlideshow() {
   const [current, setCurrent] = useState(0);
 
-  // Only the first photo loads with the page. The other slides are added once the page has finished
-  // loading (2.5s at the latest), ahead of the first 4s slide change, so they do not compete with it.
-  const [showRest, setShowRest] = useState(false);
-  useEffect(() => {
-    const show = () => setShowRest(true);
-    if (document.readyState === "complete") {
-      show();
-      return;
-    }
-    window.addEventListener("load", show);
-    const fallback = setTimeout(show, 2500);
-    return () => {
-      window.removeEventListener("load", show);
-      clearTimeout(fallback);
-    };
-  }, []);
-
   // Depending on `current` resets the 4s timer whenever the slide changes,
   // so a manual swipe gets a full 4 seconds before auto-advance resumes.
   useEffect(() => {
@@ -159,7 +142,7 @@ export default function HeroSlideshow() {
                   onTouchStart={onTouchStart}
                   onTouchEnd={onTouchEnd}
                 >
-                  {heroSlides.map((slide, i) => (i === 0 || showRest) && (
+                  {heroSlides.map((slide, i) => (
                     <div
                       key={i}
                       className={`absolute inset-0 transition-opacity duration-[2000ms] ease-in-out ${
@@ -217,7 +200,7 @@ export default function HeroSlideshow() {
             onTouchStart={onTouchStart}
             onTouchEnd={onTouchEnd}
           >
-            {heroSlides.map((slide, i) => (i === 0 || showRest) && (
+            {heroSlides.map((slide, i) => (
               <div
                 key={i}
                 className={`absolute inset-0 transition-opacity duration-[2000ms] ease-in-out ${
