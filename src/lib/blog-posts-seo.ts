@@ -178,7 +178,7 @@ export const seoBlogPosts: BlogPost[] = [
       },
       {
         question: "What is the average cost of a family photo shoot?",
-        answer: "Thumbtack's published national average for family and children portraits is $269, last updated October 28, 2026. Airtasker's guide, dated November 3, 2023, lists an average of $145 to $550 per session across the United States and $75 to $350 for Chicago. Neither source says how long the session is or whether the digital files are included, so compare totals and not averages.",
+        answer: "Thumbtack's published national average for family and children portraits is $269, last updated October 28, 2026. Airtasker's guide, dated November 3, 2023, lists an average of $145 to $550 per session across the United States and $75 to $350 for Chicago. Improve Photography read the cheapest advertised family package at 59 Chicago studios on November 13, 2026 and found a median of $500. The two averages do not say how long the session is or whether the digital files are included, so compare totals and not averages.",
       },
       {
         question: "How much does a family photo session cost near Chicago?",
@@ -253,7 +253,7 @@ export const seoBlogPosts: BlogPost[] = [
 
 <h2>What is the average cost of family photos?</h2>
 
-<p>The average cost of a family photo shoot in the United States is $269, according to Thumbtack. That is the one current national average I could find from a named source. I found two sources in all that publish a family session price and can be checked by anyone. Both are marketplaces where people hire photographers.</p>
+<p>The average cost of a family photo shoot in the United States is $269, according to Thumbtack. That is the one current national average I could find from a named source. I found three sources in all that publish a family session price and can be checked by anyone. Two are marketplaces where people hire photographers. The third is a photography site that read the prices off Chicago studios' own pages.</p>
 
 <table>
 <caption>Published family photo prices</caption>
@@ -261,12 +261,13 @@ export const seoBlogPosts: BlogPost[] = [
 <tbody>
 <tr><th scope="row"><a href="https://www.thumbtack.com/p/photographer-prices">Thumbtack</a>, updated October 28, 2026</th><td>$269 national average</td><td>Family and children portraits across the United States, from Thumbtack's data.</td></tr>
 <tr><th scope="row"><a href="https://www.airtasker.com/us/costs/family-photoshoot/family-photoshot-cost/">Airtasker</a>, updated November 3, 2023</th><td>Average price per session: $145 to $550 across the United States, $75 to $350 for Chicago</td><td>Family photo shoots. The page is three years old.</td></tr>
+<tr><th scope="row"><a href="https://improvephotography.com/data/chicago-il/family-photography-prices/">Improve Photography</a>, read from studio pages on November 13, 2026</th><td>$500 median for Chicago, in a range of $150 to $1,800</td><td>The cheapest family and portrait package advertised by each of 59 Chicago studios.</td></tr>
 </tbody>
 </table>
 
-<p>I read both pages on December 13, 2026. The figures are those publishers' numbers, not mine, and neither is a survey of North Shore photographers.</p>
+<p>I read all three pages on December 13, 2026. The figures are those publishers' numbers, not mine, and none of them is a survey of North Shore photographers.</p>
 
-<p>My Mini is inside Airtasker's Chicago range, and my Classic and Full are above it. All three are above Thumbtack's national average. Neither page says how long the average session is, how many edited images come with it, or whether the files are included at all, and those three things are most of the price. That is why I would compare totals and inclusions before averages, using the lists on this page.</p>
+<p>My Mini is inside Airtasker's Chicago range, and my Classic and Full are above it. All three are above Thumbtack's national average. Against the median that Improve Photography found across Chicago studios, my Mini and Classic are below it and my Full is a little above. The two marketplace pages do not say how long the average session is, how many edited images come with it, or whether the files are included at all, and those three things are most of the price. That is why I would compare totals and inclusions before averages, using the lists on this page.</p>
 
 <h2>What changes the price</h2>
 
@@ -642,6 +643,8 @@ export const seoBlogPosts: BlogPost[] = [
 <li><strong>Who sorts out the permit, and what does it cost?</strong> The answer should come before you commit to the place.</li>
 <li><strong>When will we have the photos?</strong> My galleries are ready within 2 to 3 weeks. If the photos are for save-the-dates, plan the session at least two months before you need to send them.</li>
 </ul>
+
+<figure class="portrait"><img src="/photos/garfield-park-conservatory-engagement/13.jpg" alt="Engaged woman laughing with her eyes closed while her fiance holds her hand, her ring showing, among the plants at Garfield Park Conservatory in Chicago" loading="lazy" /><figcaption>Another frame from the same session at Garfield Park Conservatory.</figcaption></figure>
 
 <h2>Ways to keep the cost reasonable</h2>
 

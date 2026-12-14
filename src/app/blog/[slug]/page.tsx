@@ -15,6 +15,7 @@ import {
 import {
   site,
   faqJsonLd,
+  breadcrumbJsonLd,
   personRef,
   businessRef,
   logoUrl,
@@ -111,6 +112,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+// Photos inside an article are written as plain <img> tags that point at the full-size file
+// (about 800 KB each). Send them through the image resizer, so a phone gets a phone-sized file.
+const ARTICLE_IMAGE_WIDTHS = [640, 828, 1200, 1920];
+function resizeArticleImages(html: string) {
+  return html.replace(/<img\s+src="(\/photos\/[^"]+\.(?:jpe?g|png))"/gi, (_tag, src: string) => {
+    const at = (w: number) => `/_next/image?url=${encodeURIComponent(src)}&amp;w=${w}&amp;q=75`;
+    const srcset = ARTICLE_IMAGE_WIDTHS.map((w) => `${at(w)} ${w}w`).join(", ");
+    return `<img src="${at(1200)}" srcset="${srcset}" sizes="(max-width: 768px) 100vw, 768px"`;
+  });
+}
+
 export default async function BlogPostPage({ params }: Props) {
   const { slug } = await params;
   const post = getPostBySlug(slug);
@@ -145,7 +157,13 @@ export default async function BlogPostPage({ params }: Props) {
   const isGuide = post.layout === "guide";
   // Guide articles open straight on the author and the quick answer; their photos sit in the text.
   const showHero = !isGuide && Boolean(post.image) && !/<img\s/i.test(post.content);
-  const guide = isGuide ? prepareGuide(slug, post.content, post.bookingBefore) : null;
+  const content = resizeArticleImages(post.content);
+  const guide = isGuide ? prepareGuide(slug, content, post.bookingBefore) : null;
+  const breadcrumbLd = breadcrumbJsonLd([
+    { name: "Home", url: "https://tovyphotography.com" },
+    { name: "Blog", url: "https://tovyphotography.com/blog" },
+    { name: post.title, url: `https://tovyphotography.com/blog/${slug}` },
+  ]);
   const review = isGuide ? articleReview(slug, post.review) : undefined;
   const headingText = (post.content.match(/<h[23][^>]*>[\s\S]*?<\/h[23]>/g) ?? [])
     .map((h) => h.replace(/<[^>]+>/g, "").trim().toLowerCase());
@@ -158,6 +176,10 @@ export default async function BlogPostPage({ params }: Props) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
       />
       {faqLd && (
         <script
@@ -233,7 +255,7 @@ export default async function BlogPostPage({ params }: Props) {
               {guide.after && <div className={contentClass} dangerouslySetInnerHTML={{ __html: guide.after }} />}
             </>
           ) : (
-            <div className={contentClass} dangerouslySetInnerHTML={{ __html: post.content }} />
+            <div className={contentClass} dangerouslySetInnerHTML={{ __html: content }} />
           )}
 
           {/* FAQ: shown on the page (Google only credits FAQ answers people can see). Questions the
