@@ -1352,19 +1352,19 @@ export const blogPosts: BlogPost[] = [
     seoTitle: "Chicago Engagement Photo Locations | Tovy Photography",
     seoDescription: "The best places for engagement photos in Chicago and the North Shore, from Gillson Park to the Botanic Garden, with permit notes for each spot.",
     layout: "guide",
-    answer: "For engagement photos in Chicago and the North Shore, I suggest Gillson Park in Wilmette, the Chicago Botanic Garden, Rosewood Beach in Highland Park and Garfield Park Conservatory in the city. Check the rules first. The Botanic Garden permit is $250 and allows no clothing changes, and Grosse Point Lighthouse does not permit engagements on its grounds.",
+    answer: "For engagement photos in Chicago and the North Shore, I suggest Grosse Point Lighthouse and the Northwestern Lakefill in Evanston, Gillson Park in Wilmette, the Chicago Botanic Garden, Rosewood Beach in Highland Park and Garfield Park Conservatory in the city. Check the rules first. The Botanic Garden permit is $250 and allows no clothing changes, and every place on this list has its own permit rule.",
     takeaways: [
       "Lake Michigan is to the east, so sun on the water is a sunrise photo, and in the evening the beaches are in open shade while the lawns hold the warm light.",
       "Gillson Park opens at 6 am, so a sunrise session there works from about September through April, when the sun rises after 6.",
       "The Chicago Botanic Garden and the Baha'i House of Worship do not allow clothing changes on the property, so plan the dressier outfit for those stops and change in the car afterward.",
       "Permits range from a $45 application fee plus $45 an hour at Garfield Park Conservatory to $75 at Rosewood Beach and $250 at the Chicago Botanic Garden.",
-      "Skip the Northwestern Lakefill for skyline photos: the university's published fee for still photography is $1,000 to $1,500 a day.",
+      "The Northwestern Lakefill is a private campus. The university asks for permission in advance, and its published fee for still photography is $1,000 to $1,500 a day.",
     ],
     bookingBefore: "When Should You Schedule Your North Shore Engagement Session?",
     faqs: [
       {
         question: "What are the best places for engagement photos in Chicago?",
-        answer: "Outside downtown, I suggest Gillson Park in Wilmette, the Chicago Botanic Garden in Glencoe and Rosewood Beach in Highland Park. In the city, Garfield Park Conservatory gives you greenery in any weather, and I photographed an engagement session there. Each one has its own permit rule, so check before you set a date.",
+        answer: "Outside downtown, I suggest Grosse Point Lighthouse and the Northwestern Lakefill in Evanston, Gillson Park in Wilmette, the Chicago Botanic Garden in Glencoe and Rosewood Beach in Highland Park. In the city, Garfield Park Conservatory gives you greenery in any weather, and I photographed an engagement session there. Each one has its own permit rule, so check before you set a date.",
       },
       {
         question: "Do you need a permit for engagement photos at the Chicago Botanic Garden?",
@@ -1384,7 +1384,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         question: "Can you take engagement photos at Grosse Point Lighthouse?",
-        answer: "It is difficult. The Lighthouse Park District says engagements, weddings and other social events are not permitted on the lighthouse grounds, and commercial photography there needs a permit. On the City of Evanston beach beside it, no photo shoots are allowed from Memorial Day through Labor Day, and a city permit is needed the rest of the year.",
+        answer: "The lighthouse grounds and the beach beside them have separate rules. The Lighthouse Park District says engagements, weddings and other social events are not permitted on the lighthouse grounds, and commercial photography there needs a permit. On the City of Evanston beach beside it, no photo shoots are allowed from Memorial Day through Labor Day, and a city permit is needed the rest of the year. I confirm the rules with the district and the city before we book.",
       },
       {
         question: "How much does an engagement photo session cost?",
@@ -1392,9 +1392,9 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     content: `
-<p>The best places for engagement photos in Chicago, if you would rather skip the downtown crowds, are Gillson Park in Wilmette, the Chicago Botanic Garden in Glencoe, Rosewood Beach in Highland Park and, inside the city, Garfield Park Conservatory, where I photographed an engagement session. I'm Gabi, a Skokie <a href="/sessions/engagement-photography">engagement photographer</a> serving Chicago and the North Shore, and my sessions start at $300.</p>
+<p>The best places for engagement photos in Chicago, if you would rather skip the downtown crowds, are Grosse Point Lighthouse and the Northwestern Lakefill in Evanston, Gillson Park in Wilmette, the Chicago Botanic Garden in Glencoe, Rosewood Beach in Highland Park and, inside the city, Garfield Park Conservatory, where I photographed an engagement session. I'm Gabi, a Skokie <a href="/sessions/engagement-photography">engagement photographer</a> serving Chicago and the North Shore, and my sessions start at $300.</p>
 
-<p>Two places that turn up on most lists, Grosse Point Lighthouse and the Northwestern Lakefill, are missing from that sentence on purpose. Both have rules that make an engagement session hard or expensive, and I explain them below. Every location here comes with its permit and parking rules, linked to the official page. For couples, the rule that matters most is often one a family never runs into: no outfit changes.</p>
+<p>Every location here comes with its permit and parking rules, linked to the official page. For couples, the rule that matters most is often one a family never runs into: no outfit changes.</p>
 
 <h2>What an engagement session needs that a family session does not</h2>
 
@@ -1430,7 +1430,7 @@ export const blogPosts: BlogPost[] = [
 <tr><th scope="row">Baha'i House of Worship, Wilmette</th><td>The white dome behind you.</td><td>Engagement photos only in the outer gardens at Sheridan Road and Linden Avenue, first come, first served. No clothing changes, no props.</td></tr>
 <tr><th scope="row">Chicago Botanic Garden, Glencoe</th><td>A dressed-up session in formal gardens.</td><td>$250 permit, bought online in advance. No props, no clothing changes. Rain or shine, no refunds.</td></tr>
 <tr><th scope="row">Rosewood Beach, Highland Park</th><td>A boardwalk beach under wooded bluffs.</td><td>$75 photography permit, applied for 10 days ahead. Lakefront parking is $15 an hour without a decal.</td></tr>
-<tr><th scope="row">Grosse Point Lighthouse, Evanston</th><td>The lighthouse.</td><td>The park district says engagements and other social events are not permitted on the grounds. No shoots on Evanston's beaches from Memorial Day through Labor Day.</td></tr>
+<tr><th scope="row">Grosse Point Lighthouse, Evanston</th><td>The lighthouse, its gardens and the beach beside it.</td><td>The park district says engagements and other social events are not permitted on the grounds. No shoots on Evanston's beaches from Memorial Day through Labor Day.</td></tr>
 <tr><th scope="row">Northwestern Lakefill, Evanston</th><td>The skyline on the horizon.</td><td>Private campus. Published fee for still photography is $1,000 to $1,500 a day.</td></tr>
 <tr><th scope="row">Montrose Harbor, Chicago</th><td>The skyline, closer.</td><td>On the Chicago Park District's permit list. Same fees as the conservatory.</td></tr>
 </tbody>
@@ -1482,19 +1482,21 @@ export const blogPosts: BlogPost[] = [
 
 <h3>Is Grosse Point Lighthouse in Evanston a good place for engagement photos?</h3>
 
-<p>It is a beautiful lighthouse and a difficult place to plan an engagement session, so I do not build one around it.</p>
+<p>Yes, Grosse Point Lighthouse and Lighthouse Beach are one of the most romantic engagement photo spots near Chicago.</p>
 
-<p>The Lighthouse Park District's <a href="https://www.grossepointlighthouse.net/visitor-information.html">visitor information page</a> says that engagements, weddings and other social events are not permitted on the grounds, and that commercial photography on the grounds needs a permit. Lighthouse Beach, beside it, is a City of Evanston beach. The city allows <a href="https://www.cityofevanston.org/business_detail_T7_R344.php">no productions on its beaches or lakefront from Memorial Day through Labor Day</a>, and the rest of the year it asks for a photo shoot permit filed at least 15 days ahead, with a $50 application fee and a $100 permit fee.</p>
+<p>This is the spot I suggest when couples tell me they want something that feels romantic and timeless. The lighthouse itself gives you that classic, storybook backdrop, and the surrounding gardens bloom beautifully from late spring through early fall. Walk five minutes and you're on the beach with open water behind you. I like to time sessions here for the last 90 minutes before sunset, when the light turns the sand and the lighthouse brick a warm honey color.</p>
 
-<p>If the lighthouse means something to the two of you, tell me. The version I would look into is a fall or spring morning on the city beach, and I would ask both offices before promising anything.</p>
+<p><strong>Permit note:</strong> The lighthouse grounds are cared for by the Lighthouse Park District. Its <a href="https://www.grossepointlighthouse.net/visitor-information.html">visitor information page</a> says that engagements, weddings and other social events are not permitted on the grounds, and that commercial photography on the grounds needs a permit. Lighthouse Beach, beside it, is a City of Evanston beach. The city allows <a href="https://www.cityofevanston.org/business_detail_T7_R344.php">no productions on its beaches or lakefront from Memorial Day through Labor Day</a>, and the rest of the year it asks for a photo shoot permit filed at least 15 days ahead, with a $50 application fee and a $100 permit fee. I confirm the rules with the district and the city before we book.</p>
 
 <h3>Where can you get the Chicago skyline in engagement photos without going downtown?</h3>
 
-<p>The answer you will usually hear is the Northwestern University Lakefill in Evanston. I do not plan sessions there.</p>
+<p>The Northwestern University Lakefill in Evanston is the place to go for the skyline without the downtown crowds.</p>
 
-<p>Northwestern's campus is private property. The university's <a href="https://news.northwestern.edu/for-journalists/filming-photography">filming and photography policy</a> treats all photography other than news as commercial work, requires permission in advance, and lists fees for still photography of $1,000 to $1,500 a day.</p>
+<p>The Lakefill is one of the only places in the suburbs where you can get the downtown Chicago skyline in your photos. It sits far enough south along the lake that the city appears right on the horizon. So if you want that skyline without actually going downtown, this is my go-to. Bonus: the campus itself has stone archways and ivy that photograph beautifully, especially in autumn.</p>
 
-<p>If you want the skyline, I would go toward it without going all the way downtown. The Chicago Park District's permit list includes a location it calls "Montrose Harbor Dr. Skyline View," on the lakefront north of downtown. It falls under the same non-commercial permit as the conservatory. I have not photographed a session there, so I would walk it before your date.</p>
+<p><strong>Permit note:</strong> Northwestern is a private campus. The university's <a href="https://news.northwestern.edu/for-journalists/filming-photography">filming and photography policy</a> treats all photography other than news as commercial work, requires permission in advance, and lists fees for still photography of $1,000 to $1,500 a day. I check with the university ahead of a session there.</p>
+
+<p>Another way to get the skyline is to go toward it without going all the way downtown. The Chicago Park District's permit list includes a location it calls "Montrose Harbor Dr. Skyline View," on the lakefront north of downtown. It falls under the same non-commercial permit as the conservatory. I have not photographed a session there, so I would walk it before your date.</p>
 
 <h3>Where can you take engagement photos in a town setting instead of a beach?</h3>
 
