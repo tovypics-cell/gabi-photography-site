@@ -379,7 +379,15 @@ export default function EngagementPhotographyPage() {
               full range: wide shots, close-ups, candid moments, and those
               portraits you&apos;ll actually want to frame. The Full session
               ($550, 90 minutes) is perfect if you want to include a second
-              location or a wardrobe change.
+              location or a wardrobe change. For a wider look at what shapes the
+              price, read my{" "}
+              <Link
+                href="/blog/engagement-photoshoot-cost-chicago"
+                className="text-sage-dark underline underline-offset-4"
+              >
+                guide to engagement photoshoot costs in Chicago
+              </Link>
+              .
             </p>
             <p className="text-charcoal-light leading-relaxed mb-8">
               Every session includes edited images in a private online gallery
