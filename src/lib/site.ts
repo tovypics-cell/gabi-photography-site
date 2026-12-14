@@ -10,6 +10,10 @@ export const site = {
   phoneDisplay: "(847) 542-2073",
   instagram: "https://www.instagram.com/tovyphotography/",
   instagramHandle: "@tovyphotography",
+  // Google Business Profile. The rating and count are what the profile showed on `asOf`; update
+  // all three together when the review count changes (the weekly review reports the number).
+  googleProfile: "https://www.google.com/maps?cid=1458546516513406671",
+  googleReviews: { rating: "5.0", count: 11, asOf: "2026-12-13" },
   locality: "Skokie",
   region: "IL",
   postalCode: "60076",
@@ -152,7 +156,7 @@ export function localBusinessJsonLd(overrides: Record<string, unknown> = {}) {
       longitude: site.geo.longitude,
     },
     areaServed: serviceAreaNames.map((name) => ({ "@type": "City", name })),
-    sameAs: [site.instagram, "https://www.google.com/maps?cid=1458546516513406671"],
+    sameAs: [site.instagram, site.googleProfile],
     founder: personRef(),
     ...overrides,
   };

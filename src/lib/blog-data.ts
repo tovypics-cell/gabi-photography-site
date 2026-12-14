@@ -14,6 +14,15 @@ export interface BlogPost {
   seoTitle?: string;
   seoDescription?: string;
   faqs?: { question: string; answer: string }[];
+  // Guide layout (the fuller article format): author strip, quick answer, key takeaways, contents
+  // list, a booking block with the Google rating partway down, a client review, and Gabi's bio.
+  layout?: "guide";
+  answer?: string; // the quick answer shown under the author strip
+  takeaways?: string[]; // 3 to 5 short points
+  bookingBefore?: string; // exact text of the <h2> the booking block sits above (default: the middle one)
+  // A client's own words from src/lib/testimonials.ts: `name` picks the review, `excerpt` must be
+  // an exact part of that review's quote.
+  review?: { name: string; excerpt: string };
 }
 
 import { seoBlogPosts } from "./blog-posts-seo";
@@ -433,18 +442,28 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "outdoor-family-photo-locations-north-shore-chicago",
     title: "The Best Outdoor Family Photo Locations on Chicago's North Shore",
-    excerpt: "From Glencoe beaches and the Chicago Botanic Garden to Fort Sheridan, Gillson Park, and quieter spots in Evanston and Skokie, here are the outdoor family photo locations I return to again and again across Chicago's North Shore.",
+    excerpt: "How I match a family to an outdoor photo location on Chicago's North Shore: where the light falls, how far little legs can walk, and the permit and parking rules at Keay Nature Center, Gillson Park, the Chicago Botanic Garden and the lakefront.",
     date: "2026-06-15",
-    updated: "2026-10-12",
+    updated: "2026-12-13",
     category: "Locations",
     image: "/photos/north-shore-family-tall-grasses.jpg",
     imageAlt: "Parents sitting on a blanket with their toddler in front of tall green grasses",
     seoTitle: "Outdoor Family Photo Locations, North Shore | Tovy Photography",
-    seoDescription: "Outdoor family photo locations on Chicago's North Shore, from Glencoe Beach to Gillson Park, with the best light for each. Sessions start at $300.",
+    seoDescription: "Outdoor family photo locations on Chicago's North Shore, with the best light, permits and parking rules for each. Sessions start at $300.",
+    layout: "guide",
+    answer: "Pick a North Shore photo location by the light and by your children's ages. Lake Michigan faces east, so beaches get direct sun at sunrise and soft shade in the evening, while wooded parks like Keay Nature Center in Wilmette give even shade at almost any hour. Check the rules before you go: the Chicago Botanic Garden charges $250 for a photography permit, and Glencoe Beach is closed until May 2027.",
+    takeaways: [
+      "The sun rises over Lake Michigan and sets behind the land. A sun-over-the-water photo on the North Shore is a sunrise photo.",
+      "With children under five, choose a small wooded park over a big view. Keay Nature Center in Wilmette has several backdrops a short walk apart.",
+      "In July an evening session starts after 7 pm. If bedtime comes first, go at sunrise or start earlier in full shade.",
+      "Permits vary widely: $250 at the Chicago Botanic Garden, $75 at Rosewood Beach, and $1,000 or more a day on the Northwestern campus.",
+      "Evanston allows no photo shoots on its beaches or lakefront from Memorial Day through Labor Day.",
+    ],
+    review: { name: "Tal Schultz", excerpt: "Gabi is so patient and calm with the kids, which, in my opinion, can make or break a family photoshoot." },
     faqs: [
       {
         question: "What are the best outdoor family photo locations on Chicago's North Shore?",
-        answer: "Glencoe Beach, the Chicago Botanic Garden, Fort Sheridan in Highland Park, Gillson Park in Wilmette and the Winnetka lakefront are all beautiful choices. Closer to Skokie, the Evanston lakefront, the Northwestern campus and the Skokie Northshore Sculpture Park work well for families who want to stay local.",
+        answer: "Keay Nature Center and Gillson Park in Wilmette, the Chicago Botanic Garden, the Winnetka lakefront, Rosewood Beach and Fort Sheridan in Highland Park are all beautiful choices. Closer to Skokie, the Skokie Northshore Sculpture Park and the Evanston lakefront outside of summer work well for families who want to stay local.",
       },
       {
         question: "Where should we take family photos in Wilmette?",
@@ -452,7 +471,11 @@ export const blogPosts: BlogPost[] = [
       },
       {
         question: "Do you need a permit for family photos at the Chicago Botanic Garden?",
-        answer: "Yes. The Chicago Botanic Garden asks photographers to get a permit in advance for posed sessions, including family portraits. If we choose the garden, I plan the permit with you ahead of time.",
+        answer: "Yes. The Chicago Botanic Garden requires a photography permit for posed sessions, including family portraits. The permit costs $250, is bought online in advance, and covers garden admission for the session and parking for two cars. If we choose the garden, I plan the permit with you ahead of time.",
+      },
+      {
+        question: "Is Glencoe Beach open for family photos?",
+        answer: "Not until May 2027. The Glencoe Park District says the beach, the lower access road and the stairs are closed for construction from September 8, 2026 to May 2027. Gillson Park in Wilmette is the nearest similar beach.",
       },
       {
         question: "What time of day is best for outdoor family photos?",
@@ -468,93 +491,171 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     content: `
-<p>The best outdoor family photo locations on Chicago's North Shore are Glencoe Beach and the Chicago Botanic Garden, Fort Sheridan in Highland Park, Gillson Park in Wilmette, the Winnetka lakefront, and, closer to Skokie, the Evanston lakefront and the Skokie Northshore Sculpture Park. I'm Gabi, a Skokie <a href="/sessions/family-photography">family photographer</a> serving the North Shore, and my outdoor family sessions start at $300.</p>
+<p>The best outdoor family photo locations on Chicago's North Shore are Keay Nature Center and Gillson Park in Wilmette, the Chicago Botanic Garden in Glencoe, the Winnetka lakefront, Rosewood Beach and Fort Sheridan in Highland Park, and, closer to Skokie, the Evanston lakefront and the Skokie Northshore Sculpture Park. I'm Gabi, a Skokie <a href="/sessions/family-photography">family photographer</a> serving the North Shore, and my outdoor family sessions start at $300.</p>
 
-<p>One of the questions I get asked most often is some version of "where should we actually take our pictures?" And I love it, because choosing the right spot is half the magic. As a Skokie-based photographer, I spend a lot of my time scouting outdoor family photo locations across Chicago's North Shore, and I've built a detailed mental map of the spots that photograph beautifully in every season, and the ones that look gorgeous in person but turn into a sea of harsh shadows and parking headaches the moment you show up with three kids and a stroller.</p>
-
-<p>So let me save you the trial and error. These are the outdoor family photo locations I return to again and again, why they work, and how to get the most out of each one.</p>
+<p>That list is the easy part. Any of those places can give you photos you love or forty minutes of squinting, depending on the hour, the season and the ages of your children. And several of them have rules most location lists leave out: a permit that costs nearly as much as the session, a beach that bans photo shoots all summer, a parking lot that turns visitors away. This guide is how I match a family to a place, with each park's own rules linked so you can check them.</p>
 
 <h2>Where should we take outdoor family photos on the North Shore?</h2>
 
-<p>Choose the lakefront for open water and sky, the Chicago Botanic Garden for variety in one place, and wooded spots like Fort Sheridan or Keay Nature Center for a relaxed, natural feel. Each one is below, with the light that suits it best.</p>
+<p>Choose a wooded park like Keay Nature Center for shade and room to play, the lakefront for open water and sky, and the Chicago Botanic Garden for variety in one place. If your children are under five, pick the smallest of the three. A place where the background changes every few steps matters more to a toddler's patience than a famous view.</p>
+
+<table>
+<caption>North Shore family photo locations compared</caption>
+<thead><tr><th scope="col">Location</th><th scope="col">Best for</th><th scope="col">Know before you go</th></tr></thead>
+<tbody>
+<tr><th scope="row">Keay Nature Center, Wilmette</th><td>Babies and toddlers. Shade at almost any hour.</td><td>Wilmette Park District asks photographers for a Commercial Use Permit.</td></tr>
+<tr><th scope="row">Gillson Park, Wilmette</th><td>Lake, lawn and old trees in one stop.</td><td>Same Wilmette permit. Non-residents pay to park in beach season. The main lot needs no pass from October 16 until the Friday before Memorial Day.</td></tr>
+<tr><th scope="row">Chicago Botanic Garden, Glencoe</th><td>Grandparents, strollers, many looks in one session.</td><td>$250 photography permit, bought online in advance. Groups up to 20. No props, no outfit changes, no pets.</td></tr>
+<tr><th scope="row">Glencoe Beach</th><td>Open sand and a wide horizon.</td><td>Closed for construction from September 8, 2026 to May 2027.</td></tr>
+<tr><th scope="row">Winnetka lakefront</th><td>Bluffs and water views.</td><td>From May 15 to September 15, non-residents may not park in the Tower Road or Maple Street beach lots.</td></tr>
+<tr><th scope="row">Rosewood Beach, Highland Park</th><td>A boardwalk beach with restrooms close by.</td><td>$75 photography permit, applied for 10 days ahead. Non-residents pay $12 a person for the beach in season, and lakefront parking is $15 an hour.</td></tr>
+<tr><th scope="row">Evanston lakefront</th><td>Sunrise over the water, close to Skokie.</td><td>City permit for photo shoots, filed 15 days ahead. No shoots on the beach or lakefront from Memorial Day through Labor Day.</td></tr>
+<tr><th scope="row">Skokie Northshore Sculpture Park</th><td>A quick weeknight session. Dogs welcome.</td><td>Free, open all year, leashed dogs allowed, fully accessible.</td></tr>
+<tr><th scope="row">Fort Sheridan, Highland Park</th><td>Woods, open grass and a quiet lakefront.</td><td>Lake County Forest Preserves sets its own rules for professional photographers. I confirm them before we plan.</td></tr>
+</tbody>
+</table>
+
+<p>These rules come from each park district's own pages, read on December 13, 2026, and linked in the sections below. Fees and dates change, so I check them again when we book.</p>
+
+<h2>The lake faces east, and that decides your light</h2>
+
+<p>On the North Shore, Lake Michigan is to the east. The sun rises over the water and sets behind the trees and houses, every day of the year. That one fact shapes your photos more than which beach you choose.</p>
+
+<p>In the evening, a North Shore beach sits in soft, even shade, and the sky over the water turns pale pink and blue. It is gentle light and nobody squints. But the sun does not set into the lake behind you. If the picture in your head has a glowing sun low over the water, that is a sunrise photo here, and the alarm is part of the plan.</p>
+
+<p>Wooded parks work differently. Under a canopy the light is filtered at almost any hour, so the time of day matters less and your children's mood matters more. That is why I send families with babies and toddlers to the trees first.</p>
 
 <h2>What Makes a Great Outdoor Family Photo Location</h2>
 
-<p>Before we get into specific spots, it helps to know what I'm actually looking for when I scout. A great location gives us a few different "scenes" within a short walk, so we're not marching tired toddlers half a mile between shots. It has soft, open shade or a tree line that filters the light, which keeps everyone from squinting. And it has a backdrop that feels like <em>you</em>, whether that's the drama of Lake Michigan or the cozy texture of a tree-lined path.</p>
+<p>A great location gives us a few different scenes within a short walk, so we are not marching tired toddlers half a mile between shots. It has open shade or a tree line that filters the light, which keeps everyone from squinting. And it has a backdrop that feels like <em>you</em>, whether that is the drama of Lake Michigan or the texture of a tree-lined path.</p>
 
-<p>The other thing I weigh constantly is timing. Even the most beautiful location on the North Shore looks flat and washed out at noon. The hour after sunrise and the 90 minutes before sunset, what we call golden hour, are when these places truly come alive. My guide to <a href="/blog/best-time-of-day-outdoor-family-photos">the best time of day for outdoor family photos</a> walks through how that window shifts with the seasons.</p>
+<p>I also ask three practical questions before I suggest a place. Where will the sun be at the hour your children are at their best? How far is the walk from the car, with whatever you are carrying? And what does the park ask of us: a permit, a parking pass, a season when it is closed?</p>
 
-<h2>Glencoe: Beach Drama Meets Garden Variety</h2>
+<h3>When does an evening session start?</h3>
 
-<h3>Is Glencoe Beach a good place for family photos?</h3>
+<p>An evening session starts about 75 minutes before sunset, so the last photos land in the warmest light. On the North Shore that start time moves by more than four hours across the year.</p>
 
-<p>Yes, Glencoe Beach is a lovely choice if you want Lake Michigan, open sand and a wide horizon behind your family.</p>
+<table>
+<caption>Sunset in Wilmette and when an evening session starts</caption>
+<thead><tr><th scope="col">Mid-month</th><th scope="col">Sunset</th><th scope="col">A 60-minute session starts about</th></tr></thead>
+<tbody>
+<tr><th scope="row">January</th><td>4:45 pm</td><td>3:30 pm</td></tr>
+<tr><th scope="row">April</th><td>7:30 pm</td><td>6:15 pm</td></tr>
+<tr><th scope="row">July</th><td>8:25 pm</td><td>7:10 pm</td></tr>
+<tr><th scope="row">October</th><td>6:10 pm</td><td>4:55 pm</td></tr>
+</tbody>
+</table>
 
-<p>If I had to pick the single most versatile area for outdoor family photo locations on the North Shore, Glencoe would be at the top of my list. Glencoe Beach gives us those striking Lake Michigan backdrops, open water, soft sand, and a horizon that makes images feel cinematic. It's especially lovely in summer when the light skims across the water in the evening, and it works beautifully for everything from maternity sessions to big extended-family gatherings.</p>
+<p>Sunset times are calculated for Wilmette on the 15th of each month and rounded to five minutes.</p>
 
-<p><strong>Best light:</strong> Evening golden hour, when the low sun skims across the water and the sand turns warm. Sunrise over the lake is beautiful too, and the beach is quiet that early.</p>
-
-<h3>Can you take family photos at the Chicago Botanic Garden?</h3>
-
-<p>Yes, with a photography permit arranged in advance. The garden's <a href="https://www.chicagobotanic.org/photography">photography guidelines</a> ask for a permit for posed sessions, including family portraits, so we plan that together before the day.</p>
-
-<p>A few minutes away, the Chicago Botanic Garden offers an entirely different mood. English gardens, birch groves, prairie grasses, and those iconic Japanese garden bridges mean we can create real variety without driving all over town. It's one of the few places where a single session can feel like three completely different shoots.</p>
-
-<p><strong>Best light:</strong> Golden hour for the warmest tones. The trees and garden rooms give open shade, so a bright overcast day works well here too.</p>
-
-<h2>Highland Park and Fort Sheridan: Quiet, Natural, Free</h2>
-
-<h3>Is Fort Sheridan good for family photos?</h3>
-
-<p>Yes, Fort Sheridan is a great fit for families who want woods, open grass and a quiet beach without a polished garden look.</p>
-
-<p>A little farther north, Highland Park and the Fort Sheridan area are some of my favorite under-the-radar outdoor family photo locations. Fort Sheridan gives us a wonderful mix, wooded paths, open fields of grass, and a peaceful stretch of beach that doesn't have the city skyline crowding the background. Parking is easy and free, dogs are welcome, and on a weekday evening you can often have whole stretches of it nearly to yourselves. For families who want a relaxed, nature-forward feel rather than a polished garden look, this is the one I recommend.</p>
-
-<p><strong>Best light:</strong> Evening golden hour. The wooded paths fall into shade before the beach does, so we can start in the trees and finish by the water.</p>
-
-<p>If you live in town, my <a href="/locations/highland-park">Highland Park family photographer page</a> covers Rosewood Beach, in-home newborn sessions and maternity spots.</p>
-
-<p>Bringing your dog? Here is how to plan <a href="/blog/family-photos-with-dog">family photos with your dog</a>.</p>
+<p>Look at July. The best evening light starts after seven. If bedtime in your house is 7:30, we have two choices: a sunrise session, or an earlier start in full shade at a wooded park. I would rather photograph a happy two-year-old at 5:30 in the shade than a tired one at 7:45 in perfect light. My guide to <a href="/blog/best-time-of-day-outdoor-family-photos">the best time of day for outdoor family photos</a> goes deeper on how that window shifts with the seasons.</p>
 
 <h2>Winnetka and Wilmette: Classic North Shore Charm</h2>
 
 <h3>Where should we take family photos in Wilmette?</h3>
 
-<p>Gillson Park is the Wilmette spot for beach, lawns and mature trees in one place, and Keay Nature Center is a quieter wooded option. You can see what Keay looks like in this <a href="/gallery/family/keay-nature-center-wilmette-family-session">family session I photographed at Keay Nature Center in Wilmette</a>.</p>
+<p>Keay Nature Center is my pick in Wilmette for families with young children, and Gillson Park is the pick if you want the lake, lawns and mature trees in one place.</p>
 
-<p>For families who love a more timeless, storybook aesthetic, the lakefront parks in Winnetka and the Gillson Park area in Wilmette are hard to beat. Gillson Park in particular packs a remarkable amount of variety into one place: sandy beach, grassy hills, mature trees, and quiet little nooks that feel tucked away even on a busy summer weekend. It's a favorite of mine for milestone sessions and first-birthday shoots, because there's always somewhere shady for little ones to take a breather.</p>
+<p>I photographed a family of four at Keay, and it shows what I mean by a small place with many scenes. In one session we used the tall prairie grasses, the pond, a wooden bridge, a split rail fence and a low branch the big sister could swing from, all a short walk apart. The park district describes Keay as a nature park with <a href="https://wilmettepark.org/projects-planning/keay-nature-center-improvements/">winding paths, a pond and a waterfall feature</a>. You can see the whole session in my <a href="/gallery/family/keay-nature-center-wilmette-family-session">family gallery from Keay Nature Center in Wilmette</a>.</p>
 
-<p><strong>Best light:</strong> Evening golden hour, with the mature trees as open shade if we start a little earlier.</p>
+<figure class="portrait"><img src="/photos/keay-nature-center-wilmette-family-session/18.jpg" alt="Mom and daughter walking hand in hand across a wooden bridge at Keay Nature Center in Wilmette" loading="lazy" /><figcaption>The wooden bridge at Keay Nature Center, from a family session I photographed there.</figcaption></figure>
+
+<p>Gillson Park packs a lot into one place: sandy beach, grassy hills, mature trees, and quiet corners that feel tucked away even on a busy summer weekend. There is always somewhere shady for little ones to take a breather.</p>
+
+<p>Wilmette Park District asks <a href="https://wilmettepark.org/parties-rentals-and-permits/">photographers running paid sessions to get a Commercial Use Permit</a> before the shoot, at Keay and at Gillson. Dogs must be on a leash in the park. From October 16 until the Friday before Memorial Day, <a href="https://wilmettepark.org/gillson-offseason-reminders/">the main beach lot needs no parking pass</a>, which makes fall the easy season at Gillson.</p>
+
+<p><strong>Best light:</strong> At Keay, late afternoon, with the canopy as shade. At Gillson, evening golden hour on the lawns, or sunrise if you want sun on the water.</p>
 
 <h3>Are Winnetka's lakefront parks good for family photos?</h3>
 
-<p>Yes, Winnetka's lakefront parks suit families who want a timeless, classic look with water views.</p>
+<p>Yes, Winnetka's lakefront parks suit families who want a timeless, classic look with water views, as long as you plan the parking.</p>
 
-<p>Winnetka's lakefront, meanwhile, has that effortless North Shore elegance, manicured greenery, gentle bluffs, and water views that elevate even the simplest of family portraits.</p>
+<p>Winnetka's lakefront has that effortless North Shore elegance: manicured greenery, gentle bluffs and water views that lift even the simplest family portrait. The catch is practical. From May 15 to September 15, <a href="https://www.winpark.org/beaches-parks/beaches/beach-rules-parking-regulations/">non-residents may not park in the lots at Tower Road Beach or Maple Street Beach</a>. On Winnetka's beaches, dogs are allowed only at Centennial Dog Beach. If you live in Winnetka, this is simple. If you do not, I plan the walk with you or suggest the park above the beach.</p>
 
-<p><strong>Best light:</strong> Golden hour, when the low sun brings out the texture of the bluffs and greenery.</p>
+<p><strong>Best light:</strong> Morning on the sand, when the sun is over the water. In the evening the beach below the bluff is in shade, so I would start in the park at the top.</p>
+
+<h2>Glencoe: Beach Drama Meets Garden Variety</h2>
+
+<h3>Is Glencoe Beach a good place for family photos?</h3>
+
+<p>Yes, Glencoe Beach is a lovely choice if you want Lake Michigan, open sand and a wide horizon behind your family, but it is closed for construction until May 2027.</p>
+
+<p>The Glencoe Park District's <a href="https://glencoeparkdistrict.com/glencoe-beach-renovation">renovation page</a> says the beach, the lower access road and the stairs are closed from September 8, 2026 to May 2027. Until it reopens, Gillson Park in Wilmette gives a similar open-sand look a few miles south.</p>
+
+<p><strong>Best light:</strong> Sunrise over the lake, when the beach is quiet. In the evening the sand is in soft shade with a pastel sky over the water.</p>
+
+<h3>Can you take family photos at the Chicago Botanic Garden?</h3>
+
+<p>Yes, with a photography permit bought in advance. The garden's <a href="https://www.chicagobotanic.org/photography">photography guidelines</a> require a permit for posed sessions, including family portraits, and the <a href="https://www.chicagobotanic.org/photography_permit">permit</a> costs $250.</p>
+
+<p>The permit covers garden admission for the session and parking for two cars. Groups may not be larger than 20 people. The garden does not allow props, furniture or clothing changes, and pets stay home. So this is the place for one outfit, no blanket setups, and a family that is happy to walk.</p>
+
+<p>What you get for it is range. English gardens, birch groves, prairie grasses and the Japanese garden bridges mean one session can look like three. Nearly all of the garden is wheelchair accessible, which makes it my first suggestion when grandparents are coming or a stroller has to go everywhere we go.</p>
+
+<p><strong>Best light:</strong> Golden hour for the warmest tones. The trees and garden rooms give open shade, so a bright overcast day works well here too. The garden's hours change by season, so we pick the date first and the hour second.</p>
+
+<h2>Highland Park and Fort Sheridan: Quiet, Natural</h2>
+
+<h3>Is Fort Sheridan good for family photos?</h3>
+
+<p>Yes, Fort Sheridan is a great fit for families who want woods, open grass and a quiet stretch of lakefront without a polished garden look.</p>
+
+<p>Fort Sheridan is a Lake County forest preserve, with wooded paths, open fields of grass and lake views that do not have the city skyline in the background. For families who want a relaxed, nature-forward feel, this is the one I suggest. The forest preserve district has its own rules for professional photographers, so I confirm them before we set a date.</p>
+
+<p><strong>Best light:</strong> Evening golden hour. The wooded paths fall into shade before the open grass does, so we can start in the trees and finish in the open.</p>
+
+<h3>Is Rosewood Beach good for family photos?</h3>
+
+<p>Yes, Rosewood Beach in Highland Park is a good choice for a beach session with small children, because a boardwalk runs the length of the beach and restrooms are close.</p>
+
+<p>The Park District of Highland Park requires a <a href="https://www.pdhp.org/picnic-park-permits/">photography permit for any professional session</a> in its parks and beaches. The daily fee is $75 and the application goes in 10 days before. From Memorial Day weekend, non-residents need a <a href="https://www.pdhp.org/rosewood-beach-passes/">daily beach pass at $12 a person</a>, free for children three and under, and <a href="https://www.pdhp.org/lakefront-parking-decals/">lakefront parking is $15 an hour</a>.</p>
+
+<p>If you live in town, my <a href="/locations/highland-park">Highland Park family photographer page</a> covers Rosewood Beach, in-home newborn sessions and maternity spots.</p>
+
+<p>Bringing your dog? Here is how to plan <a href="/blog/family-photos-with-dog">family photos with your dog</a>.</p>
 
 <h2>Close to Home: Evanston, Skokie, and Lincolnwood</h2>
 
 <h3>Where can we take outdoor family photos near Skokie and Evanston?</h3>
 
-<p>The Evanston lakefront, the Northwestern campus and the Skokie Northshore Sculpture Park are all good outdoor family photo locations within a short drive of Skokie.</p>
+<p>The Skokie Northshore Sculpture Park, the grounds of the Skokie Public Library and the Evanston lakefront outside of summer are all good outdoor family photo locations within a short drive of Skokie.</p>
 
-<p>You don't have to drive far to find beautiful outdoor family photo locations, and I always remind my clients of that. Right here near home, Evanston's lakefront and the Northwestern campus area offer dramatic water views, leafy quads, and architecture that adds a sophisticated edge. The Skokie Northshore Sculpture Park is a fun, slightly unexpected backdrop full of texture and visual interest, and it's wonderfully convenient for families based in <a href="/locations/skokie">Skokie</a> or <a href="/locations/lincolnwood">Lincolnwood</a> who'd rather keep things low-key and local.</p>
+<p>You do not have to drive far for a beautiful backdrop. The <a href="https://sculpturepark.org/the-park/visit/">Skokie Northshore Sculpture Park</a> is free, open all year and fully accessible, and leashed dogs are welcome. It is full of texture and shapes children want to run toward, and it is wonderfully convenient for families in <a href="/locations/skokie">Skokie</a> or <a href="/locations/lincolnwood">Lincolnwood</a> who would rather keep things low-key and local.</p>
 
-<p>These closer-to-home spots are also my go-to recommendation for newborn families who'd prefer not to travel far, or for anyone squeezing a session into a busy weeknight before the kids melt down. If you're newer to the area, my post on <a href="/blog/best-family-photo-locations-skokie-north-shore">spring family photo locations in Skokie &amp; the North Shore</a> goes deeper on some of these closer-to-home spots.</p>
+<p>I photographed a family at the Skokie Public Library, inside the stacks and outside on the brick plaza and by the sculpture on the grounds. The library asks for permission before a professional session, so I arrange that first. You can see it in my <a href="/gallery/family/glickman-family-skokie-library">family gallery from the Skokie Public Library</a>.</p>
 
-<p><strong>Best light:</strong> Sunrise on the Evanston lakefront, when the light comes up over the water, and late afternoon into golden hour for the campus and the Sculpture Park.</p>
+<figure><img src="/photos/glickman-family/05-family-walking-plaza.jpg" alt="Parents swinging their toddler between them on the brick plaza outside the Skokie Public Library" loading="lazy" /><figcaption>On the plaza outside the Skokie Public Library, from a family session I photographed there.</figcaption></figure>
+
+<p>Evanston's lakefront is a short drive from Skokie, and the sun comes up over the water there. Two rules shape when we can use it. The city asks for a <a href="https://www.cityofevanston.org/business_detail_T7_R344.php">permit for photo shoots</a>, filed at least 15 days ahead, with a $50 application fee and a $100 permit fee. And from Memorial Day through Labor Day the city allows no productions on the beach or along the lakefront. So I plan Evanston lakefront sessions for fall, winter and spring.</p>
+
+<p>The Northwestern campus is next door and often shows up on location lists. The university treats all photography other than news as commercial work, and its <a href="https://news.northwestern.edu/for-journalists/filming-photography">published fees for still photography</a> run $1,000 to $1,500 a day. I do not suggest it for family sessions.</p>
+
+<p>These closer-to-home spots are also what I suggest for newborn families who would rather not travel far, or for anyone fitting a session into a busy weeknight. If you are newer to the area, my post on <a href="/blog/best-family-photo-locations-skokie-north-shore">spring family photo locations in Skokie &amp; the North Shore</a> goes deeper on some of them.</p>
+
+<p><strong>Best light:</strong> Sunrise on the Evanston lakefront. Late afternoon into golden hour for the Sculpture Park and the library grounds.</p>
 
 <p>Planning for autumn? My <a href="/blog/fall-family-photos-guide">fall family photoshoot guide</a> covers the wooded spots that hold their color longest and when to book.</p>
 
+<h2>Which location fits your family?</h2>
+
+<p>Here is how the choice usually goes. These are examples, not rules.</p>
+
+<ul>
+<li><strong>A baby and a toddler.</strong> Keay Nature Center or the Sculpture Park. Short walks, shade, and something new to look at every few steps. Start earlier than you think you need to.</li>
+<li><strong>Children five and up who want to run.</strong> A beach at sunrise or the open grass at Fort Sheridan. Running photographs well when there is room for it.</li>
+<li><strong>Three generations.</strong> The Chicago Botanic Garden, for the accessible paths, if the permit fits your budget. Gillson Park's lawns if it does not.</li>
+<li><strong>A dog in the photos.</strong> The Sculpture Park or Gillson Park, on a leash. Not the Botanic Garden, and check a beach's dog rules before you count on it.</li>
+<li><strong>A July session with an early bedtime.</strong> A wooded park at 5:30, or a beach at sunrise.</li>
+<li><strong>A visit that cannot move if the weather turns.</strong> Plan the outdoor spot and keep your living room as the backup. Some of my favorite family photos happen at home.</li>
+</ul>
+
 <h2>How I Help You Choose the Right One</h2>
 
-<p>Here's the part I want you to hear most clearly: you don't have to figure this out alone. When we plan your session, I take into account your kids' ages and nap schedules, the vibe you're going for, the season, and even what you plan to wear, and then I match you with the location that will make all of it sing. A toddler-heavy summer shoot calls for something different than a sentimental fall maternity session, and that's exactly the kind of thing I love sorting out together. If you are expecting, I wrote a separate guide to <a href="/blog/best-maternity-photo-locations-north-shore">outdoor maternity photo locations on the North Shore</a>. If you're still deciding on outfits, my guide on <a href="/blog/what-to-wear-family-photo-session">what to wear for family photos</a> pairs perfectly with picking your spot.</p>
+<p>Here's the part I want you to hear most clearly: you don't have to figure this out alone. When we plan your session, I take into account your kids' ages and nap schedules, the feel you're going for, the season, and even what you plan to wear, and then I match you with the location that suits all of it. I check the park's current rules and sort out the permit with you before the day, so nobody is turned around at a gate.</p>
 
-<p>Across all of these North Shore locations, Glencoe, Highland Park, Winnetka, Wilmette, Evanston, and right here in Skokie, my goal is the same: to find the place where your family feels most relaxed and most <em>yourselves</em>, because that's always where the best images happen.</p>
+<p>If you are expecting, I wrote a separate guide to <a href="/blog/best-maternity-photo-locations-north-shore">outdoor maternity photo locations on the North Shore</a>. If you're still deciding on outfits, my guide on <a href="/blog/what-to-wear-family-photo-session">what to wear for family photos</a> pairs well with picking your spot.</p>
 
-<p>If you've been thinking about updating your family photos this year, summer on the North Shore is honestly one of the most beautiful windows we get. The light is long, the gardens are full, and the lake is at its best. I'd love to help you choose the perfect backdrop and capture this season of your family's life. <a href="/contact">Get in touch</a> and let's plan it together.</p>
+<p>Across all of these North Shore locations, my goal is the same: to find the place where your family feels most relaxed and most <em>yourselves</em>, because that's where the best images happen. <a href="/contact">Get in touch</a> and let's plan it together.</p>
 `,
   },
   {

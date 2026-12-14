@@ -4,6 +4,8 @@ import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import PlaceholderImage from "@/components/PlaceholderImage";
+import { ArticleAuthor, ArticleSummary, BookingBlock, ArticleBio, GoogleRating, type TocItem } from "@/components/ArticleParts";
+import { testimonials } from "@/lib/testimonials";
 import {
   getAllPosts,
   getPostBySlug,
@@ -22,6 +24,62 @@ import {
 
 interface Props {
   params: Promise<{ slug: string }>;
+}
+
+const contentClass = `max-w-none text-charcoal-light leading-relaxed text-base md:text-lg
+  [&_h2]:font-[family-name:var(--font-cormorant)] [&_h2]:text-charcoal [&_h2]:text-2xl [&_h2]:md:text-3xl [&_h2]:mt-12 [&_h2]:mb-4 [&_h2]:scroll-mt-28
+  [&_h3]:font-[family-name:var(--font-cormorant)] [&_h3]:text-charcoal [&_h3]:text-xl [&_h3]:md:text-2xl [&_h3]:mt-8 [&_h3]:mb-3
+  [&_p]:mb-6 [&_a]:text-sage-dark [&_a]:underline
+  [&_img]:rounded-sm [&_img]:my-8
+  [&_figure]:my-10 [&_figure_img]:my-0 [&_figure.portrait]:max-w-md [&_figure.portrait]:mx-auto [&_figcaption]:mt-3 [&_figcaption]:text-sm [&_figcaption]:text-charcoal-light
+  [&_ul]:my-4 [&_ul]:list-disc [&_ul]:pl-6 [&_li]:my-2
+  [&_table]:w-full [&_table]:my-8 [&_table]:border-collapse [&_table]:text-sm [&_table]:md:text-base
+  [&_caption]:text-left [&_caption]:text-[11px] [&_caption]:font-medium [&_caption]:uppercase [&_caption]:tracking-[0.18em] [&_caption]:text-sage-dark [&_caption]:pb-3
+  [&_th]:text-left [&_th]:font-medium [&_th]:text-charcoal [&_th]:border-b [&_th]:border-charcoal/20 [&_th]:py-3 [&_th]:pr-4 [&_th]:align-top [&_tbody_th]:border-charcoal/10
+  [&_td]:border-b [&_td]:border-charcoal/10 [&_td]:py-3 [&_td]:pr-4 [&_td]:align-top`;
+
+const plainText = (html: string) =>
+  html
+    .replace(/<[^>]+>/g, "")
+    .replace(/&amp;/g, "&")
+    .replace(/&(apos|#39|rsquo);/g, "'")
+    .replace(/&quot;/g, '"')
+    .trim();
+
+// Guide layout: every <h2> gets an address for the contents list, and the article is cut in two
+// where the booking block goes (above the heading named in `bookingBefore`, else the middle one).
+function prepareGuide(slug: string, html: string, bookingBefore?: string) {
+  const used = new Set<string>(["key-takeaways"]);
+  const toc: TocItem[] = [];
+  const withIds = html.replace(/<h2\b([^>]*)>([\s\S]*?)<\/h2>/g, (_m, attrs: string, inner: string) => {
+    const text = plainText(inner);
+    let id = text.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
+    while (used.has(id)) id += "-2";
+    used.add(id);
+    toc.push({ id, text });
+    return `<h2${attrs} id="${id}">${inner}</h2>`;
+  });
+  const target = bookingBefore
+    ? toc.find((t) => t.text === bookingBefore)
+    : toc.length >= 4
+      ? toc[Math.ceil(toc.length / 2)]
+      : undefined;
+  if (bookingBefore && !target) {
+    throw new Error(`blog post ${slug}: bookingBefore names the heading "${bookingBefore}", which the article does not have`);
+  }
+  if (!target) return { toc, before: withIds, after: "" };
+  const cut = withIds.lastIndexOf("<h2", withIds.indexOf(`id="${target.id}"`));
+  return { toc, before: withIds.slice(0, cut), after: withIds.slice(cut) };
+}
+
+// The client review an article quotes: the excerpt must be the client's exact words.
+function articleReview(slug: string, review?: { name: string; excerpt: string }) {
+  if (!review) return undefined;
+  const testimonial = testimonials.find((t) => t.name === review.name);
+  if (!testimonial || !testimonial.quote.includes(review.excerpt)) {
+    throw new Error(`blog post ${slug}: the review excerpt is not word for word from ${review.name}'s review in src/lib/testimonials.ts`);
+  }
+  return { testimonial, excerpt: review.excerpt };
 }
 
 export async function generateStaticParams() {
@@ -84,7 +142,11 @@ export default async function BlogPostPage({ params }: Props) {
   const faqLd = post.faqs && post.faqs.length ? faqJsonLd(post.faqs) : null;
   // The featured image shows as the hero, except on posts that already place photos in the
   // article (the cost guides), so the same picture never shows twice.
-  const showHero = Boolean(post.image) && !/<img\s/i.test(post.content);
+  const isGuide = post.layout === "guide";
+  // Guide articles open straight on the author and the quick answer; their photos sit in the text.
+  const showHero = !isGuide && Boolean(post.image) && !/<img\s/i.test(post.content);
+  const guide = isGuide ? prepareGuide(slug, post.content, post.bookingBefore) : null;
+  const review = isGuide ? articleReview(slug, post.review) : undefined;
   const headingText = (post.content.match(/<h[23][^>]*>[\s\S]*?<\/h[23]>/g) ?? [])
     .map((h) => h.replace(/<[^>]+>/g, "").trim().toLowerCase());
   const visibleFaqs = (post.faqs ?? []).filter(
@@ -119,7 +181,7 @@ export default async function BlogPostPage({ params }: Props) {
           {/* Header */}
           <header>
             <p className="text-xs font-medium uppercase tracking-wider text-sage mb-4">
-              {post.category} · {formatDate(post.date)}
+              {isGuide ? post.category : `${post.category} · ${formatDate(post.date)}`}
             </p>
             <h1 className="font-[family-name:var(--font-cormorant)] text-4xl md:text-6xl lg:text-7xl text-charcoal leading-tight">
               {post.title}
@@ -150,6 +212,13 @@ export default async function BlogPostPage({ params }: Props) {
             </figure>
           )}
 
+          {guide && (
+            <>
+              <ArticleAuthor published={post.date} updated={post.updated} />
+              <ArticleSummary answer={post.answer} takeaways={post.takeaways} toc={guide.toc} />
+            </>
+          )}
+
           {post.showsPrices && (
             <p className="mb-8 text-xs uppercase tracking-wider text-charcoal-light">
               Prices current as of {formatLongDate(site.pricing.updated)}
@@ -157,18 +226,15 @@ export default async function BlogPostPage({ params }: Props) {
           )}
 
           {/* Content */}
-          <div
-            className="max-w-none text-charcoal-light leading-relaxed text-base md:text-lg
-              [&_h2]:font-[family-name:var(--font-cormorant)] [&_h2]:text-charcoal [&_h2]:text-2xl [&_h2]:md:text-3xl [&_h2]:mt-12 [&_h2]:mb-4
-              [&_h3]:font-[family-name:var(--font-cormorant)] [&_h3]:text-charcoal [&_h3]:text-xl [&_h3]:md:text-2xl [&_h3]:mt-8 [&_h3]:mb-3
-              [&_p]:mb-6 [&_a]:text-sage-dark [&_a]:underline
-              [&_img]:rounded-sm [&_img]:my-8
-              [&_ul]:my-4 [&_ul]:list-disc [&_ul]:pl-6 [&_li]:my-2
-              [&_table]:w-full [&_table]:my-8 [&_table]:border-collapse [&_table]:text-sm [&_table]:md:text-base
-              [&_th]:text-left [&_th]:font-medium [&_th]:text-charcoal [&_th]:border-b [&_th]:border-charcoal/20 [&_th]:py-3 [&_th]:pr-4
-              [&_td]:border-b [&_td]:border-charcoal/10 [&_td]:py-3 [&_td]:pr-4"
-            dangerouslySetInnerHTML={{ __html: post.content }}
-          />
+          {guide ? (
+            <>
+              <div className={contentClass} dangerouslySetInnerHTML={{ __html: guide.before }} />
+              {guide.after && <BookingBlock review={review} />}
+              {guide.after && <div className={contentClass} dangerouslySetInnerHTML={{ __html: guide.after }} />}
+            </>
+          ) : (
+            <div className={contentClass} dangerouslySetInnerHTML={{ __html: post.content }} />
+          )}
 
           {/* FAQ: shown on the page (Google only credits FAQ answers people can see). Questions the
               post already answers under its own heading are skipped so nothing repeats. */}
@@ -188,6 +254,8 @@ export default async function BlogPostPage({ params }: Props) {
             </section>
           )}
 
+          {isGuide && <ArticleBio updated={post.updated ?? post.date} />}
+
           {/* CTA */}
           <div className="mt-16 p-8 bg-[#E8D5CE]/30 text-center rounded-sm">
             <p className="font-[family-name:var(--font-cormorant)] text-2xl md:text-3xl text-charcoal mb-3">
@@ -202,6 +270,11 @@ export default async function BlogPostPage({ params }: Props) {
             >
               Get in Touch
             </Link>
+            {isGuide && (
+              <div className="mt-7 flex justify-center">
+                <GoogleRating />
+              </div>
+            )}
           </div>
 
           {/* Prev/Next navigation */}
