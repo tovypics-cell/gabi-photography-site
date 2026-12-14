@@ -7,218 +7,332 @@ export const seoBlogPosts: BlogPost[] = [
   {
     slug: "newborn-photography-cost-chicago-north-shore",
     title: "How Much Does Newborn Photography Cost in Chicago and the North Shore?",
-    excerpt:
-      "A plain answer on newborn photography cost in the Chicago area: what published guides show, what my in-home sessions cost, and what you should get for the money.",
+    excerpt: "What newborn photography costs with me, why I suggest 60 or 90 minutes for a new baby, what each package includes side by side, and what to check in any quote.",
     date: "2026-09-17",
-    updated: "2026-10-22",
+    updated: "2026-12-13",
     category: "Newborn",
     image: "/photos/parents-newborn-window.jpg",
     imageAlt: "Parents sitting by a bright window holding their newborn baby",
     showsPrices: true,
     seoTitle: "Newborn Photography Cost in Chicago | Tovy Photography",
-    seoDescription:
-      "How much does newborn photography cost in Chicago? Published guides show a few hundred to over $1,000. My in-home newborn sessions run $300 to $550.",
+    seoDescription: "How much does newborn photography cost in Chicago? My in-home newborn sessions are $300 to $550, edited images included. I suggest 60 or 90 minutes.",
+    layout: "guide",
+    answer: "My in-home newborn sessions in Chicago and the North Shore cost $425 for 60 minutes and 25+ edited images or $550 for 90 minutes and 40+ images, and a 30-minute session is $300. The digital files, an online gallery and print rights are included, and parents and older siblings are part of the session.",
+    takeaways: [
+      "For a newborn I suggest the $425 Classic (60 minutes, 25+ images) or the $550 Full (90 minutes, 40+ images), because a feed or a diaper change can take much of a 30-minute session.",
+      "In-home sessions and posed studio sessions give you different photos. Decide which look you want before you compare prices.",
+      "Parents and older siblings are part of my newborn sessions, not an add-on. With older children in the photos, book the 90-minute session.",
+      "If the baby arrives early or late, the session date moves with no penalty.",
+      "There is no separate bundle price for maternity plus newborn photos. Each session uses the standard packages.",
+    ],
+    bookingBefore: "What you should get for the money",
+    review: { name: "Dena N.", excerpt: "The fact that the session took place in our home made everything feel even more relaxed and natural, and we loved that we didn’t have to do any prep beforehand." },
     faqs: [
       {
         question: "How much does a newborn photographer cost in Chicago?",
-        answer:
-          "Published 2026 cost guides show Chicago newborn sessions from roughly $275 for a mini session to well over $1,000 for studio packages with products. My in-home newborn sessions in Skokie and the North Shore run from $300 to $550 with edited images and print rights included.",
+        answer: "My in-home newborn sessions in Chicago and the North Shore cost $300 for 30 minutes, $425 for 60 minutes or $550 for 90 minutes, with the edited images and print rights included. For comparison, Thumbtack's published national average for a newborn portrait session is $266.",
       },
       {
         question: "What is included in a newborn photography session?",
-        answer:
-          "At minimum you should get the photographer's time, gentle posing, professionally edited images, and clear rights to print. Some studios charge a session fee and then sell the images separately, so ask what the final number includes before you book.",
+        answer: "With me: the session in your home, photos of the baby alone and with parents and siblings, the edited digital images in an online gallery, and full rights to print and share. The Classic and Full sessions add a planning call and wardrobe guidance. Some studios charge a session fee and sell the images separately, so ask what the final number includes before you book.",
       },
       {
         question: "Is in-home newborn photography cheaper than a studio?",
-        answer:
-          "Usually, yes. In-home lifestyle sessions do not carry studio rent, props or product minimums, so the price tends to be lower and the images include your actual home.",
+        answer: "It often is, because an in-home session has no studio, backdrops or props to pay for. I could not find a published Chicago figure that can be checked, so compare totals instead: the session plus the digital files you would keep. The two also give you different photos, so choose the look first.",
+      },
+      {
+        question: "Is a mini session enough for newborn photos?",
+        answer: "Seldom. Newborn sessions need room for a feed, a diaper change and time to settle, so I suggest the 60-minute Classic or the 90-minute Full for a new baby. A 30-minute session can work for two parents and one baby with no siblings. Ask me and I will tell you plainly.",
+      },
+      {
+        question: "Are parents and siblings included in a newborn session?",
+        answer: "Yes. Family and sibling photos are part of my newborn sessions, not an add-on. I photograph the sibling and family frames first, while everyone is fresh, and then the quiet photos of the baby.",
+      },
+      {
+        question: "Is there a fee if my baby arrives early or late?",
+        answer: "No. I hold a tentative date during your third trimester and we confirm the real date once the baby is here. If the baby comes early or late, the date moves with it and there is no penalty.",
+      },
+      {
+        question: "How much do maternity and newborn sessions cost together?",
+        answer: "There is no separate bundle price. Each session uses the same packages, so two Classic sessions are $850 and a Classic maternity session with a Full newborn session is $975. Booking both means your newborn date is held before the baby arrives.",
       },
     ],
     content: `
-<p>Newborn photography in Chicago and the North Shore costs anywhere from a couple of hundred dollars to well over a thousand, depending on whether you book a short in-home session or a full studio package with products. My in-home newborn sessions run from $300 to $550, and every package includes edited images in a private gallery with full print rights.</p>
+<p>Newborn photography in Chicago and the North Shore costs $300 to $550 with me, for a session in your home with the edited images included. For a new baby I suggest the 60-minute Classic at $425 or the 90-minute Full at $550, and further down I explain why the 30-minute Mini at $300 is seldom the right one.</p>
 
-<p>That is the short answer. Here is what sits behind the range so you can compare photographers fairly.</p>
+<p>A price for newborn photos means little until you know which kind of photos it buys. This page says which kind I do, what each of my packages includes when the subject is a newborn, and what to check in anyone's quote.</p>
 
 <h2>Newborn photography prices in Skokie and the North Shore</h2>
 
+<p>I'm Gabi Tovy, and my <a href="/sessions/newborn-photography">newborn sessions</a> happen in your home, in Skokie, Evanston, Wilmette, Lincolnwood, Chicago or anywhere on the North Shore. They use the same three packages as every other session I offer.</p>
+
 <table>
-<thead>
-<tr><th>Session</th><th>Time</th><th>Edited images</th><th>Price</th></tr>
-</thead>
+<caption>Tovy Photography newborn session packages side by side</caption>
+<thead><tr><th scope="col">What you get</th><th scope="col">Mini, $300</th><th scope="col">Classic, $425</th><th scope="col">Full, $550</th></tr></thead>
 <tbody>
-<tr><td>Mini</td><td>30 minutes</td><td>10+</td><td>$300</td></tr>
-<tr><td>Classic</td><td>60 minutes</td><td>25+</td><td>$425</td></tr>
-<tr><td>Full</td><td>90 minutes</td><td>40+</td><td>$550</td></tr>
+<tr><th scope="row">Session length</th><td>30 minutes</td><td>60 minutes</td><td>90 minutes</td></tr>
+<tr><th scope="row">Edited digital images</th><td>10+</td><td>25+</td><td>40+</td></tr>
+<tr><th scope="row">One location, an online gallery, full rights to print and share</th><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">Wardrobe guidance and a planning call before the session</th><td>No</td><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">Location scouting, extended family and multi-generational groupings welcome</th><td>No</td><td>No</td><td>Yes</td></tr>
+<tr><th scope="row">For a newborn</th><td>Seldom enough. One feed or one diaper change can take much of it.</td><td>Two parents and the baby, or one older child who is easy with new people.</td><td>Older siblings or grandparents in the photos, with time for every combination.</td></tr>
 </tbody>
 </table>
 
-<p>These are in-home sessions. Every package includes a private online gallery with full print rights. A $50 travel fee may apply. If you're curious, just ask!</p>
+<p>The rows above the last one are the package lists on my <a href="/sessions">Sessions and Pricing page</a>. A $50 travel fee may apply. If you're curious, just ask!</p>
 
-<img src="/photos/cooper-family/03-parents-baby-closeup.jpg" alt="Newborn baby girl in a floral headband asleep between her parents during an in-home newborn session in Skokie" loading="lazy" />
+<p>What my price does not buy matters as much. These are not posed studio newborn photos. There are no props and no forced positions, and the baby is photographed in your arms, on your bed and by your brightest window. If the picture in your head is a sleeping baby curled up in a basket on a backdrop, that is studio work, and a studio is the right place to book it.</p>
 
-<h2>What published cost guides show for Chicago</h2>
+<h2>What published price guides show</h2>
 
-<p>Looking across published 2026 pricing from Chicago newborn photographers and national cost guides, the market breaks into a few tiers. Mini sessions from some Chicago studios start around $275. Many boutique studios charge a session fee of roughly $400, then sell digital images or products on top. Full-service studio packages that include wardrobe, hair and makeup and albums commonly land between $1,000 and $1,500. National guides put the average newborn and baby photographer at about $200 per hour.</p>
+<p>I could not find a named source that publishes a current newborn session price for Chicago and that anyone can check. The one current figure I can point to covers the whole country: <a href="https://www.thumbtack.com/p/photographer-prices">Thumbtack's photographer price page</a>, last updated October 28, 2026, gives a national average of $266 for a newborn portrait session. It does not say how long that session is, whether it is at home or in a studio, or whether the edited files are included.</p>
 
-<p>So if you have seen prices that seem all over the place, you are reading them correctly. The difference is mostly about what is included and where the session happens.</p>
+<p>So the side-by-side table above compares the three things I can state exactly, and the questions further down are for comparing my quote with anyone else's.</p>
 
 <h2>What drives the price up or down</h2>
 
 <ul>
-<li><strong>Studio or in-home.</strong> Studios carry rent, props and backdrops. In-home sessions carry a drive. That is the single biggest difference in price.</li>
-<li><strong>Session fee versus all-inclusive.</strong> Some photographers charge a lower fee up front and then price each image or product afterward. Others, like me, include the images in the package. Always ask what the number you are quoted actually gets you.</li>
-<li><strong>Length and number of images.</strong> A 30-minute mini with 10+ images costs less than a 90-minute session with 40+ images and sibling photos.</li>
-<li><strong>Products.</strong> Albums, wall art and prints can add several hundred dollars. If you only want digital files, say so.</li>
-<li><strong>Travel.</strong> A $50 travel fee may apply. If you're curious, just ask!</li>
+<li><strong>Studio or home.</strong> A posed studio session and an in-home session are different work. A studio brings backdrops, wraps, props and controlled light, and its price has to cover them. An in-home session uses your rooms and your window. I compare the two kinds of photos in <a href="/blog/newborn-photos-at-home-vs-studio">newborn photos at home or in a studio</a>.</li>
+<li><strong>Files included, or sold afterward.</strong> Some photographers quote a session fee and sell the images or products separately. Ask for the total with the files you would want. With me the files are in the package price.</li>
+<li><strong>Parents and siblings.</strong> Ask whether family and sibling photos are part of the session or an add-on. In my sessions the parents and the older children are part of the newborn session itself.</li>
+<li><strong>Albums and framed prints.</strong> Some packages have them built in. Decide whether you want them before you compare two quotes.</li>
+<li><strong>Length.</strong> This is what moves my price from one package to the next. For a newborn, the length you need comes down to feeds and siblings.</li>
 </ul>
 
 <h2>What my newborn sessions cost</h2>
 
-<p>My newborn sessions happen in your home in Skokie, Evanston, Wilmette, Lincolnwood or anywhere on the North Shore. The Mini is $300 for 30 minutes and 10+ edited images. The Classic is $425 for 60 minutes and 25+ images. The Full is $550 for 90 minutes and 40+ images, which is the right choice when you want unhurried time for siblings and the whole family. Newborn sessions run on the baby's schedule, so I book them with room for feeding and settling.</p>
+<p>You pay for the package you choose. With a newborn, the choice depends on who else is in the photos.</p>
 
-<p>You can see the full breakdown on the <a href="/sessions">Sessions and Pricing page</a>, and read more about how in-home newborn sessions work on the <a href="/sessions/newborn-photography">newborn photography page</a>.</p>
+<h3>Which package fits a newborn session?</h3>
+
+<p>These are made-up examples, not real clients. They show the reasoning.</p>
+
+<ul>
+<li><strong>First baby, two parents.</strong> The Classic. An hour has room for the baby with each parent, the three of you together, the baby alone, the hands and feet, and a feed in the middle.</li>
+<li><strong>A new baby and a three-year-old.</strong> The Classic if your older child is easy with new people, the Full if not. I photograph the sibling and family frames first, while everyone is fresh. Then the older child goes off to play and we do the quiet photos of the baby.</li>
+<li><strong>A new baby and two or three older children.</strong> The Full. Every child wants a turn holding the baby, and every turn takes a few minutes to settle.</li>
+<li><strong>Grandparents visiting to meet the baby.</strong> The Full, so each grandparent gets a photo with the baby and your own family photos are not squeezed.</li>
+<li><strong>Two parents, no siblings, and $425 is more than you want to spend.</strong> Ask me about the Mini. Thirty minutes can work for a small set of photos if the baby has just been fed, and I will say so plainly if I think your plan needs more time.</li>
+</ul>
+
+<p>Three sessions in my newborn gallery show the difference. In a <a href="/gallery/newborn/nemsick-family-welcome-baby-henry">downtown Chicago session</a> I photographed baby Henry at one month old with his two parents: by the window with the skyline behind them, between them on the bed, having a bottle, and then his hands and feet up close. In an <a href="/gallery/newborn/cooper-family-welcome-baby-billie">in-home session in Skokie</a> there were two big sisters, so that gallery also has the sisters on the bed with the baby, the toddler holding her, and the whole family together. Baby Ava, <a href="/gallery/newborn/hoffman-family-welcome-baby-ava">photographed at two weeks old</a>, has an older brother and sister in her gallery too. The second and third kinds of session need more time than the first.</p>
+
+<figure><img src="/photos/cooper-family/06-siblings-baby.jpg" alt="Two smiling big sisters lying on a bed beside their newborn sister during an in-home newborn session in Skokie" loading="lazy" /><figcaption>Two big sisters and the new baby, from an in-home newborn session I photographed in Skokie.</figcaption></figure>
+
+<p>Feeds and diaper changes are part of a newborn session. When the baby needs to eat, we pause. Sometimes the feed becomes a photo, as it did in Henry's session.</p>
+
+<figure class="portrait"><img src="/photos/nemsick-family/09-parents-feeding.jpg" alt="Parents giving their one-month-old baby a bottle during an in-home newborn session in downtown Chicago" loading="lazy" /><figcaption>A bottle in the middle of the newborn session I photographed in downtown Chicago.</figcaption></figure>
+
+<p>Two things about timing affect what you pay. I hold a tentative date during your third trimester, and we confirm the real one once the baby is here. If the baby comes early or late the date moves with it, and there is no penalty for that. And although I aim to photograph newborns at 5 to 14 days old, a later session is still worth doing. Henry was a month old. My post on <a href="/blog/when-to-book-newborn-photos-what-to-expect">when to take newborn photos</a> has more on the timing.</p>
+
+<p>If you are planning maternity photos as well, there is no bundle price. Each session uses the same packages, so two Classic sessions are $850, and a Classic maternity session with a Full newborn session is $975. What booking both gets you is a newborn date held before the baby arrives. The details are on my <a href="/sessions/maternity-and-newborn-photography">maternity and newborn page</a>, and the maternity half is covered in my <a href="/blog/maternity-photoshoot-cost-chicago">maternity photoshoot cost guide</a>.</p>
 
 <h2>What you should get for the money</h2>
 
-<p>Whatever you spend, a newborn session should include a photographer who is comfortable and safe with newborns, gentle posing that never puts the baby in a position they cannot hold, family and sibling photos, professionally edited images and the right to print them. If any of those are missing or cost extra, factor that into the comparison.</p>
+<p>Whoever you book, and whichever kind of session, ask these before you commit.</p>
+
+<ul>
+<li><strong>Are the edited digital files and the right to print them in the price?</strong> If they are sold separately, ask for the price of the set you would want, in writing.</li>
+<li><strong>How will the baby be posed, and who will be holding them?</strong> Ask every photographer this, and ask to see photos that match the answer. Mine: no props, no forced positions, and a parent within reach the whole time.</li>
+<li><strong>Is there a fee to move the date?</strong> Babies do not arrive on schedule, so the booking has to bend.</li>
+<li><strong>How long until we see the photos?</strong> My galleries are ready within 2 to 3 weeks, which matters if you are sending a birth announcement.</li>
+<li><strong>Can we see a whole gallery from one session?</strong> Every session in my <a href="/gallery/newborn">newborn gallery</a> is one real family, shown from start to finish.</li>
+</ul>
 
 <h2>Is it worth it?</h2>
 
-<p>The newborn window lasts about two weeks. The tiny curled fingers, the wrinkly feet and that brand-new sleepy softness disappear before most parents have caught up on sleep. A newborn session is one of the few things you truly cannot do later. Choose the level that fits your budget, but choose one.</p>
+<p>That depends on which photos you want. A few pictures of a sleeping baby for the announcement are within reach of a parent with a phone and a bright window, and I would not tell you otherwise. What is hard to do yourself is the photo with both parents in it, the one of the older child holding the baby, and the whole family on the bed. Those are what a session is for.</p>
 
-<p>If you are expecting, <a href="/contact">reach out during your third trimester</a> so we can hold a tentative date, and I will confirm the real date once your baby arrives.</p>
-`,
+<p>If the price is the obstacle, I would rather you book a shorter session than end up with no photos that have you in them. And if the first two weeks have already gone by, book anyway. A three-week-old is still a new baby. After that, the next ages in my <a href="/blog/babys-first-year-photo-plan">first year photo plan</a> are about three months and six to nine months.</p>
+
+<p>Tell me your due date, who lives in the house and what you picture, and I will tell you which length I would book. It is best to <a href="/contact">reach out during your third trimester</a>, so the date is held before the baby comes.</p>
+    `,
   },
   {
     slug: "how-much-do-family-photos-cost-north-shore",
     title: "How Much Do Family Photos Cost? A North Shore Photographer's Honest Answer",
-    excerpt:
-      "What family photos cost in Skokie and the North Shore, what the national averages look like in 2026, and how to compare packages that are structured differently.",
+    excerpt: "What family photos cost with me on Chicago's North Shore, what each package includes and leaves out, which length fits which family, and what two published price guides report.",
     date: "2026-09-16",
-    updated: "2026-12-02",
+    updated: "2026-12-13",
     category: "Tips",
     image: "/photos/family-plaza-swinging.jpg",
     imageAlt: "Parents swinging their toddler between them as two kids run ahead across a brick plaza in Skokie",
     showsPrices: true,
     seoTitle: "Family Photography Pricing 2026: North Shore Session Cost",
-    seoDescription:
-      "$300 to $550 for a family photo session on Chicago's North Shore, edited images included. 2026 cost guides put a typical session at $300 to $750.",
+    seoDescription: "$300 to $550 for a family photo session on Chicago's North Shore, edited images included: what each package covers and which length fits your family.",
+    layout: "guide",
+    answer: "Family photos with Tovy Photography on Chicago's North Shore cost $300 for 30 minutes and 10+ edited images, $425 for 60 minutes and 25+ images, or $550 for 90 minutes and 40+ images. Every package includes one location, the edited digital files in an online gallery, and full rights to print and share.",
+    takeaways: [
+      "My family sessions are $300 (30 minutes, 10+ images), $425 (60 minutes, 25+ images) or $550 (90 minutes, 40+ images), with the edited digital files included.",
+      "Compare photographers on one number: the session, plus the digital files you would keep, plus travel, plus any park permit.",
+      "The Mini suits a holiday card or yearly update for an immediate family. Choose 60 or 90 minutes for a newborn, a shy toddler or more than six people.",
+      "If you are between two lengths, I recommend the longer one, because adding time on the day costs more per minute and depends on my schedule.",
+      "Check a park's photography permit before you choose it. The fee is set by the park and is on top of any photographer's price.",
+    ],
+    bookingBefore: "Questions to ask before booking a family photographer",
+    review: { name: "Abbie C.", excerpt: "We were blown away by the result and have multiple photos from our session enlarged throughout our home!" },
     faqs: [
       {
         question: "How much do family photos cost?",
-        answer:
-          "Published 2026 cost guides put a typical professional family session in the United States between about $300 and $750, with big-city studios higher. My family sessions in Skokie and the North Shore run from $300 for a 30-minute mini to $550 for a 90-minute full session, edited images and print rights included.",
+        answer: "My family sessions cost $300 for a 30-minute Mini with 10+ edited images, $425 for a 60-minute Classic with 25+ images, or $550 for a 90-minute Full with 40+ images, with the digital files and print rights included. For comparison, Thumbtack's published national average for a family and children portrait is $269.",
       },
       {
         question: "How much does a family photo session cost near Chicago?",
-        answer:
-          "My family sessions on Chicago's North Shore cost $300 for a 30-minute Mini, $425 for a 60-minute Classic and $550 for a 90-minute Full session. Every package includes edited images in a private online gallery with full print rights.",
+        answer: "My family sessions on Chicago's North Shore cost $300 for a 30-minute Mini, $425 for a 60-minute Classic and $550 for a 90-minute Full session. Every package includes one location and the edited images in an online gallery with full rights to print and share.",
       },
       {
         question: "Is a mini session enough for a family?",
-        answer:
-          "For an immediate family that wants an updated set of photos or a holiday card, yes. For newborns, shy toddlers who need time to warm up, or extended family groups, a 60 or 90-minute session gives everyone their moment.",
+        answer: "For an immediate family that wants an updated set of photos or a holiday card, yes. For a newborn, a shy toddler who needs time to warm up, or a group larger than six, I would book the 60 or 90-minute session, because the first part of the time goes to settling in.",
       },
       {
         question: "Why do some photographers cost so much more than others?",
-        answer:
-          "Experience, studio overhead, products such as albums and wall art, and whether images are included or sold separately. Compare what the final number includes, not just the session fee.",
+        answer: "The biggest differences are whether the digital files are in the price or sold afterward, whether albums and wall art are part of the package, and how long the session is. Ask each photographer for one total: the session, the files you would keep, travel and any permit. Then the quotes can be compared.",
       },
       {
         question: "Do family sessions include the digital files or just prints?",
-        answer:
-          "The digital files. Every package includes professionally edited images in a private online gallery you can download and share, with full print rights, so you can print anywhere you like. Albums and gallery walls are optional, and you can decide on them after you see your gallery.",
+        answer: "The digital files. Every package includes the edited images in an online gallery you can download from, with full rights to print and share, so you can print anywhere you like. Albums and wall art are optional, and you can decide on them after you see your gallery.",
       },
       {
         question: "How much do extended family photos cost?",
-        answer:
-          "Most extended family and multigenerational sessions are my $550 Full session: 90 minutes, one location and 40+ edited images, which leaves time for the whole group and every smaller grouping. Groups of six or fewer usually fit the $425 Classic.",
+        answer: "For an extended family or multi-generational group I suggest the $550 Full session: 90 minutes, one location and 40+ edited images, which leaves time for the whole group and the smaller groupings. A group of six or fewer can fit the $425 Classic.",
       },
       {
         question: "How long does it take to get family photos back?",
-        answer:
-          "Two to three weeks for most sessions. Your edited images arrive in a private online gallery where you can download and share them. If you are on a holiday card deadline, tell me when you book.",
+        answer: "Your gallery of edited images is ready within 2 to 3 weeks. You view and download the photos online. If you are on a holiday card deadline, tell me when you book.",
+      },
+      {
+        question: "What costs extra on top of a family session?",
+        answer: "Extra time is $100 per 15-minute block, subject to availability. Some parks charge their own photography permit fee, which is set by the park. Albums and wall art are optional. A $50 travel fee may apply. If you're curious, just ask!",
       },
     ],
     content: `
-<p>A professional family photo session in the United States typically costs between about $300 and $750 in 2026 according to published cost guides, with entry-level sessions starting nearer $150 and studio packages in large cities running well past $1,000. My family sessions in Skokie and Chicago's North Shore run from $300 to $550, and the edited images are included.</p>
+<p>Family photos on Chicago's North Shore cost $300, $425 or $550 with me, for a 30, 60 or 90-minute session, and the edited digital images are included in that price.</p>
 
-<p>That range is wide because family photographers structure pricing in very different ways. Here is how to read it.</p>
+<p>Prices for family photos are hard to line up, because photographers build them differently. One quotes a single figure with the files in it. Another quotes a session fee and sells the images afterward. So this page lists what each of my packages includes, straight from my price list. It says which length I would book for which family. It shows what two published price guides report. And it gives you the questions that turn anyone's quote into a total.</p>
 
 <h2>Family photography prices in Skokie and the North Shore</h2>
 
+<p>I'm Gabi Tovy, a family photographer based in Skokie. My <a href="/sessions/family-photography">family sessions</a> happen at your home or at one outdoor spot, and the price is set by the length you book.</p>
+
 <table>
-<thead>
-<tr><th>Session</th><th>Time</th><th>Edited images</th><th>Price</th></tr>
-</thead>
+<caption>Tovy Photography session prices and what each includes</caption>
+<thead><tr><th scope="col">Session</th><th scope="col">Time and edited images</th><th scope="col">Also in the price</th></tr></thead>
 <tbody>
-<tr><td>Mini</td><td>30 minutes</td><td>10+</td><td>$300</td></tr>
-<tr><td>Classic</td><td>60 minutes</td><td>25+</td><td>$425</td></tr>
-<tr><td>Full</td><td>90 minutes</td><td>40+</td><td>$550</td></tr>
+<tr><th scope="row">Mini, $300</th><td>30 minutes, 10+ edited images</td><td>One location, an online gallery, full rights to print and share.</td></tr>
+<tr><th scope="row">Classic, $425</th><td>60 minutes, 25+ edited images</td><td>Everything in the Mini, plus wardrobe guidance and a planning call before the session.</td></tr>
+<tr><th scope="row">Full, $550</th><td>90 minutes, 40+ edited images</td><td>Everything in the Classic, plus location scouting. Extended family and multi-generational groups are welcome.</td></tr>
+<tr><th scope="row">Tailored</th><td>Custom length</td><td>Events and special occasions, quoted on request.</td></tr>
 </tbody>
 </table>
 
-<p>Every package includes a private online gallery and full print rights. A $50 travel fee may apply. If you're curious, just ask!</p>
+<p>These are the packages on my <a href="/sessions">Sessions and Pricing page</a>. Newborn, maternity and engagement sessions use the same ones.</p>
 
 <h3>What is included in every family session?</h3>
 
 <ul>
-<li>Professionally edited images: 10+ with the Mini, 25+ with the Classic, 40+ with the Full</li>
-<li>A private online gallery to view, download and share</li>
-<li>Full print rights, so you can print anywhere you like</li>
-<li>Wardrobe guidance with the Classic and Full sessions</li>
+<li><strong>The edited digital files.</strong> The image counts in the table are part of the price. There is no session fee followed by a per-photo price.</li>
+<li><strong>An online gallery.</strong> You view and download everything there.</li>
+<li><strong>Full rights to print and share.</strong> Print at any lab you like, make your own holiday card, send the files to the grandparents.</li>
+<li><strong>One location.</strong> Your home, your yard or one park.</li>
 </ul>
 
-<img src="/photos/glickman-family/05-family-walking-plaza.jpg" alt="Parents swinging their toddler between them while his brother and sister run across a winter plaza during a family session in Skokie" loading="lazy" />
+<p>The Classic and the Full add help before the day: a call to plan the session and guidance on what everyone wears. My pricing page puts the rest in three words: no hidden fees.</p>
 
-<h2>What the 2026 cost guides say</h2>
+<h3>What is not in the package price?</h3>
 
-<p>Across several published pricing guides, a standard family session includes 60 to 90 minutes of the photographer's time, one location, direction for a group of three to six people, and a gallery of edited digital files. Entry-level photographers charge roughly $150 to $300 for that. Mid-range photographers charge $400 to $800. Studios with hair and makeup, wardrobe and albums often land between $1,000 and $3,000. Larger cities run about 25 to 40 percent above the national average.</p>
+<ul>
+<li><strong>Travel.</strong> I am based in Skokie. A $50 travel fee may apply. If you're curious, just ask!</li>
+<li><strong>Extra time.</strong> Additional time beyond your booked session is $100 per 15-minute block, subject to availability.</li>
+<li><strong>A park's own permit fee.</strong> Some parks require a paid permit for posed sessions, and that fee is set by the park. The Chicago Botanic Garden charges $250 for its <a href="https://www.chicagobotanic.org/photography_permit">photography permit</a>, for example.</li>
+<li><strong>Albums and wall art.</strong> They are optional, and you decide after you have seen your gallery.</li>
+</ul>
+
+<h2>What published price guides say</h2>
+
+<p>I found two named sources that publish a family session price and can be checked by anyone. Both are marketplaces where people hire photographers, and they report averages.</p>
+
+<table>
+<caption>Published family photo prices</caption>
+<thead><tr><th scope="col">Source</th><th scope="col">Published figure</th><th scope="col">What it covers</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="https://www.thumbtack.com/p/photographer-prices">Thumbtack</a>, updated October 28, 2026</th><td>$269 national average</td><td>Family and children portraits across the United States, from Thumbtack's data.</td></tr>
+<tr><th scope="row"><a href="https://www.airtasker.com/us/costs/family-photoshoot/family-photoshot-cost/">Airtasker</a>, updated November 3, 2023</th><td>Average price per session: $145 to $550 across the United States, $75 to $350 for Chicago</td><td>Family photo shoots. The page is three years old.</td></tr>
+</tbody>
+</table>
+
+<p>I read both pages on December 13, 2026. The figures are those publishers' numbers, not mine, and neither is a survey of North Shore photographers.</p>
+
+<p>My Mini is inside Airtasker's Chicago range, and my Classic and Full are above it. All three are above Thumbtack's national average. Neither page says how long the average session is, how many edited images come with it, or whether the files are included at all, and those three things are most of the price. That is why I would compare totals and inclusions before averages, using the lists on this page.</p>
 
 <h2>What changes the price</h2>
 
+<p>When two quotes for family photos are far apart, look for the gap in one of these places.</p>
+
 <ul>
-<li><strong>Session length.</strong> A 30-minute mini is the most affordable way to get updated photos. A 90-minute session gives extended families room for every grouping.</li>
-<li><strong>Images included or sold separately.</strong> Some photographers charge a session fee and then price each image. Others include a set number of edited images. Both are legitimate, but they are not comparable until you add up the total.</li>
-<li><strong>Location.</strong> Studio sessions carry overhead. Outdoor and in-home sessions do not, though a park may require a photography permit.</li>
-<li><strong>Products.</strong> Albums and wall art are wonderful and they are also where a $400 session becomes a $1,500 invoice. Decide in advance whether you want them.</li>
-<li><strong>Travel.</strong> A $50 travel fee may apply. If you're curious, just ask!</li>
+<li><strong>Files included, or sold afterward.</strong> Some photographers put the images in the session price. Others set a lower session fee and sell the files or products separately. A low session fee is not a low total until you know what the files cost.</li>
+<li><strong>Albums, prints and wall art.</strong> Some packages have them built in. Decide whether you want them before you compare quotes, because this is where two similar sessions end up far apart.</li>
+<li><strong>Length.</strong> More time costs more everywhere. With me it is what moves the price from one package to the next.</li>
+<li><strong>Group size.</strong> Ask whether the price changes with the number of people. For a group larger than six I suggest the Classic or the Full, because a big group needs the time.</li>
+<li><strong>Extra time on the day.</strong> Ask what happens, and what it costs, if the session runs long.</li>
+<li><strong>Travel and permits.</strong> These are the two costs that show up after you have chosen a place. I check a park's rules before we set a date, so the fee is known before you commit to the spot. My guide to <a href="/blog/outdoor-family-photo-locations-north-shore-chicago">outdoor family photo locations on the North Shore</a> lists the permit and parking rules park by park.</li>
 </ul>
+
+<p>To compare any two photographers, ask each for one number: the session, plus the digital files you would keep, plus travel, plus any permit. If someone cannot give you that number before you book, that is worth knowing too.</p>
 
 <h2>What my family sessions cost</h2>
 
 <h3>How much does a family photo session cost near Chicago?</h3>
 
-<p>My family photo sessions on Chicago's North Shore cost $300, $425 or $550, depending on how much time your family needs.</p>
+<p>My family photo sessions on Chicago's North Shore cost $300, $425 or $550, depending on how much time your family needs. So the thing to work out is the time.</p>
 
-<p>The Mini is $300 for 30 minutes at one location with 10+ edited images. The Classic is $425 for 60 minutes and 25+ images, and it is the most popular choice for families with young kids because it leaves room to play. The Full is $550 for 90 minutes and 40+ images, the right fit for extended family and multigenerational groups. Every package includes a private online gallery and full print rights. Wardrobe guidance is included with the Classic and Full sessions.</p>
+<h3>Which package fits which family?</h3>
 
-<p>Details and what each package includes are on the <a href="/sessions">Sessions and Pricing page</a>. You can read about how sessions work on the <a href="/sessions/family-photography">family photography page</a>.</p>
+<p>These are made-up examples, not real clients. They show how I would think each one through.</p>
 
-<img src="/photos/keay-nature-center-wilmette-family-session/02.jpg" alt="Family laughing together on a blanket in front of tall grasses at Keay Nature Center in Wilmette" loading="lazy" />
+<ul>
+<li><strong>Two parents, a five-year-old and an eight-year-old, and a holiday card to send.</strong> The Mini. Thirty minutes covers the whole family, the two children together, each child alone and the parents on their own.</li>
+<li><strong>Two parents and a toddler who hides behind a leg when someone new walks in.</strong> The Classic. A shy child needs time before the camera stops mattering, and a 30-minute session can be half over by then.</li>
+<li><strong>A baby under one, at home.</strong> The Classic. Moving from the couch to the floor to the crib, with a pause when the baby needs one, takes longer than a <a href="/sessions/mini-sessions">mini session</a> allows.</li>
+<li><strong>Three children, and photos both indoors and outside at one place.</strong> The Classic if the children are easygoing. The Full if one of them is a baby or slow to warm up.</li>
+<li><strong>Grandparents in town, three households, twelve people.</strong> The Full. I photograph the whole group first, then each household, the grandparents with the grandchildren, the cousins. Ten to twelve groupings fit in 90 minutes, with time left for the children to run.</li>
+<li><strong>A newborn.</strong> Not the Mini. My <a href="/blog/newborn-photography-cost-chicago-north-shore">newborn photography cost guide</a> explains why.</li>
+</ul>
+
+<p>Two sessions in my gallery show what the time goes to. At an <a href="/gallery/family/west-rogers-park-9-month-family-session">in-home session in West Rogers Park</a> for a baby's nine-month milestone, I photographed the baby on a knit blanket, on the floor with dad, peeking through the slats of the crib, and lifted over the couch by both parents. That is four spots in one home, with a baby setting the pace.</p>
+
+<figure><img src="/photos/west-rogers-park-9-month-family/15.jpg" alt="Parents lifting their laughing nine-month-old baby above the couch during an in-home family session in West Rogers Park" loading="lazy" /><figcaption>From an in-home family session I photographed in West Rogers Park, Chicago.</figcaption></figure>
+
+<p>At the <a href="/gallery/family/glickman-family-skokie-library">Skokie Public Library</a> I photographed a family with three children indoors, between the shelves and on the stairs, and then outside on the brick plaza and by the sculpture. Three children and two settings is a 60 or 90-minute plan.</p>
+
+<p><strong>I recommend against the Mini</strong> if there is a newborn, a child who needs time to warm up, or more than six people. In those sessions the first stretch goes to settling in, and a Mini has no minutes to spare.</p>
+
+<p><strong>I also recommend against the Full</strong> if you are four people at one park and you want one good set of photos. The Classic is enough for that, and the extra half hour would go unused. The Full earns its price when there are more people, more groupings, or you want more variety than an hour gives.</p>
+
+<p>If you are between two lengths, my recommendation is the longer one. Added time on the day is charged by the 15-minute block (the rate is in the list above) and depends on my schedule, so a Classic that runs one block over costs nearly as much as the Full and gives you fifteen minutes less. For a big group, my <a href="/sessions/extended-family-photography">extended family photography page</a> explains how we make the list of groupings before the day.</p>
 
 <h2>Questions to ask before booking a family photographer</h2>
 
-<p>Price matters, but the photos are the thing you keep. These are the questions worth asking any photographer you are considering, with my answers so you can compare like for like.</p>
+<p>Ask these of every photographer on your list, me included. My answers are here so you can hold the others up against them.</p>
 
 <ul>
-<li><strong>What is the total for the session plus the images I want?</strong> With me, the package price is the total: $300, $425 or $550, with the edited images included.</li>
-<li><strong>How many edited images are included?</strong> 10+ with the Mini, 25+ with the Classic and 40+ with the Full.</li>
-<li><strong>Do I get the digital files and the right to print them?</strong> Yes. Every gallery is delivered online with full print rights.</li>
-<li><strong>Are there travel or permit fees?</strong> A $50 travel fee may apply. If you're curious, just ask! Some parks require a photography permit, so ask about the location you have in mind.</li>
-<li><strong>How long until we see the photos?</strong> Two to three weeks for most sessions.</li>
+<li><strong>What is the total for the session plus the digital files I want?</strong> It turns a session fee into a number you can compare. With me the package price is the total.</li>
+<li><strong>Are travel or a permit extra, and how much?</strong> Ask before you settle on a location, not after. My answers are under "What is not in the package price?" above.</li>
+<li><strong>How long until we see the photos?</strong> It matters if a card has to be printed and mailed. My galleries are ready within 2 to 3 weeks. If you have a deadline, tell me when you book.</li>
 <li><strong>What happens if it rains?</strong> For outdoor sessions I build in a rain date.</li>
-<li><strong>Can we see full galleries from real families, not styled shoots?</strong> Every <a href="/gallery/family">family gallery</a> on this site is a real session, and each gallery page names its location.</li>
-<li><strong>How much does an extended family session cost?</strong> Most multigenerational groups book the $550 Full session. Groups of six or fewer usually fit the $425 Classic. More on the <a href="/sessions/extended-family-photography">extended family photography page</a>.</li>
+<li><strong>Can we see a whole gallery from one session?</strong> A portfolio shows the best frame from many sessions. A full gallery shows what one family took home. Every <a href="/gallery/family">family gallery</a> on this site is a single real session, and each one names where it was photographed.</li>
 </ul>
 
 <h2>Ways to keep the cost reasonable</h2>
 
-<p>Book a mini session for yearly updates and save the longer session for the years when something is changing. Pick a park close to home. Skip products until you have seen the gallery. And book fall dates early, because the best light of the year is also the busiest.</p>
+<ul>
+<li><strong>Use the Mini for the yearly update.</strong> Save a longer session for the years when something changes: a new baby, grandparents visiting, the last summer before someone leaves for college.</li>
+<li><strong>Pick a park with no photography fee, close to home.</strong> A garden permit can add more than half the cost of the session itself.</li>
+<li><strong>Wait on albums and wall art.</strong> You have the files and the print rights either way, so nothing is lost by deciding after you see the gallery.</li>
+<li><strong>Dress from your own closets.</strong> With a Classic or Full session I help you choose what goes together. New outfits for the whole family are a cost no photography quote lists.</li>
+</ul>
 
-<p>If you are planning family photos in Skokie, Evanston, Wilmette or anywhere on the North Shore, <a href="/contact">tell me about your family</a> and I will suggest the package that fits.</p>
-`,
+<p>If you tell me who will be in the photos, how old the children are and what the photos are for, I will tell you which length I would book and why. <a href="/contact">Send me a note</a>.</p>
+    `,
   },
   {
     slug: "newborn-photos-at-home-vs-studio",
@@ -376,173 +490,308 @@ export const seoBlogPosts: BlogPost[] = [
   {
     slug: "engagement-photoshoot-cost-chicago",
     title: "How Much Does an Engagement Photoshoot Cost in Chicago?",
-    excerpt:
-      "Engagement photoshoot cost in Chicago, from published 2026 guides and from my own pricing: what the ranges mean, what drives them, and what you should get for the money.",
+    excerpt: "What an engagement photoshoot costs in Chicago according to four published guides, what three popular locations charge for a permit, what my $300 to $550 sessions include, and when to use your wedding photographer's session instead.",
     date: "2026-09-22",
+    updated: "2026-12-13",
     category: "Tips",
     image: "/photos/garfield-park-conservatory-engagement/cover-bench.jpg",
     imageAlt: "Engaged couple relaxing on a wooden bench surrounded by ferns at Garfield Park Conservatory in Chicago",
     showsPrices: true,
     seoTitle: "Engagement Photoshoot Cost in Chicago | Tovy Photography",
-    seoDescription:
-      "How much does an engagement photoshoot cost? Chicago guides put standalone sessions at $450 to $1,200. My North Shore engagement sessions run $300 to $550.",
+    seoDescription: "How much does an engagement photoshoot cost? Chicago guides put standalone sessions at $450 to $1,200. My North Shore engagement sessions run $300 to $550.",
+    layout: "guide",
+    answer: "A standalone engagement photoshoot in Chicago typically costs $450 to $1,200, according to TWA Photography's published 2026 guide. My engagement sessions cost $300 for 30 minutes and 10+ edited images, $425 for 60 minutes and 25+ images, or $550 for 90 minutes and 40+ images. A location permit is extra, and the Chicago Botanic Garden charges $250 for one.",
+    takeaways: [
+      "My engagement sessions are $300 (30 minutes, 10+ images), $425 (60 minutes, 25+ images) or $550 (90 minutes, 40+ images), with the edited files and print rights included.",
+      "If your wedding photographer includes an engagement session, use it. Book a separate one when they do not offer it, live far away, or you have not chosen one yet.",
+      "Garfield Park Conservatory requires a Chicago Park District permit for engagement photos, and it is not issued on site. Check a location's permit before you choose it.",
+      "One location with several backdrops costs less than two: a second place can mean a second permit.",
+      "For save-the-dates, plan the session at least two months before you need to send them.",
+    ],
+    bookingBefore: "What you should get for the money",
     faqs: [
       {
         question: "How much does an engagement photoshoot cost in Chicago?",
-        answer:
-          "A 2026 Chicago pricing guide from TWA Photography puts a standalone engagement session with a professional at $450 to $1,200. My engagement sessions in Chicago and the North Shore run from $300 for a 30-minute mini to $550 for a 90-minute session with two locations, edited images and print rights included.",
+        answer: "A published 2026 Chicago pricing guide from TWA Photography puts a standalone engagement session with a professional at $450 to $1,200. My engagement sessions in Chicago and the North Shore cost $300 for a 30-minute Mini, $425 for a 60-minute Classic or $550 for a 90-minute Full session, with the edited images and print rights included.",
       },
       {
         question: "Why do engagement photographers charge such different prices?",
-        answer:
-          "Experience is the biggest factor. PhotographersRanked's 2026 guide puts a second-shooter at $300 to $500 an hour, an experienced portrait photographer at $600 to $1,200, and an in-demand wedding photographer at $1,200 to $2,500 or more. Session length, number of locations and whether images are included matter too.",
+        answer: "Experience is the biggest factor. According to PhotographersRanked's 2026 guide, a photographer who second-shoots weddings may charge $300 to $500 for a one-hour session, an experienced portrait photographer $600 to $1,200, and an in-demand wedding photographer $1,200 to $2,500 or more. Session length, the number of locations and whether the images are included matter too.",
       },
       {
         question: "Is an engagement session included in wedding photography?",
-        answer:
-          "Sometimes. Higher-priced wedding packages often bundle one. If you are booking a wedding photographer, ask. If you want a standalone session, or your wedding photographer is far away, a local portrait photographer is usually the more affordable route.",
+        answer: "Sometimes. TWA Photography's published guide says couples spending $3,500 to $7,000 on wedding photography in Chicago often have an engagement session included or discounted. If yours includes one, use it. If you want a standalone session, or your wedding photographer is far away, a local session is the simpler route.",
       },
       {
         question: "What should an engagement photoshoot include?",
-        answer:
-          "At minimum: the photographer's time at one location, direction so you look natural, professionally edited digital images, and the right to print and share them. Ask whether a second location, a second outfit and a fast sneak peek are included.",
+        answer: "The photographer's time at one location, direction so you look like yourselves, the edited digital images, and the right to print and share them. Ask who arranges the location permit, what the weather plan is, and when you will have the photos.",
+      },
+      {
+        question: "How much does Tovy Photography charge for engagement photos?",
+        answer: "$300 for a 30-minute Mini with 10+ edited images, $425 for a 60-minute Classic with 25+ images, or $550 for a 90-minute Full with 40+ images. Every package includes one location, an online gallery and full rights to print and share. A $50 travel fee may apply. If you're curious, just ask!",
+      },
+      {
+        question: "Do you need a permit for engagement photos at Garfield Park Conservatory?",
+        answer: "Yes. The conservatory says a Chicago Park District photo permit is required for engagement photos and is not issued on site. The Park District's published pricing for non-commercial photography is a $45 application fee plus $45 per location, per hour, and everyone in the party also needs an entry reservation.",
+      },
+      {
+        question: "Should we use the engagement session our wedding photographer includes?",
+        answer: "Yes, if they include one. You have already paid for it, and time in front of their camera before the wedding is useful. A separate session makes sense when your photographer does not offer one, lives far away, or you want photos before you have chosen a wedding photographer.",
       },
     ],
     content: `
-<p>An engagement photoshoot in Chicago typically costs between $450 and $1,200 for a standalone session with a professional photographer, according to <a href="https://twaphoto.com/engagement-photography-in-chicago-locations-pricing-everything-you-need-to-know-2026/">TWA Photography's 2026 Chicago pricing guide</a>. Nationally the spread is wider. <a href="https://withjoy.com/blog/engagement-photos-cost/">Joy's engagement photo cost guide</a> puts it anywhere from $200 to more than $3,000. My engagement sessions in Chicago and the North Shore run from $300 to $550, and the edited images are included.</p>
+<p>An engagement photoshoot in Chicago typically costs between $450 and $1,200 for a standalone session with a professional photographer, according to <a href="https://twaphoto.com/engagement-photography-in-chicago-locations-pricing-everything-you-need-to-know-2026/">TWA Photography's 2026 Chicago pricing guide</a>. My engagement sessions in Chicago and the North Shore cost $300, $425 or $550, and the edited images are included.</p>
 
-<p>That is the short answer. Here is what sits behind the numbers so you can compare quotes fairly.</p>
+<p>You should know where I sit before you compare. My focus is families, newborns, milestones and celebrations, and I photograph engagements as a milestone session. Much of what the guides describe is wedding photographers pricing a session around a wedding booking, and that changes my advice: sometimes the right move is to use the session your wedding photographer already includes.</p>
 
 <h2>What the 2026 guides say</h2>
 
 <h3>How much does an engagement photoshoot cost in Chicago?</h3>
 
-<p>TWA's guide says a standalone Chicago session runs $450 to $1,200. At the low end that means about 45 to 60 minutes at one location with edited digital files. At the high end it means 90 minutes to two hours, more than one location, heavier editing and sometimes print credits. The same guide notes that couples spending $3,500 to $7,000 on wedding photography often have an engagement session bundled in or offered as a discounted add-on.</p>
+<p>TWA's guide is the only one of my four sources written about Chicago. It says the low end of its range means 45 to 60 minutes at one location with edited digital files, and the high end means 90 minutes to two hours, more than one location and sometimes print credits. The other three sources are national.</p>
+
+<table>
+<caption>Published national engagement session prices</caption>
+<thead><tr><th scope="col">Source</th><th scope="col">Published figure</th><th scope="col">What it covers</th></tr></thead>
+<tbody>
+<tr><th scope="row">PhotographersRanked, 2026</th><td>$300 to $2,500, with most couples at $700 to $1,200</td><td>The guide adds 15 to 25 percent for Chicago.</td></tr>
+<tr><th scope="row">Thumbtack, updated October 28, 2026</th><td>$319 national average, range $256 to $398</td><td>From Thumbtack's own data.</td></tr>
+<tr><th scope="row">Joy, updated January 31, 2024</th><td>$200 to more than $3,000</td><td>From interviews with wedding photographers.</td></tr>
+</tbody>
+</table>
+
+<p>The sources are TWA's guide linked above, <a href="https://photographersranked.com/blog/engagement-photography-pricing-guide-2026">PhotographersRanked's 2026 pricing guide</a>, <a href="https://www.thumbtack.com/p/photographer-prices">Thumbtack's photographer price page</a> and <a href="https://withjoy.com/blog/engagement-photos-cost/">Joy's engagement photo cost guide</a>. I read all four on December 13, 2026, and the figures are the publishers' own.</p>
 
 <h3>Why do engagement photographers charge such different prices?</h3>
 
-<p>Experience, mostly. <a href="https://photographersranked.com/blog/engagement-photography-pricing-guide-2026">PhotographersRanked's 2026 pricing guide</a> breaks it into three tiers: a photographer who second-shoots weddings may charge $300 to $500 for a one-hour session, a working portrait photographer with three to seven years of experience charges $600 to $1,200, and a sought-after wedding photographer who books out a year ahead charges $1,200 to $2,500 or more. The same guide adds a 15 to 25 percent premium for Chicago compared to national averages, and notes that spring and fall weekends often carry a 10 to 20 percent peak-season premium.</p>
+<p>Experience, mostly, and where the photographer sits in the wedding market. PhotographersRanked's guide breaks it into three levels: a photographer who second-shoots weddings may charge $300 to $500 for a one-hour session, a working portrait photographer with three to seven years of experience charges $600 to $1,200, and a sought-after wedding photographer charges $1,200 to $2,500 or more.</p>
+
+<p>Then there is the wedding itself. TWA's guide notes that couples spending $3,500 to $7,000 on wedding photography often have an engagement session included or offered at a discount.</p>
+
+<p>If your wedding photographer includes an engagement session, use it. You have already paid for it, and an hour in front of their camera before the wedding day is worth more to you than a second set of photos from me. Book a separate session when your photographer does not offer one, when they live far away, or when you have not chosen one yet and want photos for the announcement now.</p>
 
 <h2>What changes the price</h2>
 
 <ul>
-<li><strong>Session length and locations.</strong> One location for an hour is the base. A second location, a second outfit and a longer session all add cost.</li>
-<li><strong>Images included or sold separately.</strong> Some photographers charge a session fee and then price each image. Add it up before you compare.</li>
-<li><strong>Wedding bundling.</strong> If your wedding photographer includes a session, the standalone price may not matter. If they are out of town, a local session is often cheaper than flying them in.</li>
-<li><strong>Permits.</strong> The Garfield Park Conservatory, the Chicago Botanic Garden and several Chicago Park District sites require a photography permit. It is usually a small fee, but it is a fee.</li>
-<li><strong>Season.</strong> Peak fall and spring dates cost more with many photographers. Winter and weekday sessions are easier to book.</li>
+<li><strong>Length and number of locations.</strong> One location for an hour is the base in every guide above. More time, a second place and a second outfit add to it.</li>
+<li><strong>Files included, or sold afterward.</strong> Some photographers quote a session fee and price the images separately. Add the two before you compare.</li>
+<li><strong>Season.</strong> PhotographersRanked's guide says many photographers add 10 to 20 percent for spring and fall dates. My price list has no seasonal pricing.</li>
+<li><strong>Travel.</strong> A $50 travel fee may apply. If you're curious, just ask!</li>
+<li><strong>The location's permit.</strong> This is the cost couples miss, so here are three real ones.</li>
 </ul>
+
+<table>
+<caption>What three popular engagement photo locations charge</caption>
+<thead><tr><th scope="col">Location</th><th scope="col">Permit</th><th scope="col">Know before you plan</th></tr></thead>
+<tbody>
+<tr><th scope="row">Garfield Park Conservatory, Chicago</th><td>Chicago Park District permit: $45 application fee plus $45 per location, per hour</td><td>The permit is not issued on site. Everyone in the party needs an entry reservation, and those open 30 days out. Admission is free for Chicago residents and $10 per adult for others.</td></tr>
+<tr><th scope="row">Chicago Botanic Garden, Glencoe</th><td>$250 photography permit</td><td>Covers garden admission and parking for two cars. Sessions last up to 1.5 hours. No props and no clothing changes.</td></tr>
+<tr><th scope="row">Evanston lakefront</th><td>$50 application fee plus $100 permit fee</td><td>Apply at least 15 days ahead. No shoots on the beach or lakefront from Memorial Day through Labor Day.</td></tr>
+</tbody>
+</table>
+
+<p>These come from the <a href="https://www.chicagoparkdistrict.com/permits-rentals/filming-photography">Chicago Park District's photography permit page</a>, the conservatory's own <a href="https://garfieldconservatory.org/visit/photography-at-the-conservatory/">photography</a> and <a href="https://garfieldconservatory.org/visit/">visit</a> pages, the Chicago Botanic Garden's <a href="https://www.chicagobotanic.org/photography_permit">permit page</a> and the City of Evanston's <a href="https://www.cityofevanston.org/business_detail_T7_R344.php">photo shoot permit page</a>, all read on December 13, 2026. The Park District adds that further fees may apply for indoor locations. These are the venue's fees, on top of what any photographer charges, and I check what applies before we book.</p>
 
 <h2>What my engagement sessions cost</h2>
 
 <h3>How much does Tovy Photography charge for engagement photos?</h3>
 
-<p>Engagement sessions use my standard packages. The Mini is $300 for 30 minutes at one location with 10+ edited images. The Classic is $425 for 60 minutes and 25+ images, and it is what most couples choose. The Full is $550 for 90 minutes and 40+ images with two locations, which works well for a lakefront-plus-neighborhood plan. Every package includes a private online gallery and full print rights. A $50 travel fee may apply. If you're curious, just ask! Details are on the <a href="/sessions/engagement-photography">engagement photography page</a> and the <a href="/sessions">Sessions and Pricing page</a>.</p>
+<p>Engagement sessions use my standard packages, and the price is set by the length.</p>
+
+<table>
+<caption>Tovy Photography engagement session prices</caption>
+<thead><tr><th scope="col">Session</th><th scope="col">Time and edited images</th><th scope="col">For an engagement session</th></tr></thead>
+<tbody>
+<tr><th scope="row">Mini, $300</th><td>30 minutes, 10+ edited images</td><td>One spot, one outfit. A save-the-date photo and a few more.</td></tr>
+<tr><th scope="row">Classic, $425</th><td>60 minutes, 25+ edited images</td><td>One location with several backdrops and time for a second outfit. Adds a planning call and wardrobe guidance.</td></tr>
+<tr><th scope="row">Full, $550</th><td>90 minutes, 40+ edited images</td><td>The most variety, for photos you plan to frame as well as send. Adds location scouting.</td></tr>
+</tbody>
+</table>
+
+<p>Every package includes an online gallery and full rights to print and share, which covers save-the-dates, a wedding website and prints. My price list gives each package one location. If you have two places in mind, tell me when you write and we will work out whether it fits. The details are on my <a href="/sessions/engagement-photography">engagement photography page</a> and the <a href="/sessions">Sessions and Pricing page</a>.</p>
+
+<p>My Classic is 60 minutes at one location, the same kind of session TWA's guide describes at the low end of its Chicago range, and it is priced just under that range.</p>
+
+<p>The session I photographed at the <a href="/gallery/milestone/garfield-park-conservatory-engagement">Garfield Park Conservatory</a> shows how much one location can hold. At that one location we used a bench among the tropical plants, a path through the greenery, hanging vines and flowers, the indoor pond, the ferns, the conservatory steps and a moss-covered stone for the ring. A bouquet is in a few of the frames. Nobody got in a car.</p>
+
+<figure class="portrait"><img src="/photos/garfield-park-conservatory-engagement/05.jpg" alt="Engaged couple on a path through tropical greenery at Garfield Park Conservatory in Chicago, her long floral dress swinging as she turns" loading="lazy" /><figcaption>From an engagement session I photographed at Garfield Park Conservatory in Chicago.</figcaption></figure>
+
+<p>That is why I suggest one strong location before two. A second location can mean a second permit, and it turns part of your session into logistics. I wrote more about that day in <a href="/blog/garfield-park-conservatory-engagement-photos-chicago">Garfield Park Conservatory engagement photos</a>, and my list of <a href="/blog/engagement-photo-locations-north-shore-chicago">places for engagement photos in Chicago and the North Shore</a> has other options.</p>
+
+<p>A few made-up examples of how I would choose:</p>
+
+<ul>
+<li><strong>You got engaged last week and want one good photo for the announcement.</strong> The Mini.</li>
+<li><strong>Save-the-dates and a wedding website, a casual outfit and a dressier one.</strong> The Classic.</li>
+<li><strong>Photos you plan to print large, and neither of you likes being photographed.</strong> The Full. Stiffness tends to wear off as a session goes on, and a longer one leaves more time after that.</li>
+<li><strong>The ring is not on yet.</strong> That is a different plan. See my <a href="/sessions/proposal-photography">proposal photography page</a>.</li>
+</ul>
 
 <h2>What you should get for the money</h2>
 
-<p>Whatever you spend, an engagement session should include a photographer who directs you gently rather than posing you stiffly, professionally edited images, clear print rights, and a plan for weather. Ask to see a full gallery from a real session, not just highlights. You can see one of mine from the <a href="/gallery/milestone/garfield-park-conservatory-engagement">Garfield Park Conservatory</a>.</p>
+<p>Ask these of any photographer you are considering. My answers are included.</p>
+
+<ul>
+<li><strong>Do we get the edited digital files and the right to print them?</strong> A card company prints your save-the-dates, so you need both. Mine include both.</li>
+<li><strong>How do you direct people who feel awkward?</strong> Ask to see a whole gallery, because a handful of best shots tells you little about how the rest of the session went. I use prompts instead of poses, and the conservatory gallery linked above is one full session.</li>
+<li><strong>What is the weather plan?</strong> For outdoor sessions I build in a rain date. A conservatory takes the wind and the cold out of the question.</li>
+<li><strong>Who sorts out the permit, and what does it cost?</strong> The answer should come before you commit to the place.</li>
+<li><strong>When will we have the photos?</strong> My galleries are ready within 2 to 3 weeks. If the photos are for save-the-dates, plan the session at least two months before you need to send them.</li>
+</ul>
 
 <h2>Ways to keep the cost reasonable</h2>
 
-<p>Book a weekday evening. Choose one strong location instead of two. Skip products until you have seen the gallery. And if you want the photos for save-the-dates, plan the session at least two months before you need to send them so there is no rush fee anywhere in the chain.</p>
+<ul>
+<li><strong>Use the included session if you have one.</strong> It is the cheapest engagement session there is.</li>
+<li><strong>Choose one location, and check its permit first.</strong> The three in the table above are far apart in price.</li>
+<li><strong>Leave time before the save-the-dates.</strong> PhotographersRanked's guide says rush delivery often costs an extra $100 to $200. A calendar is cheaper.</li>
+<li><strong>Wait on prints and albums.</strong> You have the files and the rights either way, so decide after you see the gallery.</li>
+</ul>
 
-<p>If you are planning engagement photos in Chicago or on the North Shore, <a href="/contact">tell me about the two of you</a> and where you would like to be photographed, and I will suggest a location, a time and a package.</p>
-`,
+<p><a href="/contact">Tell me about the two of you</a> and where you would like to be photographed, and I will suggest a place, a time and a package.</p>
+    `,
   },
   {
     slug: "maternity-photoshoot-cost-chicago",
     title: "How Much Does a Maternity Photoshoot Cost in Chicago?",
-    excerpt:
-      "Maternity photoshoot cost in Chicago and the North Shore: the 2026 published ranges, what drives them, and what my natural light maternity sessions cost.",
+    excerpt: "What a maternity photoshoot costs in Chicago according to a published 2026 guide, what my $300 to $550 sessions include, and which length fits which plan.",
     date: "2026-09-22",
-    updated: "2026-10-22",
+    updated: "2026-12-13",
     category: "Maternity",
     image: "/photos/maternity-side-profile-bw.jpg",
     imageAlt: "Black and white maternity portrait of an expecting mother in profile, one hand on her belly",
     imagePosition: "center 70%",
     showsPrices: true,
     seoTitle: "Maternity Photoshoot Cost in Chicago | Tovy Photography",
-    seoDescription:
-      "How much does a maternity photoshoot cost? Chicago guides put most sessions at $500 to $1,200. My natural light maternity sessions run $300 to $550.",
+    seoDescription: "How much does a maternity photoshoot cost? One 2026 guide puts most Chicago sessions at $500 to $1,200. My natural light sessions run $300 to $550.",
+    layout: "guide",
+    answer: "One Big Happy Photo's published 2026 guide puts most professional maternity photoshoots in Chicago between $500 and $1,200. My maternity sessions cost $300 for 30 minutes and 10+ edited images, $425 for 60 minutes and 25+ images, or $550 for 90 minutes and 40+ images. The edited digital files, an online gallery and print rights are included.",
+    takeaways: [
+      "My maternity sessions are $300 (30 minutes, 10+ images), $425 (60 minutes, 25+ images) or $550 (90 minutes, 40+ images), outdoors or at home, with the edited files included.",
+      "In the published guide I cite, styling, wardrobe, hair and makeup, albums and prints belong to the premium tier. A natural light session outdoors or at home is a different kind of session.",
+      "The 30-minute session suits you and your partner in one dress. With older children or a second outfit, book 60 minutes.",
+      "There is no separate bundle price for maternity plus newborn photos. Each session uses the standard packages, and I hold both dates when you book the first.",
+      "The Chicago Botanic Garden requires a paid photography permit and allows no clothing changes, so check a location's rules before you plan two outfits.",
+    ],
+    bookingBefore: "When to book",
     faqs: [
       {
         question: "How much does a maternity photoshoot cost in Chicago?",
-        answer:
-          "One Big Happy Photo's 2026 pricing guide puts most professional Chicago maternity sessions between $500 and $1,200. Tov Studio Photo's 2026 guide puts Chicago outdoor sessions at $350 to $600 and boutique studio sessions at $800 to $1,500. My maternity sessions in Skokie and the North Shore run from $300 to $550 with edited images and print rights included.",
+        answer: "One Big Happy Photo's published 2026 pricing guide puts most professional Chicago maternity sessions between $500 and $1,200. My maternity sessions in Skokie, Chicago and the North Shore cost $300, $425 or $550 with the edited images and print rights included.",
       },
       {
         question: "What is the average cost of maternity photography in the US?",
-        answer:
-          "Tov Studio Photo's 2026 guide puts the US average at $250 to $700 for a standard session. One Big Happy Photo's tiers run $200 to $400 for a short budget session, $450 to $800 for mid-range, and $900 to $2,500 or more for studio packages with wardrobe, hair and makeup.",
+        answer: "Thumbtack's published national average for a maternity portrait session is $263. One Big Happy Photo's published guide lists national tiers of $200 to $400 for a short budget session, $450 to $800 for mid-range, and $900 to $2,500 or more for premium sessions.",
       },
       {
         question: "Why are studio maternity sessions more expensive?",
-        answer:
-          "Gown collections, hair and makeup, studio rent and products such as albums. Those add several hundred dollars. A natural light session outdoors or at home skips all of them.",
+        answer: "A studio has rent, lights and backdrops to pay for, and many studio packages add extras. In One Big Happy Photo's published guide, the premium tier is the one with styling, wardrobe, hair and makeup, albums and prints. A natural light session outdoors or at home does not carry a studio's costs.",
       },
       {
         question: "What should a maternity photoshoot include?",
-        answer:
-          "The photographer's time, gentle direction, your partner and kids in the frames if you want them, professionally edited images, and the right to print. Ask whether wardrobe help is included and whether images are part of the price or sold separately.",
+        answer: "The photographer's time, gentle direction, your partner and children in the photos if you want them, the edited images, and the right to print them. Ask whether wardrobe help is included and whether the images are part of the price or sold separately.",
+      },
+      {
+        question: "How much does Tovy Photography charge for maternity photos?",
+        answer: "$300 for a 30-minute Mini with 10+ edited images, $425 for a 60-minute Classic with 25+ images, or $550 for a 90-minute Full with 40+ images. Every package includes one location, an online gallery and full rights to print and share. A $50 travel fee may apply. If you're curious, just ask!",
+      },
+      {
+        question: "How much do maternity and newborn sessions cost together?",
+        answer: "There is no separate bundle price. Each session uses the standard packages, so two Classic sessions are $850 and a Classic maternity session with a Full newborn session is $975. I hold both dates when you book the first.",
       },
     ],
     content: `
-<p>A maternity photoshoot in Chicago costs between $500 and $1,200 for most professional sessions, according to <a href="https://onebighappyphoto.com/maternity-photoshoot-pricing/">One Big Happy Photo's 2026 maternity pricing guide</a>. <a href="https://tovstudiophoto.com/average-cost-of-maternity-photography/">Tov Studio Photo's 2026 cost guide</a> splits Chicago into outdoor sessions at $350 to $600 and boutique studio sessions at $800 to $1,500, with a national average of $250 to $700. My maternity sessions in Skokie and the North Shore run from $300 to $550, and the edited images are included.</p>
+<p>A maternity photoshoot in Chicago costs between $500 and $1,200 for most professional sessions, according to the <a href="https://onebighappyphoto.com/maternity-photoshoot-pricing/">2026 maternity pricing guide from One Big Happy Photo</a>, a Connecticut studio. My maternity sessions in Skokie, Chicago and the North Shore cost $300, $425 or $550, and the edited images are included.</p>
 
-<p>Here is what is behind those ranges, so you can compare quotes that are structured differently.</p>
+<p>The guide sorts sessions into tiers, and its top tier is the one with styling, wardrobe, hair and makeup, albums and prints. This page shows what my price includes, what each of the guide's tiers buys, and which of my packages I would book for which plan.</p>
 
 <h2>Maternity photography prices in Skokie and the North Shore</h2>
 
+<p>I'm Gabi Tovy. I have photographed maternity sessions in River North, Skokie and Evanston. I offer <a href="/sessions/maternity-photography">maternity sessions</a> outdoors at North Shore parks or in your home, in natural light, with your partner and children in the photos if you want them there.</p>
+
 <table>
-<thead>
-<tr><th>Session</th><th>Time</th><th>Edited images</th><th>Price</th></tr>
-</thead>
+<caption>Tovy Photography maternity session prices</caption>
+<thead><tr><th scope="col">Session</th><th scope="col">Time and edited images</th><th scope="col">For a maternity session</th></tr></thead>
 <tbody>
-<tr><td>Mini</td><td>30 minutes</td><td>10+</td><td>$300</td></tr>
-<tr><td>Classic</td><td>60 minutes</td><td>25+</td><td>$425</td></tr>
-<tr><td>Full</td><td>90 minutes</td><td>40+</td><td>$550</td></tr>
+<tr><th scope="row">Mini, $300</th><td>30 minutes, 10+ edited images</td><td>You alone or with your partner. One dress, one spot.</td></tr>
+<tr><th scope="row">Classic, $425</th><td>60 minutes, 25+ edited images</td><td>Partner and older children in the photos, or a second outfit. Adds a planning call and wardrobe guidance.</td></tr>
+<tr><th scope="row">Full, $550</th><td>90 minutes, 40+ edited images</td><td>Grandparents or a wider family in the photos, or the slowest pace. Adds location scouting.</td></tr>
 </tbody>
 </table>
 
-<p>Sessions happen outdoors at North Shore parks and beaches or in your home. Every package includes a private online gallery with full print rights. A $50 travel fee may apply. If you're curious, just ask!</p>
+<p>Every package includes one location, an online gallery and full rights to print and share. A $50 travel fee may apply. If you're curious, just ask!</p>
 
-<img src="/photos/maternity-side-profile-bw.jpg" alt="Black and white maternity portrait of an expecting mother in profile, hands resting on her belly" loading="lazy" />
+<p>A maternity session with me is outdoors or in your home, not in a studio. With a Classic or Full session I help you choose what to wear, and you never have to buy anything new.</p>
 
 <h2>What the 2026 guides say</h2>
 
 <h3>How much does a maternity photoshoot cost in Chicago?</h3>
 
-<p>One Big Happy Photo's guide says most professional Chicago sessions land between $500 and $1,200, and describes three tiers: budget sessions of 30 to 45 minutes with 5 to 10 edited images at $200 to $400, mid-range sessions of 60 to 90 minutes with 20 to 40 images and an online gallery at $450 to $800, and premium studio sessions with styling, wardrobe, hair and makeup and albums at $900 to $2,500 or more.</p>
+<p>One Big Happy Photo's guide gives one line on Chicago, the range quoted above, and three national tiers. The tiers are more useful than the range, because they say what each price buys.</p>
+
+<table>
+<caption>One Big Happy Photo's 2026 tiers next to my packages</caption>
+<thead><tr><th scope="col">The guide's tier</th><th scope="col">What the guide says it includes</th><th scope="col">Closest package of mine</th></tr></thead>
+<tbody>
+<tr><th scope="row">Budget, $200 to $400</th><td>30 to 45 minutes, 5 to 10 edited images</td><td>Mini: $300, 30 minutes, 10+ images</td></tr>
+<tr><th scope="row">Mid-range, $450 to $800</th><td>60 to 90 minutes, 20 to 40 edited images, online gallery</td><td>Classic: $425, 60 minutes, 25+ images. Full: $550, 90 minutes, 40+ images</td></tr>
+<tr><th scope="row">Premium, $900 to $2,500 or more</th><td>90 to 120 minutes or more, styling, wardrobe, hair and makeup, albums, prints</td><td>None. No package of mine is priced at this level.</td></tr>
+</tbody>
+</table>
+
+<p>The tier figures come from the guide dated May 29, 2026, which I read on December 13, 2026. They are that studio's numbers, not mine. Tier for tier, my Classic is just under the guide's mid-range and my Full is in its lower half.</p>
 
 <h3>What is the average cost of maternity photography in the US?</h3>
 
-<p>Tov Studio Photo's guide puts the 2026 national average at $250 to $700 for a standard session. It places Chicago in its second pricing tier alongside Seattle, Austin and Denver, with outdoor sessions at $350 to $600 and boutique studio work at $800 to $1,500. Wardrobe is the single biggest driver: studios with a gown collection charge more because the gowns are expensive to buy and maintain.</p>
+<p><a href="https://www.thumbtack.com/p/photographer-prices">Thumbtack's photographer price page</a>, last updated October 28, 2026, reports a national average of $263 for a maternity portrait session. It is one average across every city and every kind of session, so the tiers above tell you more about what a price buys.</p>
 
 <h2>What changes the price</h2>
 
 <ul>
-<li><strong>Studio or natural light.</strong> Studio rent, backdrops and lighting are built into the price. Outdoor and in-home sessions are not.</li>
-<li><strong>Wardrobe, hair and makeup.</strong> Beautiful, and often the difference between a $400 session and a $1,200 one. If you already have a dress you love, you do not need them.</li>
-<li><strong>Images included or sold separately.</strong> Add up the session fee plus the images you actually want before comparing.</li>
-<li><strong>Length.</strong> A 30-minute session at golden hour covers you and your partner. A 60 or 90-minute session leaves time for older kids and a second outfit.</li>
-<li><strong>Travel.</strong> A $50 travel fee may apply. If you're curious, just ask!</li>
+<li><strong>Styling, wardrobe, hair and makeup.</strong> In One Big Happy Photo's tiers these appear only at the premium level. If you already own a dress you like, that is money you do not need to spend.</li>
+<li><strong>Files included, or sold afterward.</strong> The same guide describes the session fee model: a sitting fee of $150 to $400, with images, prints and albums bought separately. The guide also says an album can add $400 to $1,200. Before you compare two quotes, add the session fee to the price of the images you would want.</li>
+<li><strong>Studio or natural light.</strong> A studio has rent, lights and backdrops to pay for. A park or your living room does not.</li>
+<li><strong>The location's own rules.</strong> The Chicago Botanic Garden charges $250 for its <a href="https://www.chicagobotanic.org/photography_permit">photography permit</a>, and its <a href="https://www.chicagobotanic.org/photography">photography guidelines</a> allow no props and no clothing changes. A two-outfit plan does not work there. My guide to <a href="/blog/best-maternity-photo-locations-north-shore">outdoor maternity photo locations on the North Shore</a> goes through the options.</li>
 </ul>
 
 <h2>What my maternity sessions cost</h2>
 
 <h3>How much does Tovy Photography charge for maternity photos?</h3>
 
-<p>Maternity sessions use my standard packages. The Mini is $300 for 30 minutes at one location with 10+ edited images. The Classic is $425 for 60 minutes and 25+ images, and it is the usual choice because it leaves room for your partner and kids. The Full is $550 for 90 minutes and 40+ images. Wardrobe guidance is included with Classic and Full sessions, every package includes a private online gallery with full print rights, and I photograph outdoors at North Shore parks and beaches or in your home. Details are on the <a href="/sessions/maternity-photography">maternity photography page</a>. Many families pair the maternity session with an in-home newborn session, which is described on the <a href="/sessions/maternity-and-newborn-photography">maternity and newborn page</a>.</p>
+<p>Maternity sessions use my standard packages, $300, $425 or $550, and the length is what sets the price. Here is how I would match the length to the plan. The examples are made up.</p>
+
+<ul>
+<li><strong>You and your partner, one dress, a park near home before sunset.</strong> The Mini. Thirty minutes is enough for the two of you in one spot.</li>
+<li><strong>You, your partner and a toddler.</strong> The Classic. I photograph the family frames first. Then your toddler plays while we do the quiet photos of you and your partner.</li>
+<li><strong>Two outfits, or two looks such as the nursery and the backyard.</strong> The Classic or the Full. Changing clothes at 32 weeks is not a two-minute job.</li>
+<li><strong>Grandparents in the photos.</strong> The Full, so nobody is hurried and you can sit down between groupings.</li>
+</ul>
+
+<p>If you want newborn photos later, you can plan both sessions with me at once. There is no separate bundle price. Each session uses the standard packages, so a Classic for each comes to $850, and a Classic maternity session with a Full newborn session comes to $975. I hold both dates when you book the first. The <a href="/sessions/maternity-and-newborn-photography">maternity and newborn page</a> explains how that works, and my <a href="/blog/newborn-photography-cost-chicago-north-shore">newborn photography cost guide</a> covers the second session.</p>
+
+<p>Two family sessions in my gallery show the kind of settings I choose. Outdoors, I look for a short, flat walk and somewhere to sit. <a href="/gallery/family/keay-nature-center-wilmette-family-session">Keay Nature Center in Wilmette</a>, where I photographed a family session, has a pond, a wooden bridge, tall grasses and benches a short walk apart.</p>
+
+<figure><img src="/photos/keay-nature-center-wilmette-family-session/16.jpg" alt="Parents walking hand in hand across the grass by the pond at Keay Nature Center in Wilmette" loading="lazy" /><figcaption>Flat grass, a pond and a bench at Keay Nature Center in Wilmette, from a family session I photographed there.</figcaption></figure>
+
+<p>At home, one bright window is enough. The <a href="/gallery/family/west-rogers-park-9-month-family-session">in-home family session I photographed in West Rogers Park</a> was lit that way, and the same light works for a maternity session in a living room or a nursery.</p>
 
 <h2>When to book</h2>
 
-<p>The best window for maternity photos is 28 to 34 weeks. Reach out around 20 weeks to hold a date in the season you want, and earlier if you are expecting twins or an early delivery. More on timing and what to wear is in <a href="/blog/maternity-photos-when-to-book-what-to-wear">when to book maternity photos and what to wear</a>.</p>
+<p>I suggest holding the session between 28 and 34 weeks, and getting in touch around 20 weeks so the date falls in the season you want. If you have been told to expect an early delivery, tell me and we will aim earlier. More on timing and clothes is in <a href="/blog/maternity-photos-when-to-book-what-to-wear">when to book maternity photos and what to wear</a>.</p>
+
+<p>Timing touches the cost in one way. The season decides the location, and the location decides whether there is a permit to pay for. From mid-November to late January the sun sets before 5 pm here, and for those months I would photograph you at home by a window. No permit, no walk, no coat over the dress.</p>
 
 <h2>Ways to keep the cost reasonable</h2>
 
-<p>Choose natural light over a studio. Wear a dress you already own, in a soft solid color that moves. Book a weekday evening at a park close to home. Skip albums until you have seen the gallery. If you are expecting in Skokie, Evanston, Wilmette or anywhere on the North Shore, <a href="/contact">tell me your due date</a> and I will suggest timing, a location and a package.</p>
-`,
+<ul>
+<li><strong>Wear a dress you own.</strong> A long one in a soft solid color that moves when you walk.</li>
+<li><strong>Choose the kind of session by the photos you have saved.</strong> If they are outdoors or at home, a natural light session costs less and gives you that look. If every one of them is a gown on a studio backdrop, book a studio. A cheaper session that is not the look you wanted is not a saving.</li>
+<li><strong>Pick a park near home with no permit fee.</strong> It keeps the drive short too.</li>
+<li><strong>Wait on the album.</strong> The files and the print rights are yours either way, so you can decide after you see the gallery.</li>
+</ul>
+
+<p><a href="/contact">Tell me your due date</a> and the season you have in mind, and I will suggest timing, a place and a package.</p>
+    `,
   },
   {
     slug: "fall-family-photos-guide",
