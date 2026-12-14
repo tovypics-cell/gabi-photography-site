@@ -14,7 +14,7 @@ export const seoBlogPosts: BlogPost[] = [
     image: "/photos/parents-newborn-window.jpg",
     imageAlt: "Parents sitting by a bright window holding their newborn baby",
     showsPrices: true,
-    seoTitle: "Newborn Photography Cost in Chicago | Tovy Photography",
+    seoTitle: "Newborn Photography Cost in Chicago: $300 to $550",
     seoDescription: "How much does newborn photography cost in Chicago? My in-home newborn sessions are $300 to $550, edited images included. I suggest 60 or 90 minutes.",
     layout: "guide",
     answer: "My in-home newborn sessions in Chicago and the North Shore cost $425 for 60 minutes and 25+ edited images or $550 for 90 minutes and 40+ images, and a 30-minute session is $300. The digital files, an online gallery and print rights are included, and parents and older siblings are part of the session.",
@@ -174,15 +174,19 @@ export const seoBlogPosts: BlogPost[] = [
     faqs: [
       {
         question: "How much do family photos cost?",
-        answer: "My family sessions cost $300 for a 30-minute Mini with 10+ edited images, $425 for a 60-minute Classic with 25+ images, or $550 for a 90-minute Full with 40+ images, with the digital files and print rights included. For comparison, Thumbtack's published national average for a family and children portrait is $269.",
+        answer: "My family sessions cost $300 for a 30-minute Mini with 10+ edited images, $425 for a 60-minute Classic with 25+ images, or $550 for a 90-minute Full with 40+ images, with the digital files and print rights included.",
+      },
+      {
+        question: "What is the average cost of a family photo shoot?",
+        answer: "Thumbtack's published national average for family and children portraits is $269, last updated October 28, 2026. Airtasker's guide, dated November 3, 2023, lists an average of $145 to $550 per session across the United States and $75 to $350 for Chicago. Neither source says how long the session is or whether the digital files are included, so compare totals and not averages.",
       },
       {
         question: "How much does a family photo session cost near Chicago?",
         answer: "My family sessions on Chicago's North Shore cost $300 for a 30-minute Mini, $425 for a 60-minute Classic and $550 for a 90-minute Full session. Every package includes one location and the edited images in an online gallery with full rights to print and share.",
       },
       {
-        question: "Is a mini session enough for a family?",
-        answer: "For an immediate family that wants an updated set of photos or a holiday card, yes. For a newborn, a shy toddler who needs time to warm up, or a group larger than six, I would book the 60 or 90-minute session, because the first part of the time goes to settling in.",
+        question: "Mini session or full session: which is worth it for a family?",
+        answer: "A mini session is worth it for an immediate family that wants an updated set of photos or a holiday card. For a newborn, a shy toddler who needs time to warm up, or a group larger than six, I would book the 60 or 90-minute session, because the first part of the time goes to settling in.",
       },
       {
         question: "Why do some photographers cost so much more than others?",
@@ -208,7 +212,7 @@ export const seoBlogPosts: BlogPost[] = [
     content: `
 <p>Family photos on Chicago's North Shore cost $300, $425 or $550 with me, for a 30, 60 or 90-minute session, and the edited digital images are included in that price.</p>
 
-<p>Prices for family photos are hard to line up, because photographers build them differently. One quotes a single figure with the files in it. Another quotes a session fee and sells the images afterward. So this page lists what each of my packages includes, straight from my price list. It says which length I would book for which family. It shows what two published price guides report. And it gives you the questions that turn anyone's quote into a total.</p>
+<p>Prices for professional family photos and family portraits are hard to line up, because photographers build them differently. One quotes a single figure with the files in it. Another quotes a session fee and sells the images afterward. So this page lists what each of my packages includes, straight from my price list. It says which length I would book for which family. It shows what two published price guides report. And it gives you the questions that turn anyone's quote into a total.</p>
 
 <h2>Family photography prices in Skokie and the North Shore</h2>
 
@@ -247,9 +251,9 @@ export const seoBlogPosts: BlogPost[] = [
 <li><strong>Albums and wall art.</strong> They are optional, and you decide after you have seen your gallery.</li>
 </ul>
 
-<h2>What published price guides say</h2>
+<h2>What is the average cost of family photos?</h2>
 
-<p>I found two named sources that publish a family session price and can be checked by anyone. Both are marketplaces where people hire photographers, and they report averages.</p>
+<p>The average cost of a family photo shoot in the United States is $269, according to Thumbtack. That is the one current national average I could find from a named source. I found two sources in all that publish a family session price and can be checked by anyone. Both are marketplaces where people hire photographers.</p>
 
 <table>
 <caption>Published family photo prices</caption>
@@ -523,7 +527,7 @@ export const seoBlogPosts: BlogPost[] = [
         answer: "Sometimes. TWA Photography's published guide says couples spending $3,500 to $7,000 on wedding photography in Chicago often have an engagement session included or discounted. If yours includes one, use it. If you want a standalone session, or your wedding photographer is far away, a local session is the simpler route.",
       },
       {
-        question: "What should an engagement photoshoot include?",
+        question: "What should an engagement photo shoot include?",
         answer: "The photographer's time at one location, direction so you look like yourselves, the edited digital images, and the right to print and share them. Ask who arranges the location permit, what the weather plan is, and when you will have the photos.",
       },
       {
@@ -662,7 +666,7 @@ export const seoBlogPosts: BlogPost[] = [
     imageAlt: "Black and white maternity portrait of an expecting mother in profile, one hand on her belly",
     imagePosition: "center 70%",
     showsPrices: true,
-    seoTitle: "Maternity Photoshoot Cost in Chicago | Tovy Photography",
+    seoTitle: "Maternity Photoshoot Cost in Chicago: $300 to $550",
     seoDescription: "How much does a maternity photoshoot cost? One 2026 guide puts most Chicago sessions at $500 to $1,200. My natural light sessions run $300 to $550.",
     layout: "guide",
     answer: "One Big Happy Photo's published 2026 guide puts most professional maternity photoshoots in Chicago between $500 and $1,200. My maternity sessions cost $300 for 30 minutes and 10+ edited images, $425 for 60 minutes and 25+ images, or $550 for 90 minutes and 40+ images. The edited digital files, an online gallery and print rights are included.",

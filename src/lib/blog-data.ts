@@ -503,7 +503,7 @@ export const blogPosts: BlogPost[] = [
 
 <h3>What should we wear for holiday card photos?</h3>
 
-<p>Colors that say winter without a costume: cream, forest green, burgundy, navy. Matching pajamas are fun for a few frames at home, and I would not build the whole session on them. For timing and setup ideas, see my guide to <a href="/blog/christmas-holiday-family-photos">planning Christmas family photos</a>, or the one on a <a href="/blog/hanukkah-family-photoshoot">Hanukkah family photoshoot</a>.</p>
+<p>Colors that say winter without a costume: cream, forest green, burgundy, navy. Matching pajamas are fun for a few frames at home, and I would not build the whole session on them. If a short session is all the card needs, see my <a href="/sessions/christmas-mini-sessions">Christmas mini sessions</a>. For timing and setup ideas, see my guide to <a href="/blog/christmas-holiday-family-photos">planning Christmas family photos</a>, or the one on a <a href="/blog/hanukkah-family-photoshoot">Hanukkah family photoshoot</a>.</p>
 
 <h2>Think About Your Space</h2>
 
@@ -830,11 +830,15 @@ export const blogPosts: BlogPost[] = [
 
 <h2>When Should You Book a Maternity Session?</h2>
 
+<h3>What is the best week for maternity photos?</h3>
+
 <p>I plan maternity sessions between <strong>28 and 34 weeks.</strong> The American College of Obstetricians and Gynecologists puts the <a href="https://www.acog.org/womens-health/faqs/how-your-fetus-grows-during-pregnancy">start of the third trimester at 28 weeks</a>, so by then the bump is clearly a bump. I stop at 34 for comfort and for margin. Mayo Clinic's guide to the <a href="https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/pregnancy/art-20046767">third trimester</a> lists backaches, shortness of breath, swelling and more trips to the bathroom. None of that makes an hour on your feet easier.</p>
 
 <p>The margin matters because due dates are estimates. ACOG says <a href="https://www.acog.org/womens-health/faqs/how-your-fetus-grows-during-pregnancy">only about 1 in 20 women give birth on their due date</a>, and it counts a birth <a href="https://www.acog.org/womens-health/faqs/preterm-labor-and-birth">before 37 weeks as preterm</a>. A session at 32 weeks leaves room if the baby has other ideas. A session at 37 weeks does not.</p>
 
 <p>Reach out around 20 weeks. That is early enough to hold a date and to pick the season on purpose.</p>
+
+<h3>When to take maternity photos with twins, or after 34 weeks</h3>
 
 <p>If you are expecting twins, I aim for 26 to 30 weeks. ACOG says <a href="https://www.acog.org/womens-health/faqs/multiple-pregnancy">more than half of all twins are born preterm</a>.</p>
 
@@ -1169,6 +1173,10 @@ export const blogPosts: BlogPost[] = [
       {
         question: "What is the best time of day for outdoor family photos?",
         answer: "The hour or so before sunset, or the first hour after sunrise, when the sun is low and lights faces from the side. For a 60-minute evening session I plan to start about 75 minutes before sunset. On an overcast day almost any hour works.",
+      },
+      {
+        question: "What is the best time of day to take pictures outside?",
+        answer: "The hour before sunset or the first hour after sunrise. The sun is low then, so the light is soft and comes from the side, and nobody has to squint. That is true for any pictures taken outside, and a bright overcast day gives the same soft light at almost any hour.",
       },
       {
         question: "What time is golden hour for family photos in Chicago in summer?",
