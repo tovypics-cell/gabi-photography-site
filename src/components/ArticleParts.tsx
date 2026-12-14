@@ -67,10 +67,12 @@ export function GoogleRating({ onDark = false }: { onDark?: boolean }) {
 export function ArticleAuthor({ published, updated }: { published: string; updated?: string }) {
   return (
     <div className="mb-10 flex flex-wrap items-center gap-x-5 gap-y-4 border-y border-charcoal/10 py-5">
-      <Image src={AVATAR} alt={`${site.photographer}, photographer at ${site.name}`} width={56} height={56} className="h-14 w-14 rounded-full object-cover" priority />
+      <Link href="/about" aria-label={`About ${site.photographer}`} className="shrink-0">
+        <Image src={AVATAR} alt={`${site.photographer}, photographer at ${site.name}`} width={56} height={56} className="h-14 w-14 rounded-full object-cover" priority />
+      </Link>
       <div className="mr-auto">
         <p className={`${serif} text-xl leading-tight text-charcoal`}>
-          <Link href="/about" className="hover:text-sage-dark transition-colors">
+          <Link href="/about" className="underline decoration-charcoal/30 decoration-1 underline-offset-4 hover:text-sage-dark hover:decoration-sage-dark transition-colors">
             {site.photographer}
           </Link>
         </p>
@@ -188,7 +190,12 @@ export function ArticleBio({ updated }: { updated: string }) {
     <div className="mt-16 flex flex-col gap-6 border-t border-charcoal/10 pt-10 sm:flex-row">
       <Image src={AVATAR} alt={`${site.photographer}, photographer at ${site.name}`} width={84} height={84} className="h-[84px] w-[84px] shrink-0 rounded-full object-cover" />
       <div>
-        <p className={`${serif} text-2xl text-charcoal`}>Written by {site.photographer}</p>
+        <p className={`${serif} text-2xl text-charcoal`}>
+          Written by{" "}
+          <Link href="/about" className="underline decoration-charcoal/30 decoration-1 underline-offset-4 hover:text-sage-dark hover:decoration-sage-dark transition-colors">
+            {site.photographer}
+          </Link>
+        </p>
         <p className={`${label} mb-3 mt-1 text-sage-dark`}>Last updated {formatLongDate(updated)}</p>
         <p className="text-base leading-relaxed text-charcoal-light">
           Gabi Tovy is the Skokie family photographer behind {site.name}, photographing families, newborns, milestones and events in Skokie,
