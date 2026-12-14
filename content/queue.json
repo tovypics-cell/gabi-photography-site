@@ -476,7 +476,7 @@
       "type": "rewrite",
       "status": "in_review",
       "branch": "content/rewrite-location-skokie",
-      "pr": null,
+      "pr": 91,
       "updatedAt": "2026-12-14",
       "phase": 4,
       "primaryKeyword": "photographer skokie",
