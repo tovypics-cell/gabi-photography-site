@@ -76,7 +76,7 @@ export function ArticleAuthor({ published, updated }: { published: string; updat
             {site.photographer}
           </Link>
         </p>
-        <p className="text-sm text-charcoal-light">Photographer @ {site.name}</p>
+        <p className="text-sm text-charcoal-light">Founder &amp; Photographer @ {site.name}</p>
       </div>
       <dl className="flex gap-8 text-sm">
         <div>
