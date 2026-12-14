@@ -474,7 +474,10 @@
     {
       "slug": "rewrite-location-skokie",
       "type": "rewrite",
-      "status": "queued",
+      "status": "in_review",
+      "branch": "content/rewrite-location-skokie",
+      "pr": null,
+      "updatedAt": "2026-12-14",
       "phase": 4,
       "primaryKeyword": "photographer skokie",
       "target": {

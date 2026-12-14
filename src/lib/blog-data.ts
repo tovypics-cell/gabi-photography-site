@@ -335,6 +335,8 @@ export const blogPosts: BlogPost[] = [
 
 <p><strong>Best time to shoot:</strong> Weekday mornings when it's quieter. The natural light from the large windows is soft and even.</p>
 
+<p>You can see that library session, along with the parks and in-home sessions close to home, on my <a href="/locations/skokie">Skokie photo sessions page</a>.</p>
+
 <h2>8. Your Own Home</h2>
 
 <p>I saved this one for last because honestly, some of the most meaningful family photos happen inside your home. The couch where you read stories together. The kitchen where Saturday morning pancakes happen. Your baby's nursery that you spent months putting together. In-home sessions are calm, natural, and you don't have to pack a diaper bag or worry about weather. These are the backdrops that actually mean something to your family.</p>
