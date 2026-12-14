@@ -300,7 +300,7 @@ export const services: Record<string, ServicePage> = {
       { label: "Family Photos in Evanston", href: "/locations/evanston" },
       { label: "Planning a Fall Family Photoshoot", href: "/blog/fall-family-photos-guide" },
       { label: "Mini Sessions", href: "/sessions/mini-sessions" },
-      { label: "Planning a Fall Family Photoshoot", href: "/blog/fall-family-photos-guide" },
+      { label: "Outdoor Family Photo Locations on the North Shore", href: "/blog/outdoor-family-photo-locations-north-shore-chicago" },
     ],
     cta: {
       heading: "Let's plan your family session",
@@ -707,6 +707,7 @@ export const services: Record<string, ServicePage> = {
       },
     ],
     related: [
+      { label: "Engagement Photoshoot Cost in Chicago", href: "/blog/engagement-photoshoot-cost-chicago" },
       { label: "Garfield Park Conservatory Engagement Photos", href: "/blog/garfield-park-conservatory-engagement-photos-chicago" },
       { label: "Best Engagement Photo Locations on the North Shore", href: "/blog/engagement-photo-locations-north-shore-chicago" },
       { label: "Sessions and Pricing", href: "/sessions" },
@@ -828,6 +829,7 @@ export const services: Record<string, ServicePage> = {
     related: [
       { label: "Family Photography", href: "/sessions/family-photography" },
       { label: "Best Family Photo Locations in Skokie", href: "/blog/best-family-photo-locations-skokie-north-shore" },
+      { label: "Outdoor Family Photo Locations on the North Shore", href: "/blog/outdoor-family-photo-locations-north-shore-chicago" },
       { label: "Christmas Mini Sessions", href: "/sessions/christmas-mini-sessions" },
       { label: "Planning Christmas Family Photos", href: "/blog/christmas-holiday-family-photos" },
       { label: "Planning a Hanukkah Photoshoot", href: "/blog/hanukkah-family-photoshoot" },
@@ -1106,6 +1108,7 @@ export const services: Record<string, ServicePage> = {
     ],
     related: [
       { label: "Engagement Photography", href: "/sessions/engagement-photography" },
+      { label: "Engagement Photoshoot Cost in Chicago", href: "/blog/engagement-photoshoot-cost-chicago" },
       { label: "Best Engagement Photo Locations on the North Shore", href: "/blog/engagement-photo-locations-north-shore-chicago" },
       { label: "Garfield Park Conservatory Engagement Photos", href: "/blog/garfield-park-conservatory-engagement-photos-chicago" },
       { label: "Sessions and Pricing", href: "/sessions" },

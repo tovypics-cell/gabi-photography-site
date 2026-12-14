@@ -472,34 +472,34 @@
       "publishedAt": "2026-12-07"
     },
     {
-      "slug": "rewrite-bar-mitzvah-photography",
+      "slug": "rewrite-location-skokie",
       "type": "rewrite",
-      "primaryKeyword": "bat mitzvah photographer",
-      "sourceDraft": null,
       "status": "queued",
-      "pr": null,
-      "phase": 2,
-      "notes": "Add a Bat Mitzvah section with its own literal H3s (the page currently leans Bar Mitzvah), a Shabbat timing section, and a synagogue portrait section. Keep every FAQ and the Stolberg gallery proof. Title stays 'Bar Mitzvah Photographer, Skokie and Chicago' but the H1 and summary must name Bat Mitzvah too. Moved up 2026-11-05 to follow rewrite-sessions-pricing (about 11-30): spring mitzvahs book in winter, ChatGPT listed Tovy first for 'Bar Mitzvah photographer in Skokie' in the 11-02 AI panel, and this page had no Google impressions in the 28 days to 11-02. Open with a two-sentence summary that answers 'Bar and Bat Mitzvah photographer in Skokie' with Gabi's real facts (the Stolberg Bar Mitzvah, what a session covers, link to /sessions for prices). Never name or compare other photographers.",
+      "phase": 4,
+      "primaryKeyword": "photographer skokie",
       "target": {
-        "url": "/sessions/bar-mitzvah-photography",
-        "file": "src/lib/services.ts"
+        "file": "src/lib/locations.ts",
+        "url": "/locations/skokie"
       },
-      "searchVolume": 390
+      "sourceDraft": null,
+      "notes": "Skokie is home. Search Console 2026-09-29 to 10-27: the homepage is #1 to #3 for 'newborn photographer skokie', 'family photographer skokie' and 'photographer skokie', and /sessions/newborn-photography is titled for the Skokie newborn search. Do not retitle this page to compete with either; make it the page about Skokie places and the real Skokie sessions (Skokie Public Library family, Cooper and Sweet Baby Girl newborns), linking to the homepage and the newborn page. Keep Gabi's legacy sentences word for word. Follow 'Rewriting a town page' in the writer prompt. AI answers 2026-11-04 (OpenSEO tracker): 'family photographer in Skokie IL' named Tovy on ChatGPT and Gemini and cited the homepage and /about; 'best newborn photographer in Skokie IL' named Tovy on Gemini and AI Overviews only, and the most cited page was bethanyhopephoto.com/skokie-newborn-photographer/. Keep the homepage and the newborn page as the Skokie answers (see above); on this page, add one sentence each that links to them with the anchors 'family photographer in Skokie' and 'newborn photographer in Skokie'.",
+      "addedAt": "2026-10-30",
+      "searchVolume": null
     },
     {
-      "slug": "rewrite-maternity-when-to-book",
+      "slug": "rewrite-gallery-categories",
       "type": "rewrite",
-      "primaryKeyword": "when to take maternity photos",
+      "status": "queued",
+      "phase": 4,
+      "primaryKeyword": "newborn photos skokie",
       "target": {
-        "url": "/blog/maternity-photos-when-to-book-what-to-wear",
-        "file": "src/lib/blog-data.ts"
+        "file": "src/app/gallery/[category]/page.tsx",
+        "url": "/gallery/newborn"
       },
       "sourceDraft": null,
-      "status": "queued",
-      "pr": null,
-      "notes": "Blog post in blog-data.ts. First paragraph answers directly (28 to 34 weeks). Add H3s for 'When to take maternity photos', 'What is the best week for maternity photos', 'What to wear for maternity photos'. Add faqs. Keep Gabi's paragraphs. Moved up 2026-12-02 (Omer): Search Console 11-03 to 11-30 shows about 10 North Shore maternity and newborn searches just off page one: /sessions/maternity-photography is at 6.1 for 'north shore outdoor maternity photos', 10 for 'maternity photographer in north shore', 16 to 21 for 'north shore maternity photoshoot', 'north shore outside maternity photographer' and 'maternity photo session in north shore', and the outdoor family locations post is at 3.1 for 'maternity photos outside in north shore'. 'when to take maternity photos' has 1,300 US searches a month.",
-      "phase": 0,
-      "searchVolume": 1300
+      "notes": "From the 2026-11-15 weekly review. Search Console 28 days to 11-12: /gallery/family 43 impressions at 5.2, /gallery/newborn and /gallery/milestone 22 each at 7.0, all with 0 clicks, so the problem is the search snippet, not the rank. Edit only the family, newborn and milestone entries of the category map in this file (leave event alone). For each: rewrite title (60 characters or fewer, brand added by the layout) and description (120 to 155 characters) so the snippet says what the gallery shows, where (Skokie, the North Shore, in-home or outdoor) and that sessions start at site.pricing.mini; the family intro already names towns (PR #49), so leave its intro as is. For newborn and milestone, keep Gabi's intro sentences word for word and append one plain sentence naming where the sessions in that gallery were actually photographed, taken from gallery-data.ts and the entry's own 'about' text (newborn: in-home in Skokie and downtown Chicago; milestone: at home, a family celebration, the Garfield Park Conservatory). Keep h1, about, faqs and serviceHref. Never name a town a gallery was not shot in. In the summary, list the old and new title and description for all three.",
+      "addedAt": "2026-11-15",
+      "searchVolume": null
     },
     {
       "slug": "best-maternity-photo-locations-north-shore",
@@ -517,18 +517,18 @@
       "publishedAt": "2026-12-03"
     },
     {
-      "slug": "rewrite-mini-sessions",
+      "slug": "rewrite-location-northbrook",
       "type": "rewrite",
       "status": "queued",
       "phase": 4,
-      "primaryKeyword": "mini sessions skokie",
+      "primaryKeyword": "newborn photographer northbrook",
       "target": {
-        "file": "src/lib/services.ts",
-        "url": "/sessions/mini-sessions"
+        "file": "src/lib/locations.ts",
+        "url": "/locations/northbrook"
       },
       "sourceDraft": null,
-      "notes": "Released 2026-12-02 by Omer without Gabi's dates. Gabi has not given mini session dates, so add NO dates, months, locations or event details, and never invent any. From the 2026-11-15 weekly review: 58 impressions at 7.9 and 14 clicks in 28 days to 11-12 (24% CTR, the best on the site), so keep the title, H1, all 5 FAQs and every existing sentence. Add only one FAQ, 'When are your next mini sessions?', answered without dates: mini session dates are set by Gabi and the way to get them is to ask through the contact page (link /contact); mention that Christmas mini sessions have their own page (link /sessions/christmas-mini-sessions). Edit only the 'mini-sessions' entry. When Gabi gives real dates, a later item adds them.",
-      "addedAt": "2026-11-15",
+      "notes": "Search Console 2026-09-29 to 10-27: the homepage is about #8 for 'newborn photographer northbrook' and this page about #20. No gallery was shot in Northbrook; the nearest real ones are in Skokie and Wilmette. Follow 'Rewriting a town page' in the writer prompt. 2026-11-15 weekly review: Northbrook was the fourth most visited page on Vercel (8 visitors in 7 days) with no Search Console clicks; 'family photographer northbrook' sits at about 16 on this page. The page already out-writes the local pack winner on text, so the gap is proof and newborn coverage: lead 'proof' with the closest real session to Northbrook (none is shot in Northbrook or Glenview; Wilmette's Keay Nature Center family is the nearest), label it by where it was shot, and give newborn and maternity their own `sections` headings ('Newborn photos in Northbrook', 'Maternity photos in Northbrook'). Do not reuse Evanston's proof order. ChatGPT search test 2026-11-29 (clean runs, gpt-6-2-thinking, ~/tovy-seo/chatgpt-queries/PLAN-2026-11-29.md): for 'family photographer Northbrook'; 'newborn photographer Northbrook IL' (4 runs) ChatGPT returned this town page in 4 of 4 runs and named Tovy in 0; it named Helga Photo & Video (4), Jenny May Stringer Photography (3), Kristin Milito Photography (2), Vanessa E Photography (2) instead. ChatGPT's own searches add 'North Shore' (59% of runs) and 'pricing' (25%) to the town and session words. Keep the title pattern. In the first paragraph name Northbrook, 'Chicago's North Shore' and the starting session price, taken from site.pricing (never a typed number), and link /sessions for the full prices.",
+      "addedAt": "2026-10-30",
       "searchVolume": null
     },
     {
@@ -561,50 +561,6 @@
       "publishedAt": "2026-11-12"
     },
     {
-      "slug": "rewrite-location-wilmette",
-      "type": "rewrite",
-      "status": "queued",
-      "phase": 4,
-      "primaryKeyword": "newborn photographer wilmette",
-      "target": {
-        "file": "src/lib/locations.ts",
-        "url": "/locations/wilmette"
-      },
-      "sourceDraft": null,
-      "notes": "Google had not discovered this URL as of 2026-10-30 (URL Inspection: unknown to Google). Search Console 2026-09-29 to 10-27: the homepage is about #3.7 for 'newborn photographer wilmette' (11 impressions). Wilmette has a real session: the Keay Nature Center family gallery. Lead the proof with it; 'I photographed' is allowed for it. Gillson Park is queued as its own guide, so mention it in a sentence, not a section. Follow 'Rewriting a town page' in the writer prompt. AI answers 2026-11-04 (OpenSEO tracker): for 'newborn photographer in Winnetka or Wilmette IL' only Gemini named Tovy and AI answers cited joannasopelphotography.com/wilmette-newborn-photographer/ and kristinmilitophotography.com/wilmette-photographer/ three times each; for 'family photographer in Wilmette IL' Gemini named Tovy and tovyphotography.com/locations/wilmette was cited once. The cited pages are single-town pages whose title and first sentence say 'Wilmette newborn photographer'. Make the H1 subtitle and the citable summary answer 'newborn photographer in Wilmette' directly with the Keay Nature Center session as proof. Never name or compare other photographers on the page. ChatGPT search test 2026-11-29 (clean runs, gpt-6-2-thinking, ~/tovy-seo/chatgpt-queries/PLAN-2026-11-29.md): for 'family photographer Wilmette'; 'lifestyle newborn photographer Wilmette'; 'top rated family photographer near Wilmette on Google' (6 runs) ChatGPT returned this town page in 4 of 6 runs and named Tovy in 0; it named Nicole Jones Photography (6), Coconut Dolly Photography (3), Soling Photography (3), REL Portraits (3) instead. ChatGPT's own searches add 'North Shore' (59% of runs) and 'pricing' (25%) to the town and session words. Keep the title pattern. In the first paragraph name Wilmette, 'Chicago's North Shore' and the starting session price, taken from site.pricing (never a typed number), and link /sessions for the full prices.",
-      "addedAt": "2026-10-30",
-      "searchVolume": null
-    },
-    {
-      "slug": "rewrite-gallery-categories",
-      "type": "rewrite",
-      "status": "queued",
-      "phase": 4,
-      "primaryKeyword": "newborn photos skokie",
-      "target": {
-        "file": "src/app/gallery/[category]/page.tsx",
-        "url": "/gallery/newborn"
-      },
-      "sourceDraft": null,
-      "notes": "From the 2026-11-15 weekly review. Search Console 28 days to 11-12: /gallery/family 43 impressions at 5.2, /gallery/newborn and /gallery/milestone 22 each at 7.0, all with 0 clicks, so the problem is the search snippet, not the rank. Edit only the family, newborn and milestone entries of the category map in this file (leave event alone). For each: rewrite title (60 characters or fewer, brand added by the layout) and description (120 to 155 characters) so the snippet says what the gallery shows, where (Skokie, the North Shore, in-home or outdoor) and that sessions start at site.pricing.mini; the family intro already names towns (PR #49), so leave its intro as is. For newborn and milestone, keep Gabi's intro sentences word for word and append one plain sentence naming where the sessions in that gallery were actually photographed, taken from gallery-data.ts and the entry's own 'about' text (newborn: in-home in Skokie and downtown Chicago; milestone: at home, a family celebration, the Garfield Park Conservatory). Keep h1, about, faqs and serviceHref. Never name a town a gallery was not shot in. In the summary, list the old and new title and description for all three.",
-      "addedAt": "2026-11-15",
-      "searchVolume": null
-    },
-    {
-      "slug": "babys-first-year-photo-plan",
-      "type": "guide",
-      "primaryKeyword": "newborn and family photoshoot",
-      "sourceDraft": null,
-      "status": "published",
-      "branch": "content/babys-first-year-photo-plan",
-      "pr": 74,
-      "updatedAt": "2026-11-26",
-      "phase": 1,
-      "notes": "Newborn at 5 to 14 days, 3 months, 6 to 9 month sitter, first birthday. Link newborn, milestone, first-birthday and maternity-and-newborn pages. Proof: newborn galleries and the 9-month session.",
-      "searchVolume": 3600,
-      "publishedAt": "2026-11-26"
-    },
-    {
       "slug": "rewrite-location-winnetka",
       "type": "rewrite",
       "status": "queued",
@@ -616,90 +572,6 @@
       },
       "sourceDraft": null,
       "notes": "Search Console 2026-09-29 to 10-27: the homepage is about #5 for 'newborn photographer winnetka' (7 impressions) and this page #9; 'maternity photographer winnetka' shows too. No gallery was shot in Winnetka; the nearest real one is Keay Nature Center in Wilmette. Follow 'Rewriting a town page' in the writer prompt. AI answers 2026-11-04 (OpenSEO tracker, 'newborn photographer in Winnetka or Wilmette IL'): only Gemini named Tovy; tovyphotography.com/locations/winnetka was cited once, next to bethanyhopephoto.com/winnetka-newborn-photographer/. Answer 'newborn photographer in Winnetka' in the first two sentences (in-home sessions, distance from Skokie, link to /sessions for prices). Never name or compare other photographers on the page. ChatGPT search test 2026-11-29 (clean runs, gpt-6-2-thinking, ~/tovy-seo/chatgpt-queries/PLAN-2026-11-29.md): for 'newborn photographer Winnetka' (2 runs) ChatGPT returned this town page in 2 of 2 runs and named Tovy in 0; it named Classic Kids (2), Nicole Jones Photography (2), Kristin Milito Photography (2), REL Portraits (2) instead. ChatGPT's own searches add 'North Shore' (59% of runs) and 'pricing' (25%) to the town and session words. Keep the title pattern. In the first paragraph name Winnetka, 'Chicago's North Shore' and the starting session price, taken from site.pricing (never a typed number), and link /sessions for the full prices.",
-      "addedAt": "2026-10-30",
-      "searchVolume": null
-    },
-    {
-      "slug": "rewrite-location-northbrook",
-      "type": "rewrite",
-      "status": "queued",
-      "phase": 4,
-      "primaryKeyword": "newborn photographer northbrook",
-      "target": {
-        "file": "src/lib/locations.ts",
-        "url": "/locations/northbrook"
-      },
-      "sourceDraft": null,
-      "notes": "Search Console 2026-09-29 to 10-27: the homepage is about #8 for 'newborn photographer northbrook' and this page about #20. No gallery was shot in Northbrook; the nearest real ones are in Skokie and Wilmette. Follow 'Rewriting a town page' in the writer prompt. 2026-11-15 weekly review: Northbrook was the fourth most visited page on Vercel (8 visitors in 7 days) with no Search Console clicks; 'family photographer northbrook' sits at about 16 on this page. The page already out-writes the local pack winner on text, so the gap is proof and newborn coverage: lead 'proof' with the closest real session to Northbrook (none is shot in Northbrook or Glenview; Wilmette's Keay Nature Center family is the nearest), label it by where it was shot, and give newborn and maternity their own `sections` headings ('Newborn photos in Northbrook', 'Maternity photos in Northbrook'). Do not reuse Evanston's proof order. ChatGPT search test 2026-11-29 (clean runs, gpt-6-2-thinking, ~/tovy-seo/chatgpt-queries/PLAN-2026-11-29.md): for 'family photographer Northbrook'; 'newborn photographer Northbrook IL' (4 runs) ChatGPT returned this town page in 4 of 4 runs and named Tovy in 0; it named Helga Photo & Video (4), Jenny May Stringer Photography (3), Kristin Milito Photography (2), Vanessa E Photography (2) instead. ChatGPT's own searches add 'North Shore' (59% of runs) and 'pricing' (25%) to the town and session words. Keep the title pattern. In the first paragraph name Northbrook, 'Chicago's North Shore' and the starting session price, taken from site.pricing (never a typed number), and link /sessions for the full prices.",
-      "addedAt": "2026-10-30",
-      "searchVolume": null
-    },
-    {
-      "slug": "rewrite-location-skokie",
-      "type": "rewrite",
-      "status": "queued",
-      "phase": 4,
-      "primaryKeyword": "photographer skokie",
-      "target": {
-        "file": "src/lib/locations.ts",
-        "url": "/locations/skokie"
-      },
-      "sourceDraft": null,
-      "notes": "Skokie is home. Search Console 2026-09-29 to 10-27: the homepage is #1 to #3 for 'newborn photographer skokie', 'family photographer skokie' and 'photographer skokie', and /sessions/newborn-photography is titled for the Skokie newborn search. Do not retitle this page to compete with either; make it the page about Skokie places and the real Skokie sessions (Skokie Public Library family, Cooper and Sweet Baby Girl newborns), linking to the homepage and the newborn page. Keep Gabi's legacy sentences word for word. Follow 'Rewriting a town page' in the writer prompt. AI answers 2026-11-04 (OpenSEO tracker): 'family photographer in Skokie IL' named Tovy on ChatGPT and Gemini and cited the homepage and /about; 'best newborn photographer in Skokie IL' named Tovy on Gemini and AI Overviews only, and the most cited page was bethanyhopephoto.com/skokie-newborn-photographer/. Keep the homepage and the newborn page as the Skokie answers (see above); on this page, add one sentence each that links to them with the anchors 'family photographer in Skokie' and 'newborn photographer in Skokie'.",
-      "addedAt": "2026-10-30",
-      "searchVolume": null
-    },
-    {
-      "slug": "bar-mitzvah-photo-timeline",
-      "type": "guide",
-      "primaryKeyword": "bar mitzvah photos",
-      "sourceDraft": null,
-      "status": "in_review",
-      "branch": "content/bar-mitzvah-photo-timeline",
-      "pr": 90,
-      "updatedAt": "2026-12-10",
-      "phase": 2,
-      "notes": "A photo timeline for the day: tallit, Torah, family groupings, the party. Built from the Stolberg gallery. Answer 'what photos do you take at a bar mitzvah'.",
-      "searchVolume": 170
-    },
-    {
-      "slug": "rewrite-milestone-photography",
-      "type": "rewrite",
-      "primaryKeyword": "first birthday photographer",
-      "sourceDraft": null,
-      "status": "queued",
-      "pr": null,
-      "phase": 1,
-      "notes": "Add literal H3s for birthday party, first birthday and cake smash (future tense) and link the new Phase 1 pages. Keep every existing FAQ.",
-      "target": {
-        "url": "/sessions/milestone-photography",
-        "file": "src/lib/services.ts"
-      },
-      "searchVolume": 140
-    },
-    {
-      "slug": "gillson-park-family-photos",
-      "type": "guide",
-      "primaryKeyword": "gillson park photos",
-      "sourceDraft": null,
-      "status": "queued",
-      "plan": 38,
-      "notes": "Include a permit note. Only claim a session there if gallery-data.ts has one.",
-      "phase": 0,
-      "searchVolume": 90
-    },
-    {
-      "slug": "rewrite-location-lincolnwood",
-      "type": "rewrite",
-      "status": "queued",
-      "phase": 4,
-      "primaryKeyword": "newborn photographer lincolnwood",
-      "target": {
-        "file": "src/lib/locations.ts",
-        "url": "/locations/lincolnwood"
-      },
-      "sourceDraft": null,
-      "notes": "Google had not discovered this URL as of 2026-10-30. Search Console 2026-09-29 to 10-27: the homepage is #1 and the newborn page #7 for 'newborn photographer lincolnwood'. No gallery was shot in Lincolnwood; it borders Skokie, so the Skokie galleries are the nearest real proof. Keep Gabi's legacy sentences word for word. Follow 'Rewriting a town page' in the writer prompt. ChatGPT search test 2026-11-29 (clean runs, gpt-6-2-thinking, ~/tovy-seo/chatgpt-queries/PLAN-2026-11-29.md): for 'family photographer Lincolnwood IL' (2 runs) ChatGPT returned this town page in 2 of 2 runs and named Tovy in 0; it named REL Portraits (2), Erin Drewitz Photography (2), Jessica Kaplan Photography (1), Justina Lee Photography (1) instead. ChatGPT's own searches add 'North Shore' (59% of runs) and 'pricing' (25%) to the town and session words. Keep the title pattern. In the first paragraph name Lincolnwood, 'Chicago's North Shore' and the starting session price, taken from site.pricing (never a typed number), and link /sessions for the full prices.",
       "addedAt": "2026-10-30",
       "searchVolume": null
     },
@@ -719,55 +591,18 @@
       "searchVolume": null
     },
     {
-      "slug": "rewrite-location-niles",
-      "type": "rewrite",
-      "status": "queued",
-      "phase": 4,
-      "primaryKeyword": "family photographer niles",
-      "target": {
-        "file": "src/lib/locations.ts",
-        "url": "/locations/niles"
-      },
-      "sourceDraft": null,
-      "notes": "Google had not discovered this URL as of 2026-10-30, so there is no Search Console data. No gallery was shot in Niles; it borders Skokie, so the Skokie galleries are the nearest real proof. Follow 'Rewriting a town page' in the writer prompt.",
-      "addedAt": "2026-10-30",
-      "searchVolume": null
-    },
-    {
-      "slug": "family-celebration-photography",
-      "type": "service",
-      "primaryKeyword": "event photographer near me",
-      "sourceDraft": null,
-      "status": "queued",
-      "pr": null,
-      "phase": 3,
-      "notes": "Reunions, adult milestone birthdays, baby namings, anniversaries, holiday gatherings. Proof: Bar Mitzvah and upsherin galleries. Quote per event. Do not overlap the mitzvah or birthday pages; link to them.",
-      "searchVolume": 1600
-    },
-    {
-      "slug": "rewrite-best-family-photo-locations",
-      "type": "rewrite",
-      "primaryKeyword": "family photo locations near me",
-      "target": {
-        "url": "/blog/best-family-photo-locations-skokie-north-shore",
-        "file": "src/lib/blog-data.ts"
-      },
-      "sourceDraft": null,
-      "status": "queued",
-      "pr": null,
-      "notes": "Blog post. Add an answer-first opener listing the locations in one sentence, an H3 per location phrased as a question where natural, permit notes for forest preserves and the Botanic Garden, and a faqs array. Keep the eight locations and Gabi's descriptions.",
-      "phase": 0,
-      "searchVolume": 210
-    },
-    {
-      "slug": "mothers-day-mini-sessions",
+      "slug": "babys-first-year-photo-plan",
       "type": "guide",
-      "primaryKeyword": "mothers day mini sessions",
+      "primaryKeyword": "newborn and family photoshoot",
       "sourceDraft": null,
-      "status": "queued",
-      "plan": 32,
-      "phase": 5,
-      "searchVolume": 210
+      "status": "published",
+      "branch": "content/babys-first-year-photo-plan",
+      "pr": 74,
+      "updatedAt": "2026-11-26",
+      "phase": 1,
+      "notes": "Newborn at 5 to 14 days, 3 months, 6 to 9 month sitter, first birthday. Link newborn, milestone, first-birthday and maternity-and-newborn pages. Proof: newborn galleries and the 9-month session.",
+      "searchVolume": 3600,
+      "publishedAt": "2026-11-26"
     },
     {
       "slug": "rewrite-location-park-ridge",
@@ -785,46 +620,47 @@
       "searchVolume": null
     },
     {
-      "slug": "spring-mini-sessions",
-      "type": "guide",
-      "primaryKeyword": "spring mini sessions",
-      "sourceDraft": null,
+      "slug": "rewrite-mini-sessions",
+      "type": "rewrite",
       "status": "queued",
-      "plan": 33,
-      "phase": 5,
-      "searchVolume": 70
+      "phase": 4,
+      "primaryKeyword": "mini sessions skokie",
+      "target": {
+        "file": "src/lib/services.ts",
+        "url": "/sessions/mini-sessions"
+      },
+      "sourceDraft": null,
+      "notes": "Released 2026-12-02 by Omer without Gabi's dates. Gabi has not given mini session dates, so add NO dates, months, locations or event details, and never invent any. From the 2026-11-15 weekly review: 58 impressions at 7.9 and 14 clicks in 28 days to 11-12 (24% CTR, the best on the site), so keep the title, H1, all 5 FAQs and every existing sentence. Add only one FAQ, 'When are your next mini sessions?', answered without dates: mini session dates are set by Gabi and the way to get them is to ask through the contact page (link /contact); mention that Christmas mini sessions have their own page (link /sessions/christmas-mini-sessions). Edit only the 'mini-sessions' entry. When Gabi gives real dates, a later item adds them.",
+      "addedAt": "2026-11-15",
+      "searchVolume": null
     },
     {
-      "slug": "bar-mitzvah-photographer-cost",
-      "type": "cost",
-      "primaryKeyword": "how much does a bar mitzvah photographer cost",
-      "sourceDraft": null,
+      "slug": "rewrite-location-wilmette",
+      "type": "rewrite",
       "status": "queued",
-      "plan": 20,
+      "phase": 4,
+      "primaryKeyword": "newborn photographer wilmette",
+      "target": {
+        "file": "src/lib/locations.ts",
+        "url": "/locations/wilmette"
+      },
+      "sourceDraft": null,
+      "notes": "Google had not discovered this URL as of 2026-10-30 (URL Inspection: unknown to Google). Search Console 2026-09-29 to 10-27: the homepage is about #3.7 for 'newborn photographer wilmette' (11 impressions). Wilmette has a real session: the Keay Nature Center family gallery. Lead the proof with it; 'I photographed' is allowed for it. Gillson Park is queued as its own guide, so mention it in a sentence, not a section. Follow 'Rewriting a town page' in the writer prompt. AI answers 2026-11-04 (OpenSEO tracker): for 'newborn photographer in Winnetka or Wilmette IL' only Gemini named Tovy and AI answers cited joannasopelphotography.com/wilmette-newborn-photographer/ and kristinmilitophotography.com/wilmette-photographer/ three times each; for 'family photographer in Wilmette IL' Gemini named Tovy and tovyphotography.com/locations/wilmette was cited once. The cited pages are single-town pages whose title and first sentence say 'Wilmette newborn photographer'. Make the H1 subtitle and the citable summary answer 'newborn photographer in Wilmette' directly with the Keay Nature Center session as proof. Never name or compare other photographers on the page. ChatGPT search test 2026-11-29 (clean runs, gpt-6-2-thinking, ~/tovy-seo/chatgpt-queries/PLAN-2026-11-29.md): for 'family photographer Wilmette'; 'lifestyle newborn photographer Wilmette'; 'top rated family photographer near Wilmette on Google' (6 runs) ChatGPT returned this town page in 4 of 6 runs and named Tovy in 0; it named Nicole Jones Photography (6), Coconut Dolly Photography (3), Soling Photography (3), REL Portraits (3) instead. ChatGPT's own searches add 'North Shore' (59% of runs) and 'pricing' (25%) to the town and session words. Keep the title pattern. In the first paragraph name Wilmette, 'Chicago's North Shore' and the starting session price, taken from site.pricing (never a typed number), and link /sessions for the full prices.",
+      "addedAt": "2026-10-30",
+      "searchVolume": null
+    },
+    {
+      "slug": "bar-mitzvah-photo-timeline",
+      "type": "guide",
+      "primaryKeyword": "bar mitzvah photos",
+      "sourceDraft": null,
+      "status": "in_review",
+      "branch": "content/bar-mitzvah-photo-timeline",
+      "pr": 90,
+      "updatedAt": "2026-12-10",
       "phase": 2,
-      "searchVolume": 10,
-      "notes": "Moved down 2026-12-02 (Omer): about 10 US searches a month; the queue gives the time to pages with more demand first."
-    },
-    {
-      "slug": "bat-mitzvah-photoshoot-guide",
-      "type": "guide",
-      "primaryKeyword": "bat mitzvah photoshoot",
-      "sourceDraft": null,
-      "status": "queued",
-      "pr": null,
-      "phase": 2,
-      "notes": "Pre-event portrait session for a Bat Mitzvah girl and family: timing, outfits, locations, what to bring. Future tense for Bat Mitzvah specifically; the Bar Mitzvah gallery is the closest proof and may be linked as such. Moved down 2026-12-02 (Omer): about 20 US searches a month; the queue gives the time to pages with more demand first.",
-      "searchVolume": 20
-    },
-    {
-      "slug": "newborn-photos-with-siblings",
-      "type": "guide",
-      "primaryKeyword": "newborn photos with siblings",
-      "sourceDraft": null,
-      "status": "queued",
-      "plan": 27,
-      "phase": 0,
-      "searchVolume": 590
+      "notes": "A photo timeline for the day: tallit, Torah, family groupings, the party. Built from the Stolberg gallery. Answer 'what photos do you take at a bar mitzvah'.",
+      "searchVolume": 170
     },
     {
       "slug": "rewrite-location-morton-grove",
@@ -842,40 +678,49 @@
       "searchVolume": null
     },
     {
-      "slug": "what-to-wear-for-maternity-photos",
-      "type": "guide",
-      "primaryKeyword": "what to wear for maternity photos",
-      "sourceDraft": null,
+      "slug": "rewrite-location-niles",
+      "type": "rewrite",
       "status": "queued",
-      "plan": 28,
-      "notes": "The live post maternity-photos-when-to-book-what-to-wear overlaps. Go deeper on outfits and link to it.",
-      "phase": 0,
-      "searchVolume": 390
+      "phase": 4,
+      "primaryKeyword": "family photographer niles",
+      "target": {
+        "file": "src/lib/locations.ts",
+        "url": "/locations/niles"
+      },
+      "sourceDraft": null,
+      "notes": "Google had not discovered this URL as of 2026-10-30, so there is no Search Console data. No gallery was shot in Niles; it borders Skokie, so the Skokie galleries are the nearest real proof. Follow 'Rewriting a town page' in the writer prompt.",
+      "addedAt": "2026-10-30",
+      "searchVolume": null
     },
     {
-      "slug": "rewrite-best-time-of-day",
+      "slug": "rewrite-location-lincolnwood",
       "type": "rewrite",
-      "primaryKeyword": "best time of day for family photos",
+      "status": "queued",
+      "phase": 4,
+      "primaryKeyword": "newborn photographer lincolnwood",
       "target": {
-        "url": "/blog/best-time-of-day-outdoor-family-photos",
-        "file": "src/lib/blog-data.ts"
+        "file": "src/lib/locations.ts",
+        "url": "/locations/lincolnwood"
       },
+      "sourceDraft": null,
+      "notes": "Google had not discovered this URL as of 2026-10-30. Search Console 2026-09-29 to 10-27: the homepage is #1 and the newborn page #7 for 'newborn photographer lincolnwood'. No gallery was shot in Lincolnwood; it borders Skokie, so the Skokie galleries are the nearest real proof. Keep Gabi's legacy sentences word for word. Follow 'Rewriting a town page' in the writer prompt. ChatGPT search test 2026-11-29 (clean runs, gpt-6-2-thinking, ~/tovy-seo/chatgpt-queries/PLAN-2026-11-29.md): for 'family photographer Lincolnwood IL' (2 runs) ChatGPT returned this town page in 2 of 2 runs and named Tovy in 0; it named REL Portraits (2), Erin Drewitz Photography (2), Jessica Kaplan Photography (1), Justina Lee Photography (1) instead. ChatGPT's own searches add 'North Shore' (59% of runs) and 'pricing' (25%) to the town and session words. Keep the title pattern. In the first paragraph name Lincolnwood, 'Chicago's North Shore' and the starting session price, taken from site.pricing (never a typed number), and link /sessions for the full prices.",
+      "addedAt": "2026-10-30",
+      "searchVolume": null
+    },
+    {
+      "slug": "rewrite-bar-mitzvah-photography",
+      "type": "rewrite",
+      "primaryKeyword": "bat mitzvah photographer",
       "sourceDraft": null,
       "status": "queued",
       "pr": null,
-      "notes": "Blog post. First sentence gives the answer (60 to 90 minutes before sunset). H3s for 'What time of day is best for outdoor family photos', 'Is morning or evening better', 'What about winter'. faqs array.",
-      "phase": 0,
-      "searchVolume": 20
-    },
-    {
-      "slug": "what-to-wear-for-newborn-photos",
-      "type": "guide",
-      "primaryKeyword": "what to wear for newborn photos",
-      "sourceDraft": null,
-      "status": "queued",
-      "plan": 29,
-      "phase": 0,
-      "searchVolume": 260
+      "phase": 2,
+      "notes": "Add a Bat Mitzvah section with its own literal H3s (the page currently leans Bar Mitzvah), a Shabbat timing section, and a synagogue portrait section. Keep every FAQ and the Stolberg gallery proof. Title stays 'Bar Mitzvah Photographer, Skokie and Chicago' but the H1 and summary must name Bat Mitzvah too. Moved up 2026-11-05 to follow rewrite-sessions-pricing (about 11-30): spring mitzvahs book in winter, ChatGPT listed Tovy first for 'Bar Mitzvah photographer in Skokie' in the 11-02 AI panel, and this page had no Google impressions in the 28 days to 11-02. Open with a two-sentence summary that answers 'Bar and Bat Mitzvah photographer in Skokie' with Gabi's real facts (the Stolberg Bar Mitzvah, what a session covers, link to /sessions for prices). Never name or compare other photographers.",
+      "target": {
+        "url": "/sessions/bar-mitzvah-photography",
+        "file": "src/lib/services.ts"
+      },
+      "searchVolume": 390
     },
     {
       "slug": "rewrite-location-west-rogers-park",
@@ -893,14 +738,19 @@
       "searchVolume": null
     },
     {
-      "slug": "birth-announcement-photos",
-      "type": "guide",
-      "primaryKeyword": "birth announcement photos",
+      "slug": "rewrite-milestone-photography",
+      "type": "rewrite",
+      "primaryKeyword": "first birthday photographer",
       "sourceDraft": null,
       "status": "queued",
-      "plan": 34,
-      "phase": 0,
-      "searchVolume": 210
+      "pr": null,
+      "phase": 1,
+      "notes": "Add literal H3s for birthday party, first birthday and cake smash (future tense) and link the new Phase 1 pages. Keep every existing FAQ.",
+      "target": {
+        "url": "/sessions/milestone-photography",
+        "file": "src/lib/services.ts"
+      },
+      "searchVolume": 140
     },
     {
       "slug": "rewrite-testimonials",
@@ -918,6 +768,62 @@
       "searchVolume": null
     },
     {
+      "slug": "family-celebration-photography",
+      "type": "service",
+      "primaryKeyword": "event photographer near me",
+      "sourceDraft": null,
+      "status": "queued",
+      "pr": null,
+      "phase": 3,
+      "notes": "Reunions, adult milestone birthdays, baby namings, anniversaries, holiday gatherings. Proof: Bar Mitzvah and upsherin galleries. Quote per event. Do not overlap the mitzvah or birthday pages; link to them.",
+      "searchVolume": 1600
+    },
+    {
+      "slug": "rewrite-maternity-when-to-book",
+      "type": "rewrite",
+      "primaryKeyword": "when to take maternity photos",
+      "target": {
+        "url": "/blog/maternity-photos-when-to-book-what-to-wear",
+        "file": "src/lib/blog-data.ts"
+      },
+      "sourceDraft": null,
+      "status": "hold",
+      "pr": null,
+      "notes": "On hold 2026-12-13: this article is already rewritten on the branch article-format-pilot (guide format, checked against Search Console queries) and waits for Gabi's read. Mark it published when that branch merges; do not rewrite it again. Blog post in blog-data.ts. First paragraph answers directly (28 to 34 weeks). Add H3s for 'When to take maternity photos', 'What is the best week for maternity photos', 'What to wear for maternity photos'. Add faqs. Keep Gabi's paragraphs. Moved up 2026-12-02 (Omer): Search Console 11-03 to 11-30 shows about 10 North Shore maternity and newborn searches just off page one: /sessions/maternity-photography is at 6.1 for 'north shore outdoor maternity photos', 10 for 'maternity photographer in north shore', 16 to 21 for 'north shore maternity photoshoot', 'north shore outside maternity photographer' and 'maternity photo session in north shore', and the outdoor family locations post is at 3.1 for 'maternity photos outside in north shore'. 'when to take maternity photos' has 1,300 US searches a month.",
+      "phase": 0,
+      "searchVolume": 1300
+    },
+    {
+      "slug": "rewrite-best-family-photo-locations",
+      "type": "rewrite",
+      "primaryKeyword": "family photo locations near me",
+      "target": {
+        "url": "/blog/best-family-photo-locations-skokie-north-shore",
+        "file": "src/lib/blog-data.ts"
+      },
+      "sourceDraft": null,
+      "status": "hold",
+      "pr": null,
+      "notes": "On hold 2026-12-13: this article is already rewritten on the branch article-format-pilot (guide format, checked against Search Console queries) and waits for Gabi's read. Mark it published when that branch merges; do not rewrite it again. Blog post. Add an answer-first opener listing the locations in one sentence, an H3 per location phrased as a question where natural, permit notes for forest preserves and the Botanic Garden, and a faqs array. Keep the eight locations and Gabi's descriptions.",
+      "phase": 0,
+      "searchVolume": 210
+    },
+    {
+      "slug": "rewrite-best-time-of-day",
+      "type": "rewrite",
+      "primaryKeyword": "best time of day for family photos",
+      "target": {
+        "url": "/blog/best-time-of-day-outdoor-family-photos",
+        "file": "src/lib/blog-data.ts"
+      },
+      "sourceDraft": null,
+      "status": "hold",
+      "pr": null,
+      "notes": "On hold 2026-12-13: this article is already rewritten on the branch article-format-pilot (guide format, checked against Search Console queries) and waits for Gabi's read. Mark it published when that branch merges; do not rewrite it again. Blog post. First sentence gives the answer (60 to 90 minutes before sunset). H3s for 'What time of day is best for outdoor family photos', 'Is morning or evening better', 'What about winter'. faqs array.",
+      "phase": 0,
+      "searchVolume": 20
+    },
+    {
       "slug": "rewrite-outdoor-family-locations-2",
       "type": "rewrite",
       "primaryKeyword": "outdoor family photo locations",
@@ -926,10 +832,10 @@
         "file": "src/lib/blog-data.ts"
       },
       "sourceDraft": null,
-      "status": "queued",
+      "status": "hold",
       "pr": null,
       "phase": 0,
-      "notes": "From the 2026-11-29 weekly review (fix list F-003). Search Console 11-01 to 11-28: 96 impressions at 7.4, 2 clicks. Second pass (the first was PR #32, 2026-10-12). Add a short permit note per park only where the park's own site states one, and link each town that has a town page. The post also showed at 2.3 for 'maternity photos outside in north shore', so add one maternity line that links /sessions/maternity-photography. Keep Gabi's paragraphs and the existing H3s. Say she has photographed a place only if gallery-data.ts shows it. Set updated to the publish date.",
+      "notes": "On hold 2026-12-13: this article is already rewritten on the branch article-format-pilot (guide format, checked against Search Console queries) and waits for Gabi's read. Mark it published when that branch merges; do not rewrite it again. From the 2026-11-29 weekly review (fix list F-003). Search Console 11-01 to 11-28: 96 impressions at 7.4, 2 clicks. Second pass (the first was PR #32, 2026-10-12). Add a short permit note per park only where the park's own site states one, and link each town that has a town page. The post also showed at 2.3 for 'maternity photos outside in north shore', so add one maternity line that links /sessions/maternity-photography. Keep Gabi's paragraphs and the existing H3s. Say she has photographed a place only if gallery-data.ts shows it. Set updated to the publish date.",
       "addedAt": "2026-12-01",
       "searchVolume": null
     },
@@ -942,10 +848,10 @@
         "file": "src/lib/blog-posts-seo.ts"
       },
       "sourceDraft": null,
-      "status": "queued",
+      "status": "hold",
       "pr": null,
       "phase": 0,
-      "notes": "From the 2026-11-29 weekly review (fix list F-003). Search Console 11-01 to 11-28: 29 impressions at 4.5, 1 click. Mostly a snippet fix: the title carries no price, so put the $300 to $550 range in seoTitle (60 characters or fewer in total, no brand) and keep it first in seoDescription. Link the rewritten /sessions/maternity-photography if the post does not already. Prices only from site.pricing ($300, $425, $550); keep the outside price range already on the page and add no new figures. Keep every section and FAQ. Set updated to the publish date. npm run check:pricing and check:headings must pass.",
+      "notes": "On hold 2026-12-13: this article is already rewritten on the branch article-format-pilot (guide format, checked against Search Console queries) and waits for Gabi's read. Mark it published when that branch merges; do not rewrite it again. From the 2026-11-29 weekly review (fix list F-003). Search Console 11-01 to 11-28: 29 impressions at 4.5, 1 click. Mostly a snippet fix: the title carries no price, so put the $300 to $550 range in seoTitle (60 characters or fewer in total, no brand) and keep it first in seoDescription. Link the rewritten /sessions/maternity-photography if the post does not already. Prices only from site.pricing ($300, $425, $550); keep the outside price range already on the page and add no new figures. Keep every section and FAQ. Set updated to the publish date. npm run check:pricing and check:headings must pass.",
       "addedAt": "2026-12-01",
       "searchVolume": 210
     },
@@ -958,10 +864,10 @@
         "file": "src/lib/blog-posts-seo.ts"
       },
       "sourceDraft": null,
-      "status": "queued",
+      "status": "hold",
       "pr": null,
       "phase": 0,
-      "notes": "From the 2026-11-29 weekly review (fix list F-003). Search Console 11-01 to 11-28: 24 impressions at 8.0, 1 click. Same snippet fix as rewrite-family-cost-guide: the $300 to $550 range in seoTitle (60 characters or fewer in total, no brand) and in the first sentence. Link the rewritten /sessions/newborn-photography if the post does not already. Prices only from site.pricing; keep the outside price range already on the page and add no new figures. Keep every section and FAQ. Set updated to the publish date. npm run check:pricing and check:headings must pass.",
+      "notes": "On hold 2026-12-13: this article is already rewritten on the branch article-format-pilot (guide format, checked against Search Console queries) and waits for Gabi's read. Mark it published when that branch merges; do not rewrite it again. From the 2026-11-29 weekly review (fix list F-003). Search Console 11-01 to 11-28: 24 impressions at 8.0, 1 click. Same snippet fix as rewrite-family-cost-guide: the $300 to $550 range in seoTitle (60 characters or fewer in total, no brand) and in the first sentence. Link the rewritten /sessions/newborn-photography if the post does not already. Prices only from site.pricing; keep the outside price range already on the page and add no new figures. Keep every section and FAQ. Set updated to the publish date. npm run check:pricing and check:headings must pass.",
       "addedAt": "2026-12-01",
       "searchVolume": 320
     },
@@ -974,21 +880,120 @@
         "file": "src/lib/blog-data.ts"
       },
       "sourceDraft": null,
-      "status": "queued",
+      "status": "hold",
       "pr": null,
       "phase": 0,
-      "notes": "From the 2026-11-29 weekly review (fix list F-003). Search Console 11-01 to 11-28: 22 impressions at 14.8, 0 clicks. The page already covers the seasons; strengthen the winter and holiday card part and link /sessions/christmas-mini-sessions while that page is live. Keep Gabi's paragraphs, and keep the title unless it goes over 60 characters. A national how-to topic, so it sits last among the rewrites. Set updated to the publish date.",
+      "notes": "On hold 2026-12-13: this article is already rewritten on the branch article-format-pilot (guide format, checked against Search Console queries) and waits for Gabi's read. Mark it published when that branch merges; do not rewrite it again. From the 2026-11-29 weekly review (fix list F-003). Search Console 11-01 to 11-28: 22 impressions at 14.8, 0 clicks. The page already covers the seasons; strengthen the winter and holiday card part and link /sessions/christmas-mini-sessions while that page is live. Keep Gabi's paragraphs, and keep the title unless it goes over 60 characters. A national how-to topic, so it sits last among the rewrites. Set updated to the publish date.",
       "addedAt": "2026-12-01",
       "searchVolume": 12100
+    },
+    {
+      "slug": "gillson-park-family-photos",
+      "type": "guide",
+      "primaryKeyword": "gillson park photos",
+      "sourceDraft": null,
+      "status": "hold",
+      "plan": 38,
+      "notes": "On hold 2026-12-13: session and town page rewrites go first, because articles brought 27 of about 160 clicks in three months. Release when the article list is rebuilt from search data. Include a permit note. Only claim a session there if gallery-data.ts has one.",
+      "phase": 0,
+      "searchVolume": 90
+    },
+    {
+      "slug": "mothers-day-mini-sessions",
+      "type": "guide",
+      "primaryKeyword": "mothers day mini sessions",
+      "sourceDraft": null,
+      "status": "hold",
+      "plan": 32,
+      "phase": 5,
+      "searchVolume": 210,
+      "notes": "On hold 2026-12-13: session and town page rewrites go first, because articles brought 27 of about 160 clicks in three months. Release when the article list is rebuilt from search data."
+    },
+    {
+      "slug": "spring-mini-sessions",
+      "type": "guide",
+      "primaryKeyword": "spring mini sessions",
+      "sourceDraft": null,
+      "status": "hold",
+      "plan": 33,
+      "phase": 5,
+      "searchVolume": 70,
+      "notes": "On hold 2026-12-13: session and town page rewrites go first, because articles brought 27 of about 160 clicks in three months. Release when the article list is rebuilt from search data."
+    },
+    {
+      "slug": "bar-mitzvah-photographer-cost",
+      "type": "cost",
+      "primaryKeyword": "how much does a bar mitzvah photographer cost",
+      "sourceDraft": null,
+      "status": "hold",
+      "plan": 20,
+      "phase": 2,
+      "searchVolume": 10,
+      "notes": "On hold 2026-12-13: session and town page rewrites go first, because articles brought 27 of about 160 clicks in three months. Release when the article list is rebuilt from search data. Moved down 2026-12-02 (Omer): about 10 US searches a month; the queue gives the time to pages with more demand first."
+    },
+    {
+      "slug": "bat-mitzvah-photoshoot-guide",
+      "type": "guide",
+      "primaryKeyword": "bat mitzvah photoshoot",
+      "sourceDraft": null,
+      "status": "hold",
+      "pr": null,
+      "phase": 2,
+      "notes": "On hold 2026-12-13: session and town page rewrites go first, because articles brought 27 of about 160 clicks in three months. Release when the article list is rebuilt from search data. Pre-event portrait session for a Bat Mitzvah girl and family: timing, outfits, locations, what to bring. Future tense for Bat Mitzvah specifically; the Bar Mitzvah gallery is the closest proof and may be linked as such. Moved down 2026-12-02 (Omer): about 20 US searches a month; the queue gives the time to pages with more demand first.",
+      "searchVolume": 20
+    },
+    {
+      "slug": "newborn-photos-with-siblings",
+      "type": "guide",
+      "primaryKeyword": "newborn photos with siblings",
+      "sourceDraft": null,
+      "status": "hold",
+      "plan": 27,
+      "phase": 0,
+      "searchVolume": 590,
+      "notes": "On hold 2026-12-13: session and town page rewrites go first, because articles brought 27 of about 160 clicks in three months. Release when the article list is rebuilt from search data."
+    },
+    {
+      "slug": "what-to-wear-for-maternity-photos",
+      "type": "guide",
+      "primaryKeyword": "what to wear for maternity photos",
+      "sourceDraft": null,
+      "status": "hold",
+      "plan": 28,
+      "notes": "On hold 2026-12-13: session and town page rewrites go first, because articles brought 27 of about 160 clicks in three months. Release when the article list is rebuilt from search data. The live post maternity-photos-when-to-book-what-to-wear overlaps. Go deeper on outfits and link to it.",
+      "phase": 0,
+      "searchVolume": 390
+    },
+    {
+      "slug": "what-to-wear-for-newborn-photos",
+      "type": "guide",
+      "primaryKeyword": "what to wear for newborn photos",
+      "sourceDraft": null,
+      "status": "hold",
+      "plan": 29,
+      "phase": 0,
+      "searchVolume": 260,
+      "notes": "On hold 2026-12-13: session and town page rewrites go first, because articles brought 27 of about 160 clicks in three months. Release when the article list is rebuilt from search data."
+    },
+    {
+      "slug": "birth-announcement-photos",
+      "type": "guide",
+      "primaryKeyword": "birth announcement photos",
+      "sourceDraft": null,
+      "status": "hold",
+      "plan": 34,
+      "phase": 0,
+      "searchVolume": 210,
+      "notes": "On hold 2026-12-13: session and town page rewrites go first, because articles brought 27 of about 160 clicks in three months. Release when the article list is rebuilt from search data."
     },
     {
       "slug": "how-to-prepare-for-family-photos",
       "type": "guide",
       "primaryKeyword": "how to prepare for family photos",
       "sourceDraft": null,
-      "status": "queued",
+      "status": "hold",
       "plan": 35,
-      "notes": "Also answer 'how long does a family photo session take' from site.pricing durations. The plan says a draft exists, but it is not on this Mac.",
+      "notes": "On hold 2026-12-13: session and town page rewrites go first, because articles brought 27 of about 160 clicks in three months. Release when the article list is rebuilt from search data. Also answer 'how long does a family photo session take' from site.pricing durations. The plan says a draft exists, but it is not on this Mac.",
       "phase": 0,
       "searchVolume": 10
     },
@@ -997,10 +1002,10 @@
       "type": "guide",
       "primaryKeyword": "chicago riverwalk photoshoot",
       "sourceDraft": null,
-      "status": "queued",
+      "status": "hold",
       "plan": 41,
       "phase": 0,
-      "notes": "Moved to the end 2026-11-15: about 20 US searches a month, and Chicago location guides rank 80 to 100 in Search Console ('chicago engagement photo locations' 83 to 89).",
+      "notes": "On hold 2026-12-13: session and town page rewrites go first, because articles brought 27 of about 160 clicks in three months. Release when the article list is rebuilt from search data. Moved to the end 2026-11-15: about 20 US searches a month, and Chicago location guides rank 80 to 100 in Search Console ('chicago engagement photo locations' 83 to 89).",
       "searchVolume": 20
     },
     {
@@ -1008,10 +1013,10 @@
       "type": "guide",
       "primaryKeyword": "lincoln park conservatory engagement photos",
       "sourceDraft": null,
-      "status": "queued",
+      "status": "hold",
       "plan": 42,
       "phase": 0,
-      "notes": "Moved to the end 2026-11-15: about 30 US searches a month, and Chicago location guides rank 80 to 100 in Search Console ('chicago engagement photo locations' 83 to 89).",
+      "notes": "On hold 2026-12-13: session and town page rewrites go first, because articles brought 27 of about 160 clicks in three months. Release when the article list is rebuilt from search data. Moved to the end 2026-11-15: about 30 US searches a month, and Chicago location guides rank 80 to 100 in Search Console ('chicago engagement photo locations' 83 to 89).",
       "searchVolume": 30
     },
     {
@@ -1019,9 +1024,9 @@
       "type": "guide",
       "primaryKeyword": "chicago botanic garden engagement photos",
       "sourceDraft": null,
-      "status": "queued",
+      "status": "hold",
       "plan": 39,
-      "notes": "Include the garden's photography permit rules from its official site. Moved to the end 2026-11-15: about 50 US searches a month, and Chicago location guides rank 80 to 100 in Search Console ('chicago engagement photo locations' 83 to 89).",
+      "notes": "On hold 2026-12-13: session and town page rewrites go first, because articles brought 27 of about 160 clicks in three months. Release when the article list is rebuilt from search data. Include the garden's photography permit rules from its official site. Moved to the end 2026-11-15: about 50 US searches a month, and Chicago location guides rank 80 to 100 in Search Console ('chicago engagement photo locations' 83 to 89).",
       "phase": 0,
       "searchVolume": 50
     },
@@ -1030,10 +1035,10 @@
       "type": "guide",
       "primaryKeyword": "maternity photoshoot ideas",
       "sourceDraft": null,
-      "status": "queued",
+      "status": "hold",
       "pr": null,
       "phase": 0,
-      "notes": "Ungated 2026-11-15 (Confirmed by Omer 2026-11-15: Gabi offers maternity, Christmas and holiday, and cake smash sessions.) and moved to the end of the queue: national idea guides rank 70 to 100 for this site, and this one is image-led while no maternity gallery exists yet. If a maternity gallery lands, move it up and build it from those photos. Ideas framed as suggestions, not claims. Answer-first opener, H3 per idea, faqs array. Link the maternity page.",
+      "notes": "On hold 2026-12-13: session and town page rewrites go first, because articles brought 27 of about 160 clicks in three months. Release when the article list is rebuilt from search data. Ungated 2026-11-15 (Confirmed by Omer 2026-11-15: Gabi offers maternity, Christmas and holiday, and cake smash sessions.) and moved to the end of the queue: national idea guides rank 70 to 100 for this site, and this one is image-led while no maternity gallery exists yet. If a maternity gallery lands, move it up and build it from those photos. Ideas framed as suggestions, not claims. Answer-first opener, H3 per idea, faqs array. Link the maternity page.",
       "searchVolume": 12100
     },
     {
@@ -1070,5 +1075,5 @@
       "searchVolume": null
     }
   ],
-  "note": "Publish order for the content loop, sequenced by content/seo-roadmap.md. Every item is reachable from sessions Gabi has actually photographed. Types: guide, cost, service, location write a new page; rewrite improves an existing page in place. The loop runs Monday and Thursday: Mondays take the first queued rewrite, Thursdays the first queued new page (either day falls back to queue order). Items with status hold are never picked. 2026-10-30: the 12 town pages were queued for rewrites (rewrite-location-*), national how-to guides moved to the end, and tier-2 towns put on hold. 2026-11-15: rewrite-homepage and rewrite-gallery-categories queued from the weekly review; rewrite-mini-sessions held for Gabi's real mini dates. searchVolume = US monthly Google searches for primaryKeyword from OpenSEO get_keyword_metrics (2026-11-15); null means no data (most town terms report 0 to 10, while Search Console shows real town clicks)."
+  "note": "Publish order for the content loop, sequenced by content/seo-roadmap.md. Every item is reachable from sessions Gabi has actually photographed. Types: guide, cost, service, location write a new page; rewrite improves an existing page in place. The loop runs Monday and Thursday: Mondays take the first queued rewrite, Thursdays the first queued new page (either day falls back to queue order). Items with status hold are never picked. 2026-10-30: the 12 town pages were queued for rewrites (rewrite-location-*), national how-to guides moved to the end, and tier-2 towns put on hold. 2026-11-15: rewrite-homepage and rewrite-gallery-categories queued from the weekly review; rewrite-mini-sessions held for Gabi's real mini dates. searchVolume = US monthly Google searches for primaryKeyword from OpenSEO get_keyword_metrics (2026-11-15); null means no data (most town terms report 0 to 10, while Search Console shows real town clicks). 2026-12-13: queued rewrites of session, town, gallery and home pages reordered by Search Console impressions (2026-09-11 to 12-11, https and www rows added together; the homepage kept fourth because its click drop since 12-04 is not explained yet). The 14 new articles and the 7 article rewrites are on hold: the rewrites are done on the branch article-format-pilot, and new articles wait for a list built from search data. family-celebration-photography is the only queued new page, so Thursdays take it and then fall back to queue order."
 }

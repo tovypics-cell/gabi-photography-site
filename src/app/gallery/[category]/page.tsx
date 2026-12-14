@@ -5,7 +5,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import PlaceholderImage from "@/components/PlaceholderImage";
 import { getShootsByCategory, categories } from "@/lib/gallery-data";
-import { faqJsonLd, ogImages } from "@/lib/site";
+import { site, faqJsonLd, breadcrumbJsonLd, ogImages } from "@/lib/site";
 
 interface Props {
   params: Promise<{ category: string }>;
@@ -137,9 +137,18 @@ export default async function GalleryCategoryPage({ params }: Props) {
   if (!meta) notFound();
 
   const shoots = getShootsByCategory(category);
+  const breadcrumbLd = breadcrumbJsonLd([
+    { name: "Home", url: site.url },
+    { name: "Gallery", url: `${site.url}/gallery` },
+    { name: `${category.charAt(0).toUpperCase()}${category.slice(1)}`, url: `${site.url}/gallery/${category}` },
+  ]);
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
+      />
       {/* Header */}
       <section className="pt-32 pb-16 px-6 lg:px-8 text-center">
         <div className="mx-auto max-w-3xl">

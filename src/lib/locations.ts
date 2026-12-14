@@ -159,7 +159,7 @@ export const locationPages: Record<string, LocationPage> = {
     slug: "evanston",
     updated: "2026-11-15",
     name: "Evanston",
-    title: "Evanston Family, Newborn and Maternity Photographer",
+    title: "Evanston Family and Newborn Photographer",
     description:
       "Family photographer in Evanston, IL for family, newborn and maternity sessions at home, Ladd Arboretum or the lakefront. Ten minutes from Skokie. From $300.",
     h1: "Evanston Family Photographer",

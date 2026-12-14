@@ -532,6 +532,9 @@ export default function EngagementPhotographyPage() {
             <Link href="/blog/garfield-park-conservatory-engagement-photos-chicago" className="text-sage-dark hover:underline underline-offset-4">
               A Conservatory Engagement Session &rarr;
             </Link>
+            <Link href="/blog/engagement-photoshoot-cost-chicago" className="text-sage-dark hover:underline underline-offset-4">
+              Engagement Photoshoot Cost in Chicago &rarr;
+            </Link>
           </div>
         </div>
       </section>

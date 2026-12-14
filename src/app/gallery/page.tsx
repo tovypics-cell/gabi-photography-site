@@ -4,7 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { getAllShoots, categories } from "@/lib/gallery-data";
 import ScrollReveal from "@/components/ScrollReveal";
-import { ogImages } from "@/lib/site";
+import { site, breadcrumbJsonLd, ogImages } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: pageTitle("Photo Gallery, Family, Newborn and Milestones"),
@@ -27,9 +27,17 @@ export const metadata: Metadata = {
 
 export default function GalleryPage() {
   const allShoots = getAllShoots();
+  const breadcrumbLd = breadcrumbJsonLd([
+    { name: "Home", url: site.url },
+    { name: "Gallery", url: `${site.url}/gallery` },
+  ]);
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
+      />
       {/* Hero */}
       <section className="pt-32 pb-16 px-6 lg:px-8 text-center">
         <div className="mx-auto max-w-3xl">
