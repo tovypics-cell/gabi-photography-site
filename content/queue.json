@@ -474,7 +474,10 @@
     {
       "slug": "rewrite-location-skokie",
       "type": "rewrite",
-      "status": "queued",
+      "status": "in_review",
+      "branch": "content/rewrite-location-skokie",
+      "pr": 91,
+      "updatedAt": "2026-12-14",
       "phase": 4,
       "primaryKeyword": "photographer skokie",
       "target": {
@@ -654,13 +657,14 @@
       "type": "guide",
       "primaryKeyword": "bar mitzvah photos",
       "sourceDraft": null,
-      "status": "in_review",
+      "status": "published",
       "branch": "content/bar-mitzvah-photo-timeline",
       "pr": 90,
       "updatedAt": "2026-12-10",
       "phase": 2,
       "notes": "A photo timeline for the day: tallit, Torah, family groupings, the party. Built from the Stolberg gallery. Answer 'what photos do you take at a bar mitzvah'.",
-      "searchVolume": 170
+      "searchVolume": 170,
+      "publishedAt": "2026-12-10"
     },
     {
       "slug": "rewrite-location-morton-grove",

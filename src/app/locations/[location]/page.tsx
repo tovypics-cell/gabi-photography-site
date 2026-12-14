@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import { pageTitle } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
@@ -39,6 +40,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       images: [{ url: heroImages[location] || defaultHero }],
     },
   };
+}
+
+// Town copy is plain text. "[anchor](/path)" in an intro, body, section or "why" paragraph
+// becomes an internal link; anything else renders as written. FAQ answers stay plain text
+// because they also feed the FAQPage JSON-LD.
+function withLinks(text: string): ReactNode {
+  return text.split(/(\[[^\]]+\]\(\/[^)\s]*\))/g).map((part, i) => {
+    const m = part.match(/^\[([^\]]+)\]\((\/[^)\s]*)\)$/);
+    if (!m) return part;
+    return (
+      <Link key={i} href={m[2]} className="text-sage-dark underline underline-offset-4">
+        {m[1]}
+      </Link>
+    );
+  });
 }
 
 function proofImage(href: string): string | null {
@@ -137,12 +153,12 @@ export default async function LocationPage({ params }: Props) {
         <div className="mx-auto max-w-3xl">
           <div className="space-y-4 text-lg md:text-xl leading-relaxed text-charcoal">
             {data.intro.map((p, i) => (
-              <p key={i}>{p}</p>
+              <p key={i}>{withLinks(p)}</p>
             ))}
           </div>
           <div className="mt-10 space-y-6 text-charcoal-light leading-relaxed">
             {data.content.map((paragraph, i) => (
-              <p key={i}>{paragraph}</p>
+              <p key={i}>{withLinks(paragraph)}</p>
             ))}
           </div>
           {data.sections?.map((section) => (
@@ -152,7 +168,7 @@ export default async function LocationPage({ params }: Props) {
               </h2>
               <div className="space-y-6 text-charcoal-light leading-relaxed">
                 {section.paragraphs.map((paragraph, i) => (
-                  <p key={i}>{paragraph}</p>
+                  <p key={i}>{withLinks(paragraph)}</p>
                 ))}
               </div>
             </div>
@@ -185,7 +201,7 @@ export default async function LocationPage({ params }: Props) {
               <li key={i} className="border-l-2 border-sage pl-5">
                 <p className="text-charcoal leading-relaxed">
                   <strong className="font-semibold">{item.title}</strong>{" "}
-                  {item.body}
+                  {withLinks(item.body)}
                 </p>
               </li>
             ))}
