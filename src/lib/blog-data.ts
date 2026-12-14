@@ -463,7 +463,7 @@ export const blogPosts: BlogPost[] = [
     faqs: [
       {
         question: "What are the best outdoor family photo locations on Chicago's North Shore?",
-        answer: "Keay Nature Center and Gillson Park in Wilmette, the Chicago Botanic Garden, the Winnetka lakefront, Rosewood Beach and Fort Sheridan in Highland Park are all beautiful choices. Closer to Skokie, the Skokie Northshore Sculpture Park and the Evanston lakefront outside of summer work well for families who want to stay local.",
+        answer: "Keay Nature Center and Gillson Park in Wilmette, the Chicago Botanic Garden, the Winnetka lakefront, Rosewood Beach and Fort Sheridan in Highland Park are the ones I suggest most. Closer to Skokie, the Skokie Northshore Sculpture Park and the Evanston lakefront outside of summer work well for families who want to stay local.",
       },
       {
         question: "Where should we take family photos in Wilmette?",
@@ -548,7 +548,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Sunset times are calculated for Wilmette on the 15th of each month and rounded to five minutes.</p>
 
-<p>Look at July. The best evening light starts after seven. If bedtime in your house is 7:30, we have two choices: a sunrise session, or an earlier start in full shade at a wooded park. I would rather photograph a happy two-year-old at 5:30 in the shade than a tired one at 7:45 in perfect light. My guide to <a href="/blog/best-time-of-day-outdoor-family-photos">the best time of day for outdoor family photos</a> goes deeper on how that window shifts with the seasons.</p>
+<p>Look at July. The best evening light starts after seven. If bedtime in your house is 7:30, we have two choices: a sunrise session, or an earlier start in full shade at a wooded park. I would rather photograph a happy two-year-old at 5:30 in the shade than a tired one at 7:45 in better light. My guide to <a href="/blog/best-time-of-day-outdoor-family-photos">the best time of day for outdoor family photos</a> goes deeper on how that window shifts with the seasons.</p>
 
 <h2>Winnetka and Wilmette: Classic North Shore Charm</h2>
 
@@ -568,9 +568,9 @@ export const blogPosts: BlogPost[] = [
 
 <h3>Are Winnetka's lakefront parks good for family photos?</h3>
 
-<p>Yes, Winnetka's lakefront parks suit families who want a timeless, classic look with water views, as long as you plan the parking.</p>
+<p>Yes, Winnetka's lakefront parks suit families who want a classic look with water views, as long as you plan the parking.</p>
 
-<p>Winnetka's lakefront has that effortless North Shore elegance: manicured greenery, gentle bluffs and water views that lift even the simplest family portrait. The catch is practical. From May 15 to September 15, <a href="https://www.winpark.org/beaches-parks/beaches/beach-rules-parking-regulations/">non-residents may not park in the lots at Tower Road Beach or Maple Street Beach</a>. On Winnetka's beaches, dogs are allowed only at Centennial Dog Beach. If you live in Winnetka, this is simple. If you do not, I plan the walk with you or suggest the park above the beach.</p>
+<p>Winnetka's lakefront parks sit on bluffs above the lake, with lawn at the top and sand below. The catch is practical. From May 15 to September 15, <a href="https://www.winpark.org/beaches-parks/beaches/beach-rules-parking-regulations/">non-residents may not park in the lots at Tower Road Beach or Maple Street Beach</a>. On Winnetka's beaches, dogs are allowed only at Centennial Dog Beach. If you live in Winnetka, this is simple. If you do not, I plan the walk with you or suggest the park above the beach.</p>
 
 <p><strong>Best light:</strong> Morning on the sand, when the sun is over the water. In the evening the beach below the bluff is in shade, so I would start in the park at the top.</p>
 
@@ -578,7 +578,7 @@ export const blogPosts: BlogPost[] = [
 
 <h3>Is Glencoe Beach a good place for family photos?</h3>
 
-<p>Yes, Glencoe Beach is a lovely choice if you want Lake Michigan, open sand and a wide horizon behind your family, but it is closed for construction until May 2027.</p>
+<p>Yes, Glencoe Beach is a good choice if you want Lake Michigan, open sand and a wide horizon behind your family, but it is closed for construction until May 2027.</p>
 
 <p>The Glencoe Park District's <a href="https://glencoeparkdistrict.com/glencoe-beach-renovation">renovation page</a> says the beach, the lower access road and the stairs are closed from September 8, 2026 to May 2027. Until it reopens, Gillson Park in Wilmette gives a similar open-sand look a few miles south.</p>
 
@@ -620,7 +620,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>The Skokie Northshore Sculpture Park, the grounds of the Skokie Public Library and the Evanston lakefront outside of summer are all good outdoor family photo locations within a short drive of Skokie.</p>
 
-<p>You do not have to drive far for a beautiful backdrop. The <a href="https://sculpturepark.org/the-park/visit/">Skokie Northshore Sculpture Park</a> is free, open all year and fully accessible, and leashed dogs are welcome. It is full of texture and shapes children want to run toward, and it is wonderfully convenient for families in <a href="/locations/skokie">Skokie</a> or <a href="/locations/lincolnwood">Lincolnwood</a> who would rather keep things low-key and local.</p>
+<p>You do not have to drive far. The <a href="https://sculpturepark.org/the-park/visit/">Skokie Northshore Sculpture Park</a> is free, open all year and fully accessible, and leashed dogs are welcome. It is full of texture and shapes children want to run toward, and it is close to home for families in <a href="/locations/skokie">Skokie</a> or <a href="/locations/lincolnwood">Lincolnwood</a> who would rather keep things low-key and local.</p>
 
 <p>I photographed a family at the Skokie Public Library, inside the stacks and outside on the brick plaza and by the sculpture on the grounds. The library asks for permission before a professional session, so I arrange that first. You can see it in my <a href="/gallery/family/glickman-family-skokie-library">family gallery from the Skokie Public Library</a>.</p>
 
@@ -651,11 +651,11 @@ export const blogPosts: BlogPost[] = [
 
 <h2>How I Help You Choose the Right One</h2>
 
-<p>Here's the part I want you to hear most clearly: you don't have to figure this out alone. When we plan your session, I take into account your kids' ages and nap schedules, the feel you're going for, the season, and even what you plan to wear, and then I match you with the location that suits all of it. I check the park's current rules and sort out the permit with you before the day, so nobody is turned around at a gate.</p>
+<p>You don't have to figure this out alone. When we plan your session, I take into account your kids' ages and nap schedules, the feel you're going for, the season, and even what you plan to wear, and then I match you with the location that suits all of it. I check the park's current rules and sort out the permit with you before the day, so nobody is turned around at a gate.</p>
 
 <p>If you are expecting, I wrote a separate guide to <a href="/blog/best-maternity-photo-locations-north-shore">outdoor maternity photo locations on the North Shore</a>. If you're still deciding on outfits, my guide on <a href="/blog/what-to-wear-family-photo-session">what to wear for family photos</a> pairs well with picking your spot.</p>
 
-<p>Across all of these North Shore locations, my goal is the same: to find the place where your family feels most relaxed and most <em>yourselves</em>, because that's where the best images happen. <a href="/contact">Get in touch</a> and let's plan it together.</p>
+<p>If you already have a place in mind, <a href="/contact">tell me which one</a> and I will check its rules and the light for your date.</p>
 `,
   },
   {
