@@ -474,7 +474,7 @@
     {
       "slug": "rewrite-location-skokie",
       "type": "rewrite",
-      "status": "in_review",
+      "status": "published",
       "branch": "content/rewrite-location-skokie",
       "pr": 91,
       "updatedAt": "2026-12-14",
@@ -487,12 +487,16 @@
       "sourceDraft": null,
       "notes": "Skokie is home. Search Console 2026-09-29 to 10-27: the homepage is #1 to #3 for 'newborn photographer skokie', 'family photographer skokie' and 'photographer skokie', and /sessions/newborn-photography is titled for the Skokie newborn search. Do not retitle this page to compete with either; make it the page about Skokie places and the real Skokie sessions (Skokie Public Library family, Cooper and Sweet Baby Girl newborns), linking to the homepage and the newborn page. Keep Gabi's legacy sentences word for word. Follow 'Rewriting a town page' in the writer prompt. AI answers 2026-11-04 (OpenSEO tracker): 'family photographer in Skokie IL' named Tovy on ChatGPT and Gemini and cited the homepage and /about; 'best newborn photographer in Skokie IL' named Tovy on Gemini and AI Overviews only, and the most cited page was bethanyhopephoto.com/skokie-newborn-photographer/. Keep the homepage and the newborn page as the Skokie answers (see above); on this page, add one sentence each that links to them with the anchors 'family photographer in Skokie' and 'newborn photographer in Skokie'.",
       "addedAt": "2026-10-30",
-      "searchVolume": null
+      "searchVolume": null,
+      "publishedAt": "2026-12-14"
     },
     {
       "slug": "rewrite-gallery-categories",
       "type": "rewrite",
-      "status": "queued",
+      "status": "in_review",
+      "branch": "content/rewrite-gallery-categories",
+      "pr": 93,
+      "updatedAt": "2026-12-16",
       "phase": 4,
       "primaryKeyword": "newborn photos skokie",
       "target": {

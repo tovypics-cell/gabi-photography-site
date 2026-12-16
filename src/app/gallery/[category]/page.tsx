@@ -25,9 +25,8 @@ const categoryMeta: Record<
   }
 > = {
   family: {
-    title: "Family Photo Gallery, Skokie North Shore",
-    description:
-      "Browse family photography sessions by Tovy Photography. Natural, playful family portraits in Skokie, IL and Chicago's North Shore.",
+    title: "Family Photos in Skokie and the North Shore, Park or Home",
+    description: `Natural light family photos from real sessions in Skokie, Wilmette and West Rogers Park, at a park or at home. Family sessions start at $${site.pricing.mini}.`,
     h1: "Family Photography",
     intro:
       "Real connections, real laughter, real love. Family sessions designed to capture your family exactly as you are. Natural light sessions in Skokie, Wilmette, West Rogers Park and across Chicago's North Shore, at a park or at home.",
@@ -44,12 +43,11 @@ const categoryMeta: Record<
     ],
   },
   newborn: {
-    title: "Newborn Photo Gallery, In-Home Sessions",
-    description:
-      "Gentle, natural newborn photography by Tovy Photography. In-home sessions in Skokie, IL capturing the first days with your new baby.",
+    title: "Newborn Photos in Skokie and Chicago, In-Home Sessions",
+    description: `In-home newborn photos from real sessions in Skokie and downtown Chicago, in window light with siblings and parents. Newborn sessions start at $${site.pricing.mini}.`,
     h1: "Newborn Photography",
     intro:
-      "The tiniest toes, the softest yawns, the way they curl into you. Celebrating new life with calm, gentle photography.",
+      "The tiniest toes, the softest yawns, the way they curl into you. Celebrating new life with calm, gentle photography. These sessions were photographed at home, in families' own spaces in Skokie and downtown Chicago.",
     serviceHref: "/sessions/newborn-photography",
     serviceLabel: "Newborn Photography",
     about: [
@@ -63,12 +61,11 @@ const categoryMeta: Record<
     ],
   },
   milestone: {
-    title: "Milestone Photo Gallery, Skokie",
-    description:
-      "Milestone photography by Tovy Photography: birthdays, upsherins, first haircuts and engagements in Skokie, IL and Chicago's North Shore.",
+    title: "Milestone Photos: Birthdays, First Haircuts, Engagements",
+    description: `A first haircut, a birthday and an engagement, photographed at home, at a family celebration and at Garfield Park Conservatory. Sessions start at $${site.pricing.mini}.`,
     h1: "Milestone Photography",
     intro:
-      "From birthdays and first haircuts to engagements, every milestone deserves to be captured beautifully.",
+      "From birthdays and first haircuts to engagements, every milestone deserves to be captured beautifully. These sessions were photographed at home, at a family celebration, and at the Garfield Park Conservatory in Chicago.",
     serviceHref: "/sessions/milestone-photography",
     serviceLabel: "Milestone Photography",
     about: [
