@@ -493,7 +493,10 @@
     {
       "slug": "rewrite-gallery-categories",
       "type": "rewrite",
-      "status": "queued",
+      "status": "in_review",
+      "branch": "content/rewrite-gallery-categories",
+      "pr": null,
+      "updatedAt": "2026-12-16",
       "phase": 4,
       "primaryKeyword": "newborn photos skokie",
       "target": {
