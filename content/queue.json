@@ -493,7 +493,7 @@
     {
       "slug": "rewrite-gallery-categories",
       "type": "rewrite",
-      "status": "in_review",
+      "status": "published",
       "branch": "content/rewrite-gallery-categories",
       "pr": 93,
       "updatedAt": "2026-12-16",
@@ -506,7 +506,8 @@
       "sourceDraft": null,
       "notes": "From the 2026-11-15 weekly review. Search Console 28 days to 11-12: /gallery/family 43 impressions at 5.2, /gallery/newborn and /gallery/milestone 22 each at 7.0, all with 0 clicks, so the problem is the search snippet, not the rank. Edit only the family, newborn and milestone entries of the category map in this file (leave event alone). For each: rewrite title (60 characters or fewer, brand added by the layout) and description (120 to 155 characters) so the snippet says what the gallery shows, where (Skokie, the North Shore, in-home or outdoor) and that sessions start at site.pricing.mini; the family intro already names towns (PR #49), so leave its intro as is. For newborn and milestone, keep Gabi's intro sentences word for word and append one plain sentence naming where the sessions in that gallery were actually photographed, taken from gallery-data.ts and the entry's own 'about' text (newborn: in-home in Skokie and downtown Chicago; milestone: at home, a family celebration, the Garfield Park Conservatory). Keep h1, about, faqs and serviceHref. Never name a town a gallery was not shot in. In the summary, list the old and new title and description for all three.",
       "addedAt": "2026-11-15",
-      "searchVolume": null
+      "searchVolume": null,
+      "publishedAt": "2026-12-16"
     },
     {
       "slug": "best-maternity-photo-locations-north-shore",
