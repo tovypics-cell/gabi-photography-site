@@ -422,7 +422,11 @@ export default function EngagementPhotographyPage() {
                 <Link href="/sessions/birthday-party-photography" className="text-sage-dark underline underline-offset-4">
                   birthday parties
                 </Link>{" "}
-                and family celebrations: the toasts, the hugs at the door, the
+                and{" "}
+                <Link href="/sessions/family-celebration-photography" className="text-sage-dark underline underline-offset-4">
+                  family celebrations
+                </Link>
+                : the toasts, the hugs at the door, the
                 grandparents meeting the future in-laws, and a few calm
                 portraits of the two of you before the room fills up. A short
                 party fits one of my standard packages, and a longer evening is

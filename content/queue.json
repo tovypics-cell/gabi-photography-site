@@ -781,8 +781,10 @@
       "type": "service",
       "primaryKeyword": "event photographer near me",
       "sourceDraft": null,
-      "status": "queued",
+      "status": "in_review",
+      "branch": "content/family-celebration-photography",
       "pr": null,
+      "updatedAt": "2026-12-17",
       "phase": 3,
       "notes": "Reunions, adult milestone birthdays, baby namings, anniversaries, holiday gatherings. Proof: Bar Mitzvah and upsherin galleries. Quote per event. Do not overlap the mitzvah or birthday pages; link to them.",
       "searchVolume": 1600
