@@ -70,7 +70,8 @@ export default async function ServicePage({ params }: Props) {
     },
     areaServed: serviceAreaNames.map((name) => ({ "@type": "City", name })),
     offers:
-      service === "bar-mitzvah-photography"
+      // Events are quoted per celebration, so these pages carry no starting price.
+      service === "bar-mitzvah-photography" || service === "family-celebration-photography"
         ? undefined
         : {
             "@type": "Offer",

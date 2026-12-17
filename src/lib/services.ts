@@ -956,6 +956,7 @@ export const services: Record<string, ServicePage> = {
       { label: "Bar Mitzvah Photo Timeline", href: "/blog/bar-mitzvah-photo-timeline" },
       { label: "Milestone Photography", href: "/sessions/milestone-photography" },
       { label: "Birthday Party Photography", href: "/sessions/birthday-party-photography" },
+      { label: "Family Celebration Photography", href: "/sessions/family-celebration-photography" },
       { label: "What Is an Upsherin?", href: "/blog/what-is-an-upsherin" },
       { label: "Planning a Hanukkah Photoshoot", href: "/blog/hanukkah-family-photoshoot" },
       { label: "Sessions and Pricing", href: "/sessions" },
@@ -1236,6 +1237,7 @@ export const services: Record<string, ServicePage> = {
     ],
     related: [
       { label: "Family Photography", href: "/sessions/family-photography" },
+      { label: "Family Celebration Photography", href: "/sessions/family-celebration-photography" },
       { label: "What to Wear for Family Photos", href: "/blog/what-to-wear-family-photo-session" },
       { label: "Best Family Photo Locations in Skokie", href: "/blog/best-family-photo-locations-skokie-north-shore" },
       { label: "Sessions and Pricing", href: "/sessions" },
@@ -1496,6 +1498,7 @@ export const services: Record<string, ServicePage> = {
       { label: "First Birthday Photoshoot", href: "/sessions/first-birthday-photography" },
       { label: "Cake Smash Photography", href: "/sessions/cake-smash-photography" },
       { label: "Bar and Bat Mitzvahs", href: "/sessions/bar-mitzvah-photography" },
+      { label: "Family Celebration Photography", href: "/sessions/family-celebration-photography" },
       { label: "What Is an Upsherin?", href: "/blog/what-is-an-upsherin" },
       { label: "View the Milestone Gallery", href: "/gallery/milestone" },
       { label: "Sessions and Pricing", href: "/sessions" },
@@ -1945,6 +1948,161 @@ export const services: Record<string, ServicePage> = {
       button: "Plan a Christmas Mini",
     },
     serviceType: "Family Photography",
+  },
+  "family-celebration-photography": {
+    slug: "family-celebration-photography",
+    shortName: "Family Celebrations",
+    title: "Skokie Event Photographer for Family Celebrations",
+    description:
+      "Event photographer in Skokie and Chicago's North Shore for reunions, baby namings, anniversaries, milestone birthdays and holidays. Quoted per event.",
+    eyebrow: "Skokie and Chicago North Shore",
+    h1: "Family Celebration and Event Photography",
+    tagline: "Everyone you love in one room, and photos of it that you get to be in too.",
+    heroImage: "/photos/stolberg-bar-mitzvah/04-men-carrying-noam.jpg",
+    heroAlt: "Five smiling men in front of a Torah ark holding the Bar Mitzvah boy in their arms at a family celebration",
+    featureImage: {
+      src: "/photos/stolberg-bar-mitzvah/02-family-portrait-ark.jpg",
+      alt: "Parents with their son and two daughters, all dressed in navy, in front of the Torah ark at his Bar Mitzvah",
+      width: 1333,
+      height: 2000,
+    },
+    cardBlurb: "Reunions, baby namings, anniversaries and holiday gatherings photographed in {town} and nearby.",
+    intro: [
+      {
+        heading: "Looking for an event photographer near me in Skokie or the North Shore?",
+        paragraphs: [
+          "I am Gabi, an event photographer in Skokie, and I offer coverage of family celebrations at homes, synagogues, restaurants and party rooms in Skokie, Evanston, Wilmette and Chicago's North Shore. Coverage is quoted per event, based on the hours you want and the plan for the day.",
+          "If you typed \"event photographer near me\" because your family is finally getting together, this page is for you: a reunion, a baby naming, an anniversary, a parent's big birthday, a holiday with everyone at the table. I photograph families, so I look at a party the way a family does. Who came the farthest. Who always ends up in the kitchen together. Which cousin the little ones follow around.",
+        ],
+      },
+      {
+        heading: "What kinds of family celebrations do you photograph?",
+        paragraphs: [
+          "I offer coverage for family reunions, baby namings, anniversary parties, adult milestone birthdays and holiday gatherings. Families are the heart of my work, and that is true of the events I take on too.",
+          "You can see two celebrations in my galleries. Noam's Bar Mitzvah has the family portraits at the ark, a group of men holding him up in their arms, and the small details of the party, down to the monogrammed napkins. Shilo's third birthday has an upsherin, a first haircut, in the middle of the party, with a grandmother holding the lock of hair. Those are the photos I would look for at your celebration too.",
+          "Bar and Bat Mitzvahs and birthday parties each have their own page, because they run on their own schedule. Both are linked at the bottom of this one.",
+        ],
+      },
+      {
+        heading: "How does photography work at a baby naming, reunion or anniversary?",
+        paragraphs: [
+          "A baby naming is short, so I ask ahead who will hold the baby, who will speak and where everyone will stand. If it is part of a Shabbat service, ask your synagogue whether photography is allowed. When it is not, we can take the family portraits on another day.",
+          "A reunion needs the whole group early, before people drift toward the food. After that come the smaller groups, the grandparents with the grandchildren, and plenty of time for the conversations that go on around them.",
+          "At an anniversary party, I start with a few quiet photos of the couple before the guests arrive. Then I watch for the toast, and for the faces of the people listening to it.",
+          "At a holiday gathering, I come for the part of the day you most want to remember, whether that is the cooking, the candles or the table once everyone sits down. If your family does not use cameras on the holiday itself, we can choose a different day while everyone is still in town.",
+        ],
+      },
+      {
+        heading: "Do we need event coverage or a family session?",
+        paragraphs: [
+          "Choose event coverage if you want the party itself: the guests, the speeches, the food, the hugs at the door. Choose a family session if what you really want is one good photo of everybody, plus each household on its own.",
+          "If the group photo is the goal, my extended family session is the simpler choice, and it uses my standard packages. If you want both, tell me, and I will plan portraits at the start of the celebration.",
+        ],
+      },
+    ],
+    includes: {
+      heading: "What you get",
+      items: [
+        { label: "A plan before the day", text: "the schedule, the room, and the moments you do not want missed" },
+        { label: "A list of family groupings", text: "so grandparents, siblings and out-of-town cousins are all in the photos" },
+        { label: "Coverage of the celebration", text: "arrivals, toasts, traditions, and the quiet conversations in between" },
+        { label: "The details", text: "the table, the cake, the old photographs someone brought to pass around" },
+        { label: "Professionally edited images", text: "delivered in a private online gallery you can share with the whole family" },
+        { label: "Full print rights", text: "for albums, prints and gifts" },
+      ],
+    },
+    why: {
+      heading: "What makes family celebration photos work",
+      items: [
+        {
+          title: "Give me one person who knows everyone.",
+          body: "An aunt or a cousin who can call people over by name makes the group photos go quickly, and you can stay with your guests.",
+        },
+        {
+          title: "Grandparents come first.",
+          body: "I photograph the oldest and the youngest in the family early, while they are comfortable and rested. I bring the group to their chair if that is easier than asking them to stand.",
+        },
+        {
+          title: "Tell me about the toast before it starts.",
+          body: "I want to be in place before the first word, with a clear view of the person speaking and the person they are speaking about.",
+        },
+        {
+          title: "Turn on the lights you would turn on for company.",
+          body: "Restaurants and living rooms get dim in the evening. Tell me about the room ahead of time, and we can choose a bright corner or a window for the family photos.",
+        },
+        {
+          title: "Let me know what is tender.",
+          body: "Someone may be missing this year, or two relatives may be better off in separate photos. A quiet word before the day helps me be thoughtful about it.",
+        },
+      ],
+    },
+    pricing: {
+      heading: "How much does an event photographer cost?",
+      text: `I quote family celebrations per event as a Tailored session, based on the hours of coverage, the schedule and the number of locations. If you only want portraits before or after the party, those use my standard packages, starting at $300. ${pricingNote}`,
+    },
+    faqHeading: "Common questions about event photography",
+    faqs: [
+      {
+        question: "How do I find an event photographer near me for a family party?",
+        answer:
+          "Look for someone whose galleries show real families at real celebrations, then ask how they handle the group photos and the light in your space. I am based in Skokie and available for family celebrations there and in Evanston, Wilmette, Lincolnwood and across Chicago's North Shore.",
+      },
+      {
+        question: "How much does an event photographer cost for a family celebration?",
+        answer:
+          "I quote each celebration on the hours of coverage, the schedule and the number of locations. Send me the date, the place and a rough plan and I will reply with a quote. Portraits before or after the party use my standard packages, starting at $300.",
+      },
+      {
+        question: "Do you photograph baby namings?",
+        answer:
+          "Yes, I offer baby naming photography at home, at a synagogue or at a restaurant. If the naming is part of a Shabbat service, check with your synagogue about photography first. If it is not allowed, we can plan family portraits for another day.",
+      },
+      {
+        question: "Can you photograph a family reunion?",
+        answer:
+          "Yes, I offer reunion coverage. The plan is the whole group early, then the smaller family groups, and then the day as it happens. If you only want the group portraits and not the party, an extended family session is the better fit.",
+      },
+      {
+        question: "Do you photograph anniversary parties and adult milestone birthdays?",
+        answer:
+          "Yes. I plan both around a few portraits before the guests arrive, a short list of family and friend groupings, and the toast. Coverage is quoted per event.",
+      },
+      {
+        question: "Can you photograph a small family gathering at home?",
+        answer:
+          "Yes, a celebration does not have to be big to be worth photographing. For a small gathering, a standard session may be all you need, and I will tell you if I think so when you send me the plan.",
+      },
+    ],
+    proof: [
+      {
+        title: "Bar Mitzvah at the synagogue",
+        href: "/gallery/event/stolberg-bar-mitzvah-noam",
+        blurb: "Noam's Bar Mitzvah, with the family at the ark and the details of the celebration.",
+      },
+      {
+        title: "Birthday party and first haircut celebration",
+        href: "/gallery/milestone/shilo-3rd-birthday-upshirin",
+        blurb: "Shilo's farm-themed third birthday, with an upsherin in the middle of the party.",
+      },
+      {
+        title: "In-home family session in West Rogers Park",
+        href: "/gallery/family/west-rogers-park-9-month-family-session",
+        blurb: "A family session at home, for a baby's nine-month milestone.",
+      },
+    ],
+    related: [
+      { label: "Bar and Bat Mitzvah Photography", href: "/sessions/bar-mitzvah-photography" },
+      { label: "Birthday Party Photography", href: "/sessions/birthday-party-photography" },
+      { label: "Extended Family Photography", href: "/sessions/extended-family-photography" },
+      { label: "View the Event Gallery", href: "/gallery/event" },
+      { label: "Sessions and Pricing", href: "/sessions" },
+    ],
+    cta: {
+      heading: "Is your family getting together?",
+      text: "Send me the date, the place and a rough plan for the day, and tell me who is coming. I will reply with a quote and some ideas for the photos.",
+      button: "Request a Quote",
+    },
+    serviceType: "Event Photography",
   },
 };
 
