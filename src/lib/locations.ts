@@ -568,23 +568,46 @@ export const locationPages: Record<string, LocationPage> = {
 
   northbrook: {
     slug: "northbrook",
-    updated: "2026-10-28",
+    updated: "2026-12-21",
     name: "Northbrook",
-    title: "Northbrook Family and Newborn Photographer",
+    title: "Northbrook Family, Newborn and Maternity Photographer",
     description:
-      "Northbrook family, newborn and maternity photographer. Park, prairie and in-home sessions in natural light near the Chicago Botanic Garden. From $300.",
+      "Newborn, family and maternity photographer for Northbrook, IL on Chicago's North Shore. In-home newborn sessions and park sessions. From $300.",
     h1: "Northbrook Family Photographer",
     heroLabel: "Northbrook Hero Photo",
     intro: [
-      "Tovy Photography photographs families, newborns and expecting parents in Northbrook, IL, in natural light at your home or at Northbrook's parks, prairies and gardens.",
-      "I am based in Skokie, about thirty minutes from Northbrook. A $50 travel fee may apply. If you're curious, just ask!",
+      "Tovy Photography is a newborn, family and maternity photographer serving Northbrook, IL and Chicago's North Shore, with newborn sessions in your own Northbrook home and family and maternity sessions in natural light at Northbrook's parks, prairies and gardens.",
+      `I am based in Skokie, about thirty minutes from Northbrook. Packages start at $${site.pricing.mini}, and my [sessions and pricing page](/sessions) has the full list. A $50 travel fee may apply. If you're curious, just ask!`,
     ],
     content: [
       "Northbrook gives families a lot of choices. Wood Oaks Green Park and Meadowhill Park have the open lawns and mature trees that make golden hour easy. Techny Prairie Park and Fields has tall grass and long sightlines in late summer, and the Village Green in the downtown has a classic small-town feel with a gazebo and old trees.",
+      "Which one fits depends on your kids. Toddlers do well at the Village Green, at Shermer Road and Meadow Road, where the playground and shaded paths give them somewhere to go between photos. Kids who need to run get the hill and the open grass at Wood Oaks Green Park, which also has a small lake, Lake Shermerville. For a wilder look, Somme Prairie Grove off Dundee Road is a forest preserve savanna with narrow dirt footpaths, a better fit for school-age kids than for a stroller. My [family photography page](/sessions/family-photography) explains how a family session runs from start to finish.",
       "The Chicago Botanic Garden is just up the road in Glencoe, and many Northbrook families ask about it. It is a beautiful place for maternity and family photos, and it requires a portrait photography permit for professional sessions. If that is the location you want, we build the permit into the plan.",
-      "For newborn sessions and quiet family mornings, I come to your Northbrook home. Bright family rooms and nurseries are all the studio a newborn session needs.",
     ],
-    landmarks: ["Wood Oaks Green Park", "Meadowhill Park", "Techny Prairie Park and Fields", "Village Green", "Chicago Botanic Garden (nearby, permit required)"],
+    sections: [
+      {
+        heading: "Newborn photos in Northbrook",
+        paragraphs: [
+          "For newborn sessions and quiet family mornings, I come to your Northbrook home. Bright family rooms and nurseries are all the studio a newborn session needs.",
+          "As a newborn photographer for Northbrook families, I work the way I do at home in Skokie. I find the brightest window, turn off the overhead lights and let the baby set the pace, with breaks for feeding and settling whenever they are needed. I have not photographed a newborn session in Northbrook yet, so the newborn galleries further down this page were photographed in a Skokie home and in downtown Chicago. My [newborn photography page](/sessions/newborn-photography) covers timing and what to expect.",
+        ],
+      },
+      {
+        heading: "Maternity photos in Northbrook",
+        paragraphs: [
+          "For maternity photos in Northbrook, we can meet at Techny Prairie Park and Fields in late summer or early fall, when the grass is tall and the evening light sits low. In spring, the Village Green is the gentler choice, with shaded paths, old trees and the gazebo. If you have your heart set on flowers, the Chicago Botanic Garden in Glencoe is the garden option, and we plan its permit ahead of time.",
+          "If you would rather stay in, we can do the whole session at your Northbrook home, in the nursery you are getting ready or beside a bright window, and your partner and older kids are welcome in the photos. My [maternity photography page](/sessions/maternity-photography) explains how those sessions run.",
+        ],
+      },
+    ],
+    landmarks: [
+      "Wood Oaks Green Park",
+      "Meadowhill Park",
+      "Techny Prairie Park and Fields",
+      "Village Green",
+      "Somme Prairie Grove (forest preserve off Dundee Road)",
+      "Chicago Botanic Garden (nearby, permit required)",
+    ],
     why: [
       {
         title: "The Botanic Garden requires a permit for portrait sessions.",
@@ -598,10 +621,23 @@ export const locationPages: Record<string, LocationPage> = {
         title: "Big lawns need a plan for shade.",
         body: "Wood Oaks and Meadowhill are wide open. At golden hour that is perfect. Earlier in the day I keep the family near the tree lines so nobody is squinting.",
       },
+      {
+        title: "Northbrook parks have a rule for commercial photography.",
+        body: "The Northbrook Park District's conduct ordinance has a section on commercial photography, and Somme Prairie Grove belongs to the Forest Preserves of Cook County, which has its own rules. I check what applies to the place and the session we are planning before we book.",
+      },
     ],
     faqs: [
       faqCost("Northbrook"),
-      faqInHome("Northbrook"),
+      {
+        question: "Do you photograph newborns at home in Northbrook?",
+        answer:
+          "Yes. Newborn sessions for Northbrook families happen in your own home, beside the brightest window, and the baby sets the pace. I come to Northbrook homes for family sessions too, and nothing needs to be tidied or styled first.",
+      },
+      {
+        question: "Where can we take maternity photos in Northbrook?",
+        answer:
+          "Techny Prairie Park and Fields is my first suggestion for late summer and early fall, when the grass is tall. The Village Green downtown suits spring, the Chicago Botanic Garden nearby works with a permit, and your Northbrook home or nursery is a good choice in any season.",
+      },
       {
         question: "Where are the best places for family photos in Northbrook?",
         answer:
@@ -612,11 +648,28 @@ export const locationPages: Record<string, LocationPage> = {
         answer:
           "Yes, with a portrait photography permit from the Garden for professional sessions. I will walk you through what it costs and how to reserve it, and I will suggest a Northbrook park alternative if you would rather skip the permit.",
       },
+      {
+        question: "Do I need a permit for family photos in a Northbrook park?",
+        answer:
+          "It depends on the park and the session. The Northbrook Park District's conduct ordinance has a section on commercial photography, so I check what applies before we book. Photos in your own home or backyard do not need a permit.",
+      },
       faqBestTime("Northbrook"),
       faqNewbornTiming,
-      faqBookAhead,
     ],
-    proof: [proofWilmetteKeay, proofSkokieNewborn, proofSkokieLibrary],
+    proof: [
+      {
+        ...proofWilmetteKeay,
+        blurb: "Photographed in Wilmette, my closest family gallery to Northbrook: wooded trails, golden light and a family that came to have fun.",
+      },
+      {
+        ...proofSkokieNewborn,
+        blurb: "Photographed in a Skokie home: baby Billie with her parents and big sisters, in the light from their own windows.",
+      },
+      {
+        ...proofDowntownNewborn,
+        blurb: "Photographed at home in downtown Chicago: baby Henry at one month old, sibling included.",
+      },
+    ],
     nearby: ["glenview", "winnetka", "highland-park", "wilmette"],
     driveNote: "About thirty minutes from Skokie.",
   },

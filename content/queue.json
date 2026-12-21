@@ -527,7 +527,10 @@
     {
       "slug": "rewrite-location-northbrook",
       "type": "rewrite",
-      "status": "queued",
+      "status": "in_review",
+      "branch": "content/rewrite-location-northbrook",
+      "pr": 95,
+      "updatedAt": "2026-12-21",
       "phase": 4,
       "primaryKeyword": "newborn photographer northbrook",
       "target": {
@@ -781,13 +784,14 @@
       "type": "service",
       "primaryKeyword": "event photographer near me",
       "sourceDraft": null,
-      "status": "in_review",
+      "status": "published",
       "branch": "content/family-celebration-photography",
       "pr": 94,
       "updatedAt": "2026-12-17",
       "phase": 3,
       "notes": "Reunions, adult milestone birthdays, baby namings, anniversaries, holiday gatherings. Proof: Bar Mitzvah and upsherin galleries. Quote per event. Do not overlap the mitzvah or birthday pages; link to them.",
-      "searchVolume": 1600
+      "searchVolume": 1600,
+      "publishedAt": "2026-12-17"
     },
     {
       "slug": "rewrite-maternity-when-to-book",
