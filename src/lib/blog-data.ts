@@ -1076,7 +1076,7 @@ export const blogPosts: BlogPost[] = [
 
 <h3>Can you take family photos at the Chicago Botanic Garden?</h3>
 
-<p>Yes, with a photography permit bought in advance. The garden's <a href="https://www.chicagobotanic.org/photography">photography guidelines</a> require a permit for posed sessions, including family portraits, and the <a href="https://www.chicagobotanic.org/photography_permit">permit</a> costs $250.</p>
+<p>Yes, with a photography permit bought in advance. The garden's <a href="https://www.chicagobotanic.org/photography">photography guidelines</a> require a permit for posed sessions, including family portraits, and the <a href="https://www.chicagobotanic.org/photography_permit">permit</a> costs $250. Northbrook families ask me about the garden often, and my <a href="/locations/northbrook">Northbrook page</a> lists the parks close to home that give a similar feel.</p>
 
 <p>The permit covers garden admission for the session and parking for two cars. Groups may not be larger than 20 people. The garden does not allow props, furniture or clothing changes, and pets stay home. So this is the place for one outfit, no blanket setups, and a family that is happy to walk.</p>
 
