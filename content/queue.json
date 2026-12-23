@@ -527,7 +527,7 @@
     {
       "slug": "rewrite-location-northbrook",
       "type": "rewrite",
-      "status": "in_review",
+      "status": "published",
       "branch": "content/rewrite-location-northbrook",
       "pr": 95,
       "updatedAt": "2026-12-21",
@@ -540,7 +540,8 @@
       "sourceDraft": null,
       "notes": "Search Console 2026-09-29 to 10-27: the homepage is about #8 for 'newborn photographer northbrook' and this page about #20. No gallery was shot in Northbrook; the nearest real ones are in Skokie and Wilmette. Follow 'Rewriting a town page' in the writer prompt. 2026-11-15 weekly review: Northbrook was the fourth most visited page on Vercel (8 visitors in 7 days) with no Search Console clicks; 'family photographer northbrook' sits at about 16 on this page. The page already out-writes the local pack winner on text, so the gap is proof and newborn coverage: lead 'proof' with the closest real session to Northbrook (none is shot in Northbrook or Glenview; Wilmette's Keay Nature Center family is the nearest), label it by where it was shot, and give newborn and maternity their own `sections` headings ('Newborn photos in Northbrook', 'Maternity photos in Northbrook'). Do not reuse Evanston's proof order. ChatGPT search test 2026-11-29 (clean runs, gpt-6-2-thinking, ~/tovy-seo/chatgpt-queries/PLAN-2026-11-29.md): for 'family photographer Northbrook'; 'newborn photographer Northbrook IL' (4 runs) ChatGPT returned this town page in 4 of 4 runs and named Tovy in 0; it named Helga Photo & Video (4), Jenny May Stringer Photography (3), Kristin Milito Photography (2), Vanessa E Photography (2) instead. ChatGPT's own searches add 'North Shore' (59% of runs) and 'pricing' (25%) to the town and session words. Keep the title pattern. In the first paragraph name Northbrook, 'Chicago's North Shore' and the starting session price, taken from site.pricing (never a typed number), and link /sessions for the full prices.",
       "addedAt": "2026-10-30",
-      "searchVolume": null
+      "searchVolume": null,
+      "publishedAt": "2026-12-21"
     },
     {
       "slug": "rewrite-homepage",
