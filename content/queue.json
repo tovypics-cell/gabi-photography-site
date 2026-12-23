@@ -548,7 +548,7 @@
       "type": "rewrite",
       "status": "in_review",
       "branch": "content/rewrite-homepage",
-      "pr": null,
+      "pr": 96,
       "updatedAt": "2026-12-23",
       "phase": 4,
       "primaryKeyword": "photographer skokie",
