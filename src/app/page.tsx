@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { localBusinessJsonLd, faqJsonLd, ogImages } from "@/lib/site";
+import { site, localBusinessJsonLd, faqJsonLd, ogImages } from "@/lib/site";
 import { services } from "@/lib/services";
 import Link from "next/link";
 import Image from "next/image";
@@ -79,6 +79,11 @@ export default function HomePage() {
         "I am based in Skokie, IL and photograph throughout Chicago's North Shore: Evanston, Wilmette, Lincolnwood, Morton Grove, Glenview, Niles, Northbrook, Park Ridge, Winnetka, Highland Park, West Rogers Park and the city.",
     },
     {
+      question: "Who is a good family photographer in Skokie?",
+      answer:
+        "I'm Gabi Tovy of Tovy Photography, a family photographer based in Skokie, IL. My sessions are natural light and gently guided, at your home or on location around Skokie and the North Shore, so kids can relax and be themselves. You can look through my family galleries and client reviews to see if my style feels right for your family.",
+    },
+    {
       question: "How much does a photography session cost?",
       answer:
         "Sessions start at $300 for a 30-minute mini session with 10+ edited images. The Classic session is $425 for 60 minutes and 25+ images, and the Full session is $550 for 90 minutes and 40+ images. Every package includes a private online gallery and full print rights. Events are quoted individually.",
@@ -123,6 +128,22 @@ export default function HomePage() {
               Natural, gently guided photography for life&apos;s meaningful moments
             </h2>
           </ScrollReveal>
+          <ScrollReveal animation="fade-up" delay={100}>
+            <p className="text-base md:text-lg leading-relaxed text-charcoal mb-4">
+              Tovy Photography is a family, newborn, maternity and milestone
+              photographer based in Skokie, IL, with in-home and natural light
+              sessions across Skokie, Evanston, Lincolnwood, Wilmette and the
+              North Shore. Sessions start at ${site.pricing.mini}, with edited
+              images and full print rights included.
+            </p>
+            <p className="text-sm md:text-base leading-relaxed text-charcoal-light mb-10">
+              You can read what families say about their sessions in my{" "}
+              <Link href="/testimonials" className="underline underline-offset-4 hover:text-charcoal">
+                client reviews
+              </Link>
+              .
+            </p>
+          </ScrollReveal>
           <ScrollReveal animation="fade-up" delay={150}>
             <p className="text-base md:text-lg leading-relaxed text-charcoal-light mb-6">
               The way your baby curls into your chest. Your toddler&apos;s belly
@@ -141,15 +162,6 @@ export default function HomePage() {
               your everyday life, and capture it so you can hold onto this feeling
               long after your kids have grown and these fleeting days become the
               memories you treasure most.
-            </p>
-          </ScrollReveal>
-          <ScrollReveal animation="fade-up" delay={400}>
-            <p className="text-base md:text-lg leading-relaxed text-charcoal mb-10">
-              Tovy Photography is a family, newborn, maternity and milestone
-              photographer based in Skokie, IL, serving Evanston, Wilmette,
-              Lincolnwood and all of Chicago&apos;s North Shore. Sessions are
-              natural light, gently guided, at your home or on location, and
-              start at $300 with edited images and full print rights included.
             </p>
           </ScrollReveal>
           <ScrollReveal animation="fade-up" delay={450}>

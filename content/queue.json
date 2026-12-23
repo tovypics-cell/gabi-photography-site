@@ -546,7 +546,10 @@
     {
       "slug": "rewrite-homepage",
       "type": "rewrite",
-      "status": "queued",
+      "status": "in_review",
+      "branch": "content/rewrite-homepage",
+      "pr": null,
+      "updatedAt": "2026-12-23",
       "phase": 4,
       "primaryKeyword": "photographer skokie",
       "target": {
