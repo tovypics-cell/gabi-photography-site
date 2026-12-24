@@ -546,7 +546,7 @@
     {
       "slug": "rewrite-homepage",
       "type": "rewrite",
-      "status": "in_review",
+      "status": "published",
       "branch": "content/rewrite-homepage",
       "pr": 96,
       "updatedAt": "2026-12-23",
@@ -559,7 +559,8 @@
       "sourceDraft": null,
       "notes": "From the 2026-11-15 weekly review. Search Console 28 days to 11-12: the homepage had 194 impressions at 11.7 plus 240 on the old http URL at 8.3, and 19 clicks counting http, the most on the site. Queries: 'photographer skokie' 10.6, 'family photographer skokie' 5.5, 'newborn photographer skokie' 3.8. ADDITIVE ONLY, because this page earns the most clicks: keep the title, the hero slideshow, the eyebrow 'Skokie Family & Newborn Photographer', the H1, every existing section in its current order, every sentence Gabi wrote and every existing FAQ. Add two things near the top of the Intro section, under its first H2: (1) a two-sentence citable answer that says Tovy Photography is a family, newborn and maternity photographer based in Skokie, IL, with in-home and natural light sessions across Skokie, Evanston, Lincolnwood, Wilmette and the North Shore, and that sessions start at site.pricing.mini; (2) one short line linking to /testimonials for client reviews. Do not state a review count or a star rating (the Google count changes and is not in site.ts). Add 'Who is a good family photographer in Skokie?' as a homepage FAQ only if no existing FAQ already answers it. No travel-fee wording beyond Gabi's exact sentence. npm run check:pricing and check:headings must pass.",
       "addedAt": "2026-11-15",
-      "searchVolume": null
+      "searchVolume": null,
+      "publishedAt": "2026-12-23"
     },
     {
       "slug": "what-is-an-upsherin",
@@ -578,7 +579,10 @@
     {
       "slug": "rewrite-location-winnetka",
       "type": "rewrite",
-      "status": "queued",
+      "status": "in_review",
+      "branch": "content/rewrite-location-winnetka",
+      "pr": 97,
+      "updatedAt": "2026-12-24",
       "phase": 4,
       "primaryKeyword": "newborn photographer winnetka",
       "target": {

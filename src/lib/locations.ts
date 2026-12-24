@@ -727,23 +727,45 @@ export const locationPages: Record<string, LocationPage> = {
 
   winnetka: {
     slug: "winnetka",
-    updated: "2026-10-28",
+    updated: "2026-12-24",
     name: "Winnetka",
-    title: "Winnetka Family and Newborn Photographer",
-    description:
-      "Winnetka family, newborn and maternity photographer. Beach, Skokie Lagoons and in-home sessions in natural light on the North Shore. Sessions from $300.",
+    title: "Winnetka Family, Newborn and Maternity Photographer",
+    description: `Newborn, family and maternity photographer for Winnetka, IL on Chicago's North Shore. In-home newborn sessions, lakefront and Lagoons photos. From $${site.pricing.mini}.`,
     h1: "Winnetka Family Photographer",
     heroLabel: "Winnetka Hero Photo",
     intro: [
-      "Tovy Photography photographs families, newborns and expecting parents in Winnetka, IL, in natural light at the lakefront, at the Skokie Lagoons, or at home.",
-      "I am based in Skokie, about twenty minutes from Winnetka.",
+      "Tovy Photography is a newborn photographer for Winnetka, IL and Chicago's North Shore, with newborn sessions in your own Winnetka home and family and maternity sessions in natural light at the lakefront, at the Skokie Lagoons, or at home.",
+      `I am based in Skokie, about twenty minutes from Winnetka. Packages start at $${site.pricing.mini}, and my [sessions and pricing page](/sessions) has the full list.`,
     ],
     content: [
       "Winnetka has two very different looks, and both are wonderful. The lakefront at Tower Road Beach and Elder Lane Beach gives you bluffs, water and big sky. The Skokie Lagoons and Crow Island Woods on the west side of the village give you still water, tall trees and quiet trails.",
       "In between, the residential streets around Hubbard Woods and the Village Green are lined with the kind of old trees and brick that photograph beautifully in fall, and Lloyd Park has open lawn by the lake for families with kids who need to run.",
-      "For newborn sessions, I come to your Winnetka home. Big windows and bright nurseries make in-home sessions here easy, and staying home means the baby stays comfortable and the older kids stay themselves.",
+      "For a family session on the lakefront, I usually start in the park at the top of the bluff, where the lawn catches the evening light, and save the sand for the last few minutes. My guide to [outdoor family photo locations on the North Shore](/blog/outdoor-family-photo-locations-north-shore-chicago) covers the summer parking rules at the Winnetka beaches, and my [family photography page](/sessions/family-photography) explains how a session runs from start to finish.",
     ],
-    landmarks: ["Tower Road Beach", "Elder Lane Beach", "Skokie Lagoons", "Crow Island Woods", "Lloyd Park"],
+    sections: [
+      {
+        heading: "Newborn photos in Winnetka",
+        paragraphs: [
+          "For newborn sessions, I come to your Winnetka home. Big windows and bright nurseries make in-home sessions here easy, and staying home means the baby stays comfortable and the older kids stay themselves.",
+          "A newborn session in Winnetka starts wherever the daylight is softest, often the nursery or a family room, and follows the baby from there. I bring only my camera, keep the overhead lights off and wait out every feed and diaper change, so big siblings can wander in and out of the photos without being posed. I have not photographed a newborn in Winnetka yet, so the newborn galleries further down this page come from other families' homes, one of them in Skokie. My [newborn photography page](/sessions/newborn-photography) covers timing and what to expect.",
+        ],
+      },
+      {
+        heading: "Maternity photos in Winnetka",
+        paragraphs: [
+          "For maternity photos in Winnetka, we can meet at Lloyd Park, where the open lawn by the lake gives a long dress room to move in the evening breeze. The Skokie Lagoons are the quieter choice, with still water and tall trees on the west side of the village. Tower Road Beach is reached by a long stairway, so late in pregnancy I suggest staying in the park above the bluff rather than walking down to the sand.",
+          "In the colder months, a maternity session at home is the easy choice. We can photograph you in the nursery you are getting ready or beside your brightest window, with your partner and kids if you want them there. My [maternity photography page](/sessions/maternity-photography) explains how those sessions run.",
+        ],
+      },
+    ],
+    landmarks: [
+      "Tower Road Beach (a long stairway down the bluff)",
+      "Elder Lane Beach (listed as closed for the 2026 season)",
+      "Skokie Lagoons (Forest Preserves of Cook County rules apply)",
+      "Crow Island Woods",
+      "Lloyd Park",
+      "Village Green",
+    ],
     why: [
       {
         title: "Winnetka beaches have their own access rules.",
@@ -757,21 +779,47 @@ export const locationPages: Record<string, LocationPage> = {
         title: "The Lagoons are a forest preserve.",
         body: "The Skokie Lagoons are part of the Forest Preserves of Cook County, which has rules for professional photography. I confirm what is needed before we book.",
       },
+      {
+        title: "Elder Lane Beach has been closed for repairs.",
+        body: "The Winnetka Park District listed Elder Lane Beach as closed for the 2026 season. I check its status before we plan a session there, and Lloyd Park or Tower Road give us the lake in the meantime.",
+      },
     ],
     faqs: [
       faqCost("Winnetka"),
-      faqInHome("Winnetka"),
+      {
+        question: "Do you photograph newborns at home in Winnetka?",
+        answer:
+          "Yes. Newborn sessions for Winnetka families happen in your own home, in the room with the softest window light, and the baby sets the pace. I bring only my camera, and your home does not need to be tidy or styled.",
+      },
+      {
+        question: "Where can we take maternity photos in Winnetka?",
+        answer:
+          "Lloyd Park is my first suggestion, for open lawn by the lake and evening light. The Skokie Lagoons are quieter, with still water and tall trees, and your Winnetka home or nursery works in any season.",
+      },
       {
         question: "Where are the best places for family photos in Winnetka?",
         answer:
           "Tower Road Beach and Elder Lane Beach for the lake and bluffs, the Skokie Lagoons and Crow Island Woods for water and trees, Lloyd Park for lawn by the lake, and the streets around Hubbard Woods for fall color.",
       },
+      {
+        question: "Do I need a permit for photos at the Skokie Lagoons or a Winnetka beach?",
+        answer:
+          "It depends on the place. The Skokie Lagoons belong to the Forest Preserves of Cook County, which has rules for professional photography, and the Winnetka Park District sets the rules for its beaches and lakefront parks. I check what applies to the place and date we choose before we book, and a session in your own home needs no permit.",
+      },
       faqBestTime("Winnetka"),
       faqNewbornTiming,
-      faqBookAhead,
-      faqKids,
     ],
-    proof: [proofWilmetteKeay, proofSkokieNewborn, proofSkokieLibrary],
+    proof: [
+      {
+        ...proofWilmetteKeay,
+        blurb: "Photographed at Keay Nature Center in Wilmette, my closest family gallery to Winnetka: tall prairie grass, a pond and a wooden bridge, with the kids leading the way.",
+      },
+      {
+        ...proofHoffmanNewborn,
+        blurb: "Baby Ava at two weeks old, at home by the window with her parents and her big brother and sister.",
+      },
+      proofSweetBabyGirl,
+    ],
     nearby: ["wilmette", "northbrook", "highland-park", "glenview"],
     driveNote: "About twenty minutes from Skokie.",
   },
