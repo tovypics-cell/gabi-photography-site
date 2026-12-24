@@ -579,7 +579,10 @@
     {
       "slug": "rewrite-location-winnetka",
       "type": "rewrite",
-      "status": "queued",
+      "status": "in_review",
+      "branch": "content/rewrite-location-winnetka",
+      "pr": null,
+      "updatedAt": "2026-12-24",
       "phase": 4,
       "primaryKeyword": "newborn photographer winnetka",
       "target": {

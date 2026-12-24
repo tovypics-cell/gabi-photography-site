@@ -1064,6 +1064,8 @@ export const blogPosts: BlogPost[] = [
 
 <p><strong>Best light:</strong> Morning on the sand, when the sun is over the water. In the evening the beach below the bluff is in shade, so I would start in the park at the top.</p>
 
+<p>For newborn and maternity sessions in the village, my <a href="/locations/winnetka">Winnetka photographer page</a> has the details.</p>
+
 <h2>Glencoe: Beach Drama Meets Garden Variety</h2>
 
 <h3>Is Glencoe Beach a good place for family photos?</h3>
