@@ -788,6 +788,25 @@
       "searchVolume": null
     },
     {
+      "slug": "rewrite-family-photography-2",
+      "type": "rewrite",
+      "primaryKeyword": "north shore family photos",
+      "target": {
+        "url": "/sessions/family-photography",
+        "file": "src/app/sessions/family-photography/page.tsx"
+      },
+      "sourceDraft": null,
+      "status": "queued",
+      "pr": null,
+      "notes": "From the 2026-12-13 weekly review (fix list F-026). Search Console 11-15 to 12-12: 28 impressions at 14.9, 0 clicks. Second pass (the first was PR #18, published 2026-10-06). Google names only two of the searches behind those impressions: 'chicago north shore family photos' at 34.5 and 'family photographer in the chicago north shore' at 26.0, 2 impressions each, so pull the page's Search Console queries again before writing. Answer the North Shore family photos search in the opening summary and link the real family galleries in gallery-data.ts as proof; say she has photographed a place only if gallery-data.ts shows it. Do not aim the page at 'family photographer skokie' (the homepage holds it) and leave the title as it is: retitling the session pages is an open decision for Omer in content/seo-roadmap.md. Keep every FAQ, Gabi's paragraphs and the link to /blog/outdoor-family-photo-locations-north-shore-chicago. Prices only from site.pricing. Set updated to the publish date if the page shows one.",
+      "keep": [
+        "Nobody stands in a line and says cheese."
+      ],
+      "phase": 0,
+      "addedAt": "2026-12-15",
+      "searchVolume": null
+    },
+    {
       "slug": "family-celebration-photography",
       "type": "service",
       "primaryKeyword": "event photographer near me",
