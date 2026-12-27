@@ -9,7 +9,7 @@ export const seoBlogPosts: BlogPost[] = [
     title: "How Much Does Newborn Photography Cost in Chicago and the North Shore?",
     excerpt: "What newborn photography costs with me, why I suggest 60 or 90 minutes for a new baby, what each package includes side by side, and what to check in any quote.",
     date: "2026-09-17",
-    updated: "2026-12-13",
+    updated: "2026-12-27",
     category: "Newborn",
     image: "/photos/parents-newborn-window.jpg",
     imageAlt: "Parents sitting by a bright window holding their newborn baby",
@@ -55,6 +55,10 @@ export const seoBlogPosts: BlogPost[] = [
       {
         question: "How much do maternity and newborn sessions cost together?",
         answer: "There is no separate bundle price. Each session uses the same packages, so two Classic sessions are $850 and a Classic maternity session with a Full newborn session is $975. Booking both means your newborn date is held before the baby arrives.",
+      },
+      {
+        question: "Do you tip a newborn photographer?",
+        answer: "You don't need to tip me. I don't expect it, and it is not something to budget for with a new baby at home. If you would like to leave one anyway, it is appreciated.",
       },
     ],
     content: `
@@ -153,7 +157,7 @@ export const seoBlogPosts: BlogPost[] = [
     title: "How Much Do Family Photos Cost? A North Shore Photographer's Honest Answer",
     excerpt: "What family photos cost with me on Chicago's North Shore, what each package includes and leaves out, which length fits which family, and what two published price guides report.",
     date: "2026-09-16",
-    updated: "2026-12-13",
+    updated: "2026-12-27",
     category: "Tips",
     image: "/photos/family-plaza-swinging.jpg",
     imageAlt: "Parents swinging their toddler between them as two kids run ahead across a brick plaza in Skokie",
@@ -207,6 +211,10 @@ export const seoBlogPosts: BlogPost[] = [
       {
         question: "What costs extra on top of a family session?",
         answer: "Extra time is $100 per 15-minute block, subject to availability. Some parks charge their own photography permit fee, which is set by the park. Albums and wall art are optional. A $50 travel fee may apply. If you're curious, just ask!",
+      },
+      {
+        question: "Do you tip a photographer for family photos?",
+        answer: "With me, a tip is not expected, so you can plan around the package price. If you loved your session and would like to leave something extra, it is always appreciated.",
       },
     ],
     content: `
@@ -497,7 +505,7 @@ export const seoBlogPosts: BlogPost[] = [
     title: "How Much Does an Engagement Photoshoot Cost in Chicago?",
     excerpt: "What an engagement photoshoot costs in Chicago according to four published guides, what three popular locations charge for a permit, what my $300 to $550 sessions include, and when to use your wedding photographer's session instead.",
     date: "2026-09-22",
-    updated: "2026-12-13",
+    updated: "2026-12-27",
     category: "Tips",
     image: "/photos/garfield-park-conservatory-engagement/cover-bench.jpg",
     imageAlt: "Engaged couple relaxing on a wooden bench surrounded by ferns at Garfield Park Conservatory in Chicago",
@@ -542,6 +550,10 @@ export const seoBlogPosts: BlogPost[] = [
       {
         question: "Should we use the engagement session our wedding photographer includes?",
         answer: "Yes, if they include one. You have already paid for it, and time in front of their camera before the wedding is useful. A separate session makes sense when your photographer does not offer one, lives far away, or you want photos before you have chosen a wedding photographer.",
+      },
+      {
+        question: "Do you tip your engagement photographer?",
+        answer: "Not with me, unless you want to. I don't expect a tip on an engagement session, so plan around the package price. A tip is appreciated if you choose to give one.",
       },
     ],
     content: `
@@ -663,7 +675,7 @@ export const seoBlogPosts: BlogPost[] = [
     title: "How Much Does a Maternity Photoshoot Cost in Chicago?",
     excerpt: "What a maternity photoshoot costs in Chicago according to a published 2026 guide, what my $300 to $550 sessions include, and which length fits which plan.",
     date: "2026-09-22",
-    updated: "2026-12-13",
+    updated: "2026-12-27",
     category: "Maternity",
     image: "/photos/maternity-side-profile-bw.jpg",
     imageAlt: "Black and white maternity portrait of an expecting mother in profile, one hand on her belly",
@@ -705,6 +717,10 @@ export const seoBlogPosts: BlogPost[] = [
       {
         question: "How much do maternity and newborn sessions cost together?",
         answer: "There is no separate bundle price. Each session uses the standard packages, so two Classic sessions are $850 and a Classic maternity session with a Full newborn session is $975. I hold both dates when you book the first.",
+      },
+      {
+        question: "Do you tip a maternity photographer?",
+        answer: "I don't expect a tip for a maternity session. The package price is what you plan for, and anything you choose to add is appreciated.",
       },
     ],
     content: `
