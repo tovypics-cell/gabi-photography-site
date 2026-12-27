@@ -641,7 +641,7 @@
     {
       "slug": "rewrite-location-glenview",
       "type": "rewrite",
-      "status": "queued",
+      "status": "hold",
       "phase": 4,
       "primaryKeyword": "family photographer glenview",
       "target": {
@@ -649,7 +649,7 @@
         "url": "/locations/glenview"
       },
       "sourceDraft": null,
-      "notes": "Google had not discovered this URL as of 2026-10-30. Search Console 2026-09-29 to 10-27: 'family photographer glenview' (homepage #28 to #41), 'newborn photographer glenview' (homepage about #18) and 'maternity photographer glenview' show impressions. No gallery was shot in Glenview; the nearest real ones are in Skokie and Wilmette. Follow 'Rewriting a town page' in the writer prompt. ChatGPT search test 2026-11-29 (clean runs, gpt-6-2-thinking, ~/tovy-seo/chatgpt-queries/PLAN-2026-11-29.md): for 'We just had a baby in Glenview. Which newborn photographers do people around here actually recommend?' (2 runs) ChatGPT returned this town page in 0 of 2 runs and named Tovy in 0; it named Kristin Milito Photography (2), Beth Healy Photography (2), Vanessa E Photography (2), Helga Photo & Video (1) instead. ChatGPT's own searches add 'North Shore' (59% of runs) and 'pricing' (25%) to the town and session words. Keep the title pattern. In the first paragraph name Glenview, 'Chicago's North Shore' and the starting session price, taken from site.pricing (never a typed number), and link /sessions for the full prices. The page did not come back in either Glenview run (the Evanston page also came back in 0 of 8 Evanston runs); both were sent to IndexNow 2026-11-29.",
+      "notes": "On hold 2026-12-27: town page rewrites are paused. Town pages went from about position 9 to 27 since October (Search Console, Mondays left out), and the first rewrites (Highland Park, Evanston) have not recovered. Set status back to queued to release. Google had not discovered this URL as of 2026-10-30. Search Console 2026-09-29 to 10-27: 'family photographer glenview' (homepage #28 to #41), 'newborn photographer glenview' (homepage about #18) and 'maternity photographer glenview' show impressions. No gallery was shot in Glenview; the nearest real ones are in Skokie and Wilmette. Follow 'Rewriting a town page' in the writer prompt. ChatGPT search test 2026-11-29 (clean runs, gpt-6-2-thinking, ~/tovy-seo/chatgpt-queries/PLAN-2026-11-29.md): for 'We just had a baby in Glenview. Which newborn photographers do people around here actually recommend?' (2 runs) ChatGPT returned this town page in 0 of 2 runs and named Tovy in 0; it named Kristin Milito Photography (2), Beth Healy Photography (2), Vanessa E Photography (2), Helga Photo & Video (1) instead. ChatGPT's own searches add 'North Shore' (59% of runs) and 'pricing' (25%) to the town and session words. Keep the title pattern. In the first paragraph name Glenview, 'Chicago's North Shore' and the starting session price, taken from site.pricing (never a typed number), and link /sessions for the full prices. The page did not come back in either Glenview run (the Evanston page also came back in 0 of 8 Evanston runs); both were sent to IndexNow 2026-11-29.",
       "addedAt": "2026-10-30",
       "searchVolume": null
     },
@@ -670,7 +670,7 @@
     {
       "slug": "rewrite-location-park-ridge",
       "type": "rewrite",
-      "status": "queued",
+      "status": "hold",
       "phase": 4,
       "primaryKeyword": "newborn photographer park ridge",
       "target": {
@@ -678,7 +678,7 @@
         "url": "/locations/park-ridge"
       },
       "sourceDraft": null,
-      "notes": "Google had not discovered this URL as of 2026-10-30. Search Console 2026-09-29 to 10-27: the homepage is about #24 for 'newborn photographer park ridge'. No gallery was shot in Park Ridge; the nearest real ones are in Skokie. Keep the cost FAQ's travel sentence as written and add no other travel-fee claim. Follow 'Rewriting a town page' in the writer prompt. ChatGPT search test 2026-11-29 (clean runs, gpt-6-2-thinking, ~/tovy-seo/chatgpt-queries/PLAN-2026-11-29.md): for 'family photographer Park Ridge IL' (2 runs) ChatGPT returned this town page in 2 of 2 runs and named Tovy in 0; it named Beth Healy Photography (2), Crystal Parenti Photography (2), Lauren Frye Photography (2), Spilt Coffee Photography Studio, LLC (2) instead. ChatGPT's own searches add 'North Shore' (59% of runs) and 'pricing' (25%) to the town and session words. Keep the title pattern. In the first paragraph name Park Ridge, 'Chicago's North Shore' and the starting session price, taken from site.pricing (never a typed number), and link /sessions for the full prices.",
+      "notes": "On hold 2026-12-27: town page rewrites are paused. Town pages went from about position 9 to 27 since October (Search Console, Mondays left out), and the first rewrites (Highland Park, Evanston) have not recovered. Set status back to queued to release. Google had not discovered this URL as of 2026-10-30. Search Console 2026-09-29 to 10-27: the homepage is about #24 for 'newborn photographer park ridge'. No gallery was shot in Park Ridge; the nearest real ones are in Skokie. Keep the cost FAQ's travel sentence as written and add no other travel-fee claim. Follow 'Rewriting a town page' in the writer prompt. ChatGPT search test 2026-11-29 (clean runs, gpt-6-2-thinking, ~/tovy-seo/chatgpt-queries/PLAN-2026-11-29.md): for 'family photographer Park Ridge IL' (2 runs) ChatGPT returned this town page in 2 of 2 runs and named Tovy in 0; it named Beth Healy Photography (2), Crystal Parenti Photography (2), Lauren Frye Photography (2), Spilt Coffee Photography Studio, LLC (2) instead. ChatGPT's own searches add 'North Shore' (59% of runs) and 'pricing' (25%) to the town and session words. Keep the title pattern. In the first paragraph name Park Ridge, 'Chicago's North Shore' and the starting session price, taken from site.pricing (never a typed number), and link /sessions for the full prices.",
       "addedAt": "2026-10-30",
       "searchVolume": null
     },
@@ -716,7 +716,7 @@
     {
       "slug": "rewrite-location-wilmette",
       "type": "rewrite",
-      "status": "queued",
+      "status": "hold",
       "phase": 4,
       "primaryKeyword": "newborn photographer wilmette",
       "target": {
@@ -724,7 +724,7 @@
         "url": "/locations/wilmette"
       },
       "sourceDraft": null,
-      "notes": "Google had not discovered this URL as of 2026-10-30 (URL Inspection: unknown to Google). Search Console 2026-09-29 to 10-27: the homepage is about #3.7 for 'newborn photographer wilmette' (11 impressions). Wilmette has a real session: the Keay Nature Center family gallery. Lead the proof with it; 'I photographed' is allowed for it. Gillson Park is queued as its own guide, so mention it in a sentence, not a section. Follow 'Rewriting a town page' in the writer prompt. AI answers 2026-11-04 (OpenSEO tracker): for 'newborn photographer in Winnetka or Wilmette IL' only Gemini named Tovy and AI answers cited joannasopelphotography.com/wilmette-newborn-photographer/ and kristinmilitophotography.com/wilmette-photographer/ three times each; for 'family photographer in Wilmette IL' Gemini named Tovy and tovyphotography.com/locations/wilmette was cited once. The cited pages are single-town pages whose title and first sentence say 'Wilmette newborn photographer'. Make the H1 subtitle and the citable summary answer 'newborn photographer in Wilmette' directly with the Keay Nature Center session as proof. Never name or compare other photographers on the page. ChatGPT search test 2026-11-29 (clean runs, gpt-6-2-thinking, ~/tovy-seo/chatgpt-queries/PLAN-2026-11-29.md): for 'family photographer Wilmette'; 'lifestyle newborn photographer Wilmette'; 'top rated family photographer near Wilmette on Google' (6 runs) ChatGPT returned this town page in 4 of 6 runs and named Tovy in 0; it named Nicole Jones Photography (6), Coconut Dolly Photography (3), Soling Photography (3), REL Portraits (3) instead. ChatGPT's own searches add 'North Shore' (59% of runs) and 'pricing' (25%) to the town and session words. Keep the title pattern. In the first paragraph name Wilmette, 'Chicago's North Shore' and the starting session price, taken from site.pricing (never a typed number), and link /sessions for the full prices.",
+      "notes": "On hold 2026-12-27: town page rewrites are paused. Town pages went from about position 9 to 27 since October (Search Console, Mondays left out), and the first rewrites (Highland Park, Evanston) have not recovered. Set status back to queued to release. Google had not discovered this URL as of 2026-10-30 (URL Inspection: unknown to Google). Search Console 2026-09-29 to 10-27: the homepage is about #3.7 for 'newborn photographer wilmette' (11 impressions). Wilmette has a real session: the Keay Nature Center family gallery. Lead the proof with it; 'I photographed' is allowed for it. Gillson Park is queued as its own guide, so mention it in a sentence, not a section. Follow 'Rewriting a town page' in the writer prompt. AI answers 2026-11-04 (OpenSEO tracker): for 'newborn photographer in Winnetka or Wilmette IL' only Gemini named Tovy and AI answers cited joannasopelphotography.com/wilmette-newborn-photographer/ and kristinmilitophotography.com/wilmette-photographer/ three times each; for 'family photographer in Wilmette IL' Gemini named Tovy and tovyphotography.com/locations/wilmette was cited once. The cited pages are single-town pages whose title and first sentence say 'Wilmette newborn photographer'. Make the H1 subtitle and the citable summary answer 'newborn photographer in Wilmette' directly with the Keay Nature Center session as proof. Never name or compare other photographers on the page. ChatGPT search test 2026-11-29 (clean runs, gpt-6-2-thinking, ~/tovy-seo/chatgpt-queries/PLAN-2026-11-29.md): for 'family photographer Wilmette'; 'lifestyle newborn photographer Wilmette'; 'top rated family photographer near Wilmette on Google' (6 runs) ChatGPT returned this town page in 4 of 6 runs and named Tovy in 0; it named Nicole Jones Photography (6), Coconut Dolly Photography (3), Soling Photography (3), REL Portraits (3) instead. ChatGPT's own searches add 'North Shore' (59% of runs) and 'pricing' (25%) to the town and session words. Keep the title pattern. In the first paragraph name Wilmette, 'Chicago's North Shore' and the starting session price, taken from site.pricing (never a typed number), and link /sessions for the full prices.",
       "addedAt": "2026-10-30",
       "searchVolume": null
     },
@@ -745,7 +745,7 @@
     {
       "slug": "rewrite-location-morton-grove",
       "type": "rewrite",
-      "status": "queued",
+      "status": "hold",
       "phase": 4,
       "primaryKeyword": "family photographer morton grove",
       "target": {
@@ -753,14 +753,14 @@
         "url": "/locations/morton-grove"
       },
       "sourceDraft": null,
-      "notes": "Search Console 2026-09-29 to 10-27: indexed, 42 impressions at about #6 and 2 clicks. No gallery was shot in Morton Grove; it borders Skokie, so the Skokie galleries are the nearest real proof. Follow 'Rewriting a town page' in the writer prompt.",
+      "notes": "On hold 2026-12-27: town page rewrites are paused. Town pages went from about position 9 to 27 since October (Search Console, Mondays left out), and the first rewrites (Highland Park, Evanston) have not recovered. Set status back to queued to release. Search Console 2026-09-29 to 10-27: indexed, 42 impressions at about #6 and 2 clicks. No gallery was shot in Morton Grove; it borders Skokie, so the Skokie galleries are the nearest real proof. Follow 'Rewriting a town page' in the writer prompt.",
       "addedAt": "2026-10-30",
       "searchVolume": null
     },
     {
       "slug": "rewrite-location-niles",
       "type": "rewrite",
-      "status": "queued",
+      "status": "hold",
       "phase": 4,
       "primaryKeyword": "family photographer niles",
       "target": {
@@ -768,14 +768,14 @@
         "url": "/locations/niles"
       },
       "sourceDraft": null,
-      "notes": "Google had not discovered this URL as of 2026-10-30, so there is no Search Console data. No gallery was shot in Niles; it borders Skokie, so the Skokie galleries are the nearest real proof. Follow 'Rewriting a town page' in the writer prompt.",
+      "notes": "On hold 2026-12-27: town page rewrites are paused. Town pages went from about position 9 to 27 since October (Search Console, Mondays left out), and the first rewrites (Highland Park, Evanston) have not recovered. Set status back to queued to release. Google had not discovered this URL as of 2026-10-30, so there is no Search Console data. No gallery was shot in Niles; it borders Skokie, so the Skokie galleries are the nearest real proof. Follow 'Rewriting a town page' in the writer prompt.",
       "addedAt": "2026-10-30",
       "searchVolume": null
     },
     {
       "slug": "rewrite-location-lincolnwood",
       "type": "rewrite",
-      "status": "queued",
+      "status": "hold",
       "phase": 4,
       "primaryKeyword": "newborn photographer lincolnwood",
       "target": {
@@ -783,7 +783,7 @@
         "url": "/locations/lincolnwood"
       },
       "sourceDraft": null,
-      "notes": "Google had not discovered this URL as of 2026-10-30. Search Console 2026-09-29 to 10-27: the homepage is #1 and the newborn page #7 for 'newborn photographer lincolnwood'. No gallery was shot in Lincolnwood; it borders Skokie, so the Skokie galleries are the nearest real proof. Keep Gabi's legacy sentences word for word. Follow 'Rewriting a town page' in the writer prompt. ChatGPT search test 2026-11-29 (clean runs, gpt-6-2-thinking, ~/tovy-seo/chatgpt-queries/PLAN-2026-11-29.md): for 'family photographer Lincolnwood IL' (2 runs) ChatGPT returned this town page in 2 of 2 runs and named Tovy in 0; it named REL Portraits (2), Erin Drewitz Photography (2), Jessica Kaplan Photography (1), Justina Lee Photography (1) instead. ChatGPT's own searches add 'North Shore' (59% of runs) and 'pricing' (25%) to the town and session words. Keep the title pattern. In the first paragraph name Lincolnwood, 'Chicago's North Shore' and the starting session price, taken from site.pricing (never a typed number), and link /sessions for the full prices.",
+      "notes": "On hold 2026-12-27: town page rewrites are paused. Town pages went from about position 9 to 27 since October (Search Console, Mondays left out), and the first rewrites (Highland Park, Evanston) have not recovered. Set status back to queued to release. Google had not discovered this URL as of 2026-10-30. Search Console 2026-09-29 to 10-27: the homepage is #1 and the newborn page #7 for 'newborn photographer lincolnwood'. No gallery was shot in Lincolnwood; it borders Skokie, so the Skokie galleries are the nearest real proof. Keep Gabi's legacy sentences word for word. Follow 'Rewriting a town page' in the writer prompt. ChatGPT search test 2026-11-29 (clean runs, gpt-6-2-thinking, ~/tovy-seo/chatgpt-queries/PLAN-2026-11-29.md): for 'family photographer Lincolnwood IL' (2 runs) ChatGPT returned this town page in 2 of 2 runs and named Tovy in 0; it named REL Portraits (2), Erin Drewitz Photography (2), Jessica Kaplan Photography (1), Justina Lee Photography (1) instead. ChatGPT's own searches add 'North Shore' (59% of runs) and 'pricing' (25%) to the town and session words. Keep the title pattern. In the first paragraph name Lincolnwood, 'Chicago's North Shore' and the starting session price, taken from site.pricing (never a typed number), and link /sessions for the full prices.",
       "addedAt": "2026-10-30",
       "searchVolume": null
     },
@@ -805,7 +805,7 @@
     {
       "slug": "rewrite-location-west-rogers-park",
       "type": "rewrite",
-      "status": "queued",
+      "status": "hold",
       "phase": 4,
       "primaryKeyword": "family photographer west rogers park",
       "target": {
@@ -813,7 +813,7 @@
         "url": "/locations/west-rogers-park"
       },
       "sourceDraft": null,
-      "notes": "West Rogers Park has a real session: the in-home 9-month family gallery. Lead the proof with it; 'I photographed' is allowed for it. Search Console 2026-09-29 to 10-27: 3 impressions at about #40. The upsherin and Bar Mitzvah galleries are relevant proof here too; describe them by where they were actually shot. Follow 'Rewriting a town page' in the writer prompt.",
+      "notes": "On hold 2026-12-27: town page rewrites are paused. Town pages went from about position 9 to 27 since October (Search Console, Mondays left out), and the first rewrites (Highland Park, Evanston) have not recovered. Set status back to queued to release. West Rogers Park has a real session: the in-home 9-month family gallery. Lead the proof with it; 'I photographed' is allowed for it. Search Console 2026-09-29 to 10-27: 3 impressions at about #40. The upsherin and Bar Mitzvah galleries are relevant proof here too; describe them by where they were actually shot. Follow 'Rewriting a town page' in the writer prompt.",
       "addedAt": "2026-10-30",
       "searchVolume": null
     },
