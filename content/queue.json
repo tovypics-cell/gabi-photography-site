@@ -595,6 +595,50 @@
       "searchVolume": null
     },
     {
+      "slug": "rewrite-proposal-photography-2",
+      "type": "rewrite",
+      "primaryKeyword": "proposal photographer chicago",
+      "target": {
+        "file": "src/lib/services.ts",
+        "url": "/sessions/proposal-photography"
+      },
+      "sourceDraft": null,
+      "status": "queued",
+      "pr": null,
+      "phase": 3,
+      "addedAt": "2026-12-27",
+      "notes": "Approved by Omer 2026-12-27. SMALL edit, not a full rewrite: the page is climbing for this search (Chicago mobile #25 to #19 between checks, last 2026-12-20), so keep the URL, title, every FAQ and every existing paragraph except as listed here. Confirmed by Omer 2026-12-27: Gabi has photographed three real proposals, two in the Lincoln Park area of Chicago and one on a beach in Evanston. This note is the confirmation CLAUDE.md asks for, so 'I have photographed proposals in the Lincoln Park area and on a beach in Evanston' is allowed even though gallery-data.ts has no proposal gallery, and it replaces the older 'never say Gabi has photographed a proposal' note. Say nothing more about them than that: do not name the exact spot, the beach, the couple, the date, the season or the weather, and do not describe what happened, because none of that is known. No photos of them are on the site, so never caption a photo as a proposal. Changes: (1) h1 becomes 'Proposal Photographer for Chicago and the North Shore'. (2) Add the real experience in one sentence to the first intro section, and once more where the 'Where to propose' section talks about Lincoln Park or Evanston. (3) Make pricing.heading the literal question 'How much does a proposal photographer cost in Chicago?' (90 US searches a month for 'proposal photographer cost') and expand pricing.text: what each package covers for a proposal (the wait, the moment, the portraits), with prices only from site.pricing. The FAQ with that same question must then be reworded so the question does not appear twice on the page (for example 'Which package is best for a proposal?'), keeping its facts. An outside price range is optional: use one only if you open two published sources and link both, and never name or compare a Chicago photographer. (4) If /blog/best-places-to-propose-in-chicago exists by then, link it from the 'Where to propose' section; if not, that post adds the link itself. Do not add travel-fee wording.",
+      "searchVolume": 320
+    },
+    {
+      "slug": "rewrite-engagement-photography-2",
+      "type": "rewrite",
+      "primaryKeyword": "engagement photographer chicago",
+      "target": {
+        "url": "/sessions/engagement-photography",
+        "file": "src/app/sessions/engagement-photography/page.tsx"
+      },
+      "sourceDraft": null,
+      "status": "queued",
+      "pr": null,
+      "phase": 3,
+      "addedAt": "2026-12-27",
+      "notes": "Approved by Omer 2026-12-27. SMALL edit: the page is about #22 for 'engagement photographer chicago' (Chicago mobile, 2026-12-13) and its H1 says only 'Engagement Photography'. Change the h1 text to 'Engagement Photographer for Chicago and the North Shore' and check that it wraps cleanly in the hero on a phone (keep the same classes). Keep the title, description, URL, images, FAQs and every existing sentence. In the 'Engagement photos in Chicago' section, make sure the first sentence answers 'engagement photographer in Chicago' directly, with the Garfield Park Conservatory engagement session as proof (link its gallery) and a link to /blog/engagement-photo-locations-north-shore-chicago for city spots. Confirmed by Omer 2026-12-27: Gabi has photographed three real proposals, two in the Lincoln Park area of Chicago and one on a beach in Evanston. This note is the confirmation CLAUDE.md asks for, so 'I have photographed proposals in the Lincoln Park area and on a beach in Evanston' is allowed even though gallery-data.ts has no proposal gallery, and it replaces the older 'never say Gabi has photographed a proposal' note. Say nothing more about them than that: do not name the exact spot, the beach, the couple, the date, the season or the weather, and do not describe what happened, because none of that is known. No photos of them are on the site, so never caption a photo as a proposal. One short mention where the page already talks about surprise proposals is enough, with the existing link to /sessions/proposal-photography.",
+      "searchVolume": 260
+    },
+    {
+      "slug": "best-places-to-propose-in-chicago",
+      "type": "guide",
+      "primaryKeyword": "places to propose in chicago",
+      "sourceDraft": null,
+      "status": "queued",
+      "pr": null,
+      "phase": 3,
+      "addedAt": "2026-12-27",
+      "notes": "Approved by Omer 2026-12-27 as a separate guide: do NOT block it as cannibalizing /sessions/proposal-photography. That page is for hiring a photographer; this post is for choosing the spot, and it links to that page for booking. US monthly searches (OpenSEO 2026-12-26; overlapping, do not add up): places to propose in chicago 390, best places to propose in chicago 170, where to propose in chicago 50, places to propose in chicago in winter 40, private places to propose in chicago 20. Live Chicago mobile results: most of page 1 is photographers' own guides, next to Reddit, The Knot and 360 Chicago. Confirmed by Omer 2026-12-27: Gabi has photographed three real proposals, two in the Lincoln Park area of Chicago and one on a beach in Evanston. This note is the confirmation CLAUDE.md asks for, so 'I have photographed proposals in the Lincoln Park area and on a beach in Evanston' is allowed even though gallery-data.ts has no proposal gallery, and it replaces the older 'never say Gabi has photographed a proposal' note. Say nothing more about them than that: do not name the exact spot, the beach, the couple, the date, the season or the weather, and do not describe what happened, because none of that is known. No photos of them are on the site, so never caption a photo as a proposal. Lead with that experience in the first two sentences, because it is what makes this guide hers. Title idea: 'The Best Places to Propose in Chicago (and on the North Shore)'. Use the same layout: \"guide\" format, answer field and faqs as the other articles. Shape: a short list up front, then an H3 per place under H2 groups: Lincoln Park and the lakefront first (for example the Alfred Caldwell Lily Pool, Lincoln Park Conservatory, North Avenue Beach), then downtown (for example the Riverwalk, Olive Park), then the North Shore (Evanston lakefront, Gillson Park, Chicago Botanic Garden), then a section for winter and indoor proposals (Garfield Park Conservatory, where 'I photographed an engagement session' is true, and Lincoln Park Conservatory). 6 to 9 places, not 20. For each: why it works for a surprise, where a photographer can wait, how busy it gets, and the permit or fee rule. Open the official page for every place in this run (Chicago Park District, Lincoln Park Conservancy, Garfield Park Conservatory, Chicago Botanic Garden, the city or park district) and link it; confirm it is open, its hours and its photo rules, and leave out any place or rule you cannot confirm. For places she has not shot, write factually or in the future tense ('we can meet at'). FAQs: best place to propose in Chicago, where to propose in winter, a private or quiet place to propose, whether a permit is needed, and how to have the proposal photographed (link /sessions/proposal-photography). Do not rank restaurants. Photos: only real ones from gallery-data.ts, captioned as what they are (the Garfield Park engagement session). Link in from /sessions/proposal-photography ('Where to propose' section or related list) and /blog/engagement-photo-locations-north-shore-chicago. Never name or compare other photographers.",
+      "searchVolume": 390
+    },
+    {
       "slug": "rewrite-location-glenview",
       "type": "rewrite",
       "status": "queued",
@@ -652,6 +696,22 @@
       "notes": "Released 2026-12-02 by Omer without Gabi's dates. Gabi has not given mini session dates, so add NO dates, months, locations or event details, and never invent any. From the 2026-11-15 weekly review: 58 impressions at 7.9 and 14 clicks in 28 days to 11-12 (24% CTR, the best on the site), so keep the title, H1, all 5 FAQs and every existing sentence. Add only one FAQ, 'When are your next mini sessions?', answered without dates: mini session dates are set by Gabi and the way to get them is to ask through the contact page (link /contact); mention that Christmas mini sessions have their own page (link /sessions/christmas-mini-sessions). Edit only the 'mini-sessions' entry. When Gabi gives real dates, a later item adds them.",
       "addedAt": "2026-11-15",
       "searchVolume": null
+    },
+    {
+      "slug": "rewrite-engagement-locations-2",
+      "type": "rewrite",
+      "primaryKeyword": "chicago engagement photo locations",
+      "target": {
+        "url": "/blog/engagement-photo-locations-north-shore-chicago",
+        "file": "src/lib/blog-data.ts"
+      },
+      "sourceDraft": null,
+      "status": "queued",
+      "pr": null,
+      "phase": 3,
+      "addedAt": "2026-12-27",
+      "notes": "Approved by Omer 2026-12-27. Do not run before 2027-01-11: the article was rewritten 2026-12-13 and needs about four weeks to settle, which is why it sits after rewrite-mini-sessions. The title says Chicago, but Garfield Park Conservatory is the only city spot with its own H3; the rest are North Shore. Search Console 2026-09-24 to 12-24: 'chicago engagement photo locations' at 72 to 75. About half of page 1 for 'engagement photos chicago' (320 US searches a month) is city location guides like this one. Add four or five real Chicago spots, each with its own H3 as a literal question like the existing ones, under one H2 for the city placed BEFORE the North Shore towns: choose from the Chicago Riverwalk, North Avenue Beach, Lincoln Park (Lily Pool, conservatory or South Pond), Olive Park, and one indoor option for winter. Move Garfield Park Conservatory into that city group. She has photographed an engagement only at Garfield Park, so write the others factually or in the future tense, never as past sessions. For each new spot open the official page in this run, link it, and give the permit or fee rule; leave a spot out if you cannot confirm it. Keep the URL, title, date, all existing North Shore sections, FAQs and Gabi's sentences. Set updated. Update the answer field and seoDescription so they name city spots as well as North Shore ones. If /blog/best-places-to-propose-in-chicago is live, link it, and do not repeat its text: this article is about sessions with outfits and time, that one is about the surprise. Never name or compare other photographers.",
+      "searchVolume": 50
     },
     {
       "slug": "rewrite-location-wilmette",
@@ -786,6 +846,22 @@
       "notes": "Add a citable summary under the H1 that says what the reviews are from (family, in-home and event sessions in Skokie and Chicago). Add a short 'How to leave a review' line linking to the Google Business Profile if its link is in site.ts, otherwise to /contact. Keep every testimonial verbatim. Keep the Review schema.",
       "phase": 0,
       "searchVolume": null
+    },
+    {
+      "slug": "rewrite-family-photography-posing",
+      "type": "rewrite",
+      "primaryKeyword": "how to pose for family photos",
+      "target": {
+        "url": "/sessions/family-photography",
+        "file": "src/app/sessions/family-photography/page.tsx"
+      },
+      "sourceDraft": null,
+      "status": "queued",
+      "pr": null,
+      "phase": 3,
+      "addedAt": "2026-12-27",
+      "notes": "Approved by Omer 2026-12-27. ONE addition only to the family sessions page: a short H3 with the literal question 'How do you pose for family photos?' under the existing 'What makes family photos work' H2, with a direct first sentence and two or three practical sentences built from how Gabi already describes her sessions on this page (gently guided, moving, nobody lined up). Do not invent a story or a technique she does not describe on the site. Add the matching FAQ to the page's faqs constant only if the question is not then shown twice. Keep the title, H1, every paragraph and every FAQ. PR #92 may add another item for this same page (rewrite-family-photography-2); if that one is still queued when this runs, leave its work alone.",
+      "searchVolume": 140
     },
     {
       "slug": "family-celebration-photography",
@@ -1112,5 +1188,5 @@
       "searchVolume": null
     }
   ],
-  "note": "Publish order for the content loop, sequenced by content/seo-roadmap.md. Every item is reachable from sessions Gabi has actually photographed. Types: guide, cost, service, location write a new page; rewrite improves an existing page in place. The loop runs Monday and Thursday: Mondays take the first queued rewrite, Thursdays the first queued new page (either day falls back to queue order). Items with status hold are never picked. 2026-10-30: the 12 town pages were queued for rewrites (rewrite-location-*), national how-to guides moved to the end, and tier-2 towns put on hold. 2026-11-15: rewrite-homepage and rewrite-gallery-categories queued from the weekly review; rewrite-mini-sessions held for Gabi's real mini dates. searchVolume = US monthly Google searches for primaryKeyword from OpenSEO get_keyword_metrics (2026-11-15); null means no data (most town terms report 0 to 10, while Search Console shows real town clicks). 2026-12-13: queued rewrites of session, town, gallery and home pages reordered by Search Console impressions (2026-09-11 to 12-11, https and www rows added together; the homepage kept fourth because its click drop since 12-04 is not explained yet). The 14 new articles and the 7 article rewrites are on hold: the rewrites are done on the branch article-format-pilot, and new articles wait for a list built from search data. family-celebration-photography is the only queued new page, so Thursdays take it and then fall back to queue order. 2026-12-14: the 21-article guide-format rewrite was merged, so the 7 article rewrites are marked published."
+  "note": "Publish order for the content loop, sequenced by content/seo-roadmap.md. Every item is reachable from sessions Gabi has actually photographed. Types: guide, cost, service, location write a new page; rewrite improves an existing page in place. The loop runs Monday and Thursday: Mondays take the first queued rewrite, Thursdays the first queued new page (either day falls back to queue order). Items with status hold are never picked. 2026-10-30: the 12 town pages were queued for rewrites (rewrite-location-*), national how-to guides moved to the end, and tier-2 towns put on hold. 2026-11-15: rewrite-homepage and rewrite-gallery-categories queued from the weekly review; rewrite-mini-sessions held for Gabi's real mini dates. searchVolume = US monthly Google searches for primaryKeyword from OpenSEO get_keyword_metrics (2026-11-15); null means no data (most town terms report 0 to 10, while Search Console shows real town clicks). 2026-12-13: queued rewrites of session, town, gallery and home pages reordered by Search Console impressions (2026-09-11 to 12-11, https and www rows added together; the homepage kept fourth because its click drop since 12-04 is not explained yet). The 14 new articles and the 7 article rewrites are on hold: the rewrites are done on the branch article-format-pilot, and new articles wait for a list built from search data. family-celebration-photography is the only queued new page, so Thursdays take it and then fall back to queue order. 2026-12-14: the 21-article guide-format rewrite was merged, so the 7 article rewrites are marked published. 2026-12-27: five Chicago items queued with Omer's approval (proposal and engagement headlines, a places-to-propose guide, city spots in the engagement locations article, one posing answer on the family page)."
 }
