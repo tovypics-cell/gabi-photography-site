@@ -13,7 +13,7 @@ export const site = {
   // Google Business Profile. The rating and count are what the profile showed on `asOf`; update
   // all three together when the review count changes (the weekly review reports the number).
   googleProfile: "https://www.google.com/maps?cid=1458546516513406671",
-  googleReviews: { rating: "5.0", count: 11, asOf: "2026-12-13" },
+  googleReviews: { rating: "5.0", count: 13, asOf: "2026-12-26" },
   locality: "Skokie",
   region: "IL",
   postalCode: "60076",
