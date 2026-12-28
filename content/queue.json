@@ -606,7 +606,7 @@
       "sourceDraft": null,
       "status": "in_review",
       "branch": "content/rewrite-proposal-photography-2",
-      "pr": null,
+      "pr": 103,
       "updatedAt": "2026-12-28",
       "phase": 3,
       "addedAt": "2026-12-27",
