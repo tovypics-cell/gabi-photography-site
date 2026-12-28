@@ -975,7 +975,7 @@ export const services: Record<string, ServicePage> = {
     description:
       "Proposal photographer for Chicago and the North Shore. I stay hidden at the spot you choose, then photograph relaxed portraits after the yes. From $300.",
     eyebrow: "Chicago and the North Shore",
-    h1: "Proposal Photography",
+    h1: "Proposal Photographer for Chicago and the North Shore",
     tagline: "The question, the answer, and the first minute of forever.",
     heroImage: "/photos/hero-engagement-lift.jpg",
     heroAlt: "Engaged couple embracing under hanging flower baskets at the Garfield Park Conservatory in Chicago",
@@ -984,7 +984,7 @@ export const services: Record<string, ServicePage> = {
       {
         heading: "Looking for a proposal photographer in Chicago?",
         paragraphs: [
-          "I am Gabi Tovy of Tovy Photography, a proposal photographer for Chicago and the North Shore based in Skokie: I stay out of sight at the spot you choose, photograph the question and the answer, then step out for relaxed portraits of the two of you. Proposal coverage uses my standard packages, from $300 for 30 minutes and 10+ edited images to $550 for 90 minutes and 40+ images, delivered in a private online gallery with full print rights.",
+          "I am Gabi Tovy of Tovy Photography, a proposal photographer for Chicago and the North Shore based in Skokie: I stay out of sight at the spot you choose, photograph the question and the answer, then step out for relaxed portraits of the two of you. I have photographed proposals in the Lincoln Park area of Chicago and on a beach in Evanston. Proposal coverage uses my standard packages, from $300 for 30 minutes and 10+ edited images to $550 for 90 minutes and 40+ images, delivered in a private online gallery with full print rights.",
         ],
       },
       {
@@ -1006,7 +1006,7 @@ export const services: Record<string, ServicePage> = {
         heading: "Where to propose in Chicago and the North Shore",
         paragraphs: [
           "The best proposal spots have three things: a clear place for you to stand, somewhere natural for me to be, and good light at the time you plan to arrive. A bench under a tree, the end of a pier, a garden path with a bend in it. Wide open lawns and crowded plazas make hiding harder and the photos busier.",
-          "In the city, the Alfred Caldwell Lily Pool in Lincoln Park is a quiet stone and water garden that is open in the warmer months, and the Lincoln Park Conservancy takes permit bookings there for proposals and photography. The Chicago Riverwalk gives you the river and the skyline, with railings and stairs that make easy places for me to wait. For a cold or rainy day, the Garfield Park Conservatory and the Lincoln Park Conservatory keep the greenery indoors. I photographed an engagement session at the Garfield Park Conservatory, so I know how its glass houses fill a photo with soft, green light.",
+          "In the city, the Alfred Caldwell Lily Pool in Lincoln Park is a quiet stone and water garden that is open in the warmer months, and the Lincoln Park Conservancy takes permit bookings there for proposals and photography. The Chicago Riverwalk gives you the river and the skyline, with railings and stairs that make easy places for me to wait. For a cold or rainy day, the Garfield Park Conservatory and the Lincoln Park Conservatory keep the greenery indoors. I photographed an engagement session at the Garfield Park Conservatory, so I know how its glass houses fill a photo with soft, green light. I have also photographed proposals in the Lincoln Park area and on a beach in Evanston.",
           "On the North Shore, we can meet on the lakefront near the Grosse Point Lighthouse in Evanston, along the beach paths at Gillson Park in Wilmette, or in the gardens of the Chicago Botanic Garden in Glencoe, which requires a photography permit for posed sessions.",
           "If you want ideas, I keep a short list of favorite spots on the North Shore and in the city, and I will scout the exact location before the day.",
         ],
@@ -1049,15 +1049,15 @@ export const services: Record<string, ServicePage> = {
       ],
     },
     pricing: {
-      heading: "Proposal photography pricing",
-      text: `Proposal coverage uses the standard packages: $300 for a 30-minute mini, $425 for a 60-minute Classic, which is the usual choice because it covers the wait, the moment and the portraits, and $550 for a 90-minute Full session with location scouting. A proposal that moves between more than one spot is a Tailored session, priced for your plan. ${pricingNote}`,
+      heading: "How much does a proposal photographer cost in Chicago?",
+      text: `A proposal photographer in Chicago costs $300 to $550 with me, because proposal coverage uses my standard packages. The $300 Mini is 30 minutes with 10+ edited images, enough for the wait, the moment and a few quick portraits of the two of you. The $425 Classic is 60 minutes with 25+ images and a pre-session planning call, and it is the usual choice because it covers the wait, the moment and the portraits without rushing any of them. The $550 Full is 90 minutes with 40+ images and location scouting, so we can check the spot together before the day and take a longer portrait session after the yes. A proposal that moves between more than one spot is a Tailored session, priced for your plan. ${pricingNote}`,
     },
     faqHeading: "Common questions about proposal photography in Chicago",
     faqs: [
       {
-        question: "How much does a proposal photographer cost in Chicago?",
+        question: "Which package is best for a proposal?",
         answer:
-          "My proposal coverage runs from $300 to $550, with edited images in a private online gallery and full print rights included. The $300 Mini is 30 minutes with 10+ images, the $425 Classic is 60 minutes with 25+ images and a planning call, and the $550 Full is 90 minutes with 40+ images and location scouting.",
+          "The $425 Classic is the usual choice: 60 minutes with 25+ images and a planning call, which covers the wait, the moment and the portraits. My proposal coverage runs from $300 to $550, with edited images in a private online gallery and full print rights included. The $300 Mini is 30 minutes with 10+ images, and the $550 Full is 90 minutes with 40+ images and location scouting.",
       },
       {
         question: "How do you stay hidden during a proposal?",
