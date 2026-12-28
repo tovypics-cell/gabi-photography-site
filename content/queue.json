@@ -579,7 +579,7 @@
     {
       "slug": "rewrite-location-winnetka",
       "type": "rewrite",
-      "status": "in_review",
+      "status": "published",
       "branch": "content/rewrite-location-winnetka",
       "pr": 97,
       "updatedAt": "2026-12-24",
@@ -592,7 +592,8 @@
       "sourceDraft": null,
       "notes": "Search Console 2026-09-29 to 10-27: the homepage is about #5 for 'newborn photographer winnetka' (7 impressions) and this page #9; 'maternity photographer winnetka' shows too. No gallery was shot in Winnetka; the nearest real one is Keay Nature Center in Wilmette. Follow 'Rewriting a town page' in the writer prompt. AI answers 2026-11-04 (OpenSEO tracker, 'newborn photographer in Winnetka or Wilmette IL'): only Gemini named Tovy; tovyphotography.com/locations/winnetka was cited once, next to bethanyhopephoto.com/winnetka-newborn-photographer/. Answer 'newborn photographer in Winnetka' in the first two sentences (in-home sessions, distance from Skokie, link to /sessions for prices). Never name or compare other photographers on the page. ChatGPT search test 2026-11-29 (clean runs, gpt-6-2-thinking, ~/tovy-seo/chatgpt-queries/PLAN-2026-11-29.md): for 'newborn photographer Winnetka' (2 runs) ChatGPT returned this town page in 2 of 2 runs and named Tovy in 0; it named Classic Kids (2), Nicole Jones Photography (2), Kristin Milito Photography (2), REL Portraits (2) instead. ChatGPT's own searches add 'North Shore' (59% of runs) and 'pricing' (25%) to the town and session words. Keep the title pattern. In the first paragraph name Winnetka, 'Chicago's North Shore' and the starting session price, taken from site.pricing (never a typed number), and link /sessions for the full prices.",
       "addedAt": "2026-10-30",
-      "searchVolume": null
+      "searchVolume": null,
+      "publishedAt": "2026-12-24"
     },
     {
       "slug": "rewrite-proposal-photography-2",
