@@ -579,7 +579,7 @@
     {
       "slug": "rewrite-location-winnetka",
       "type": "rewrite",
-      "status": "in_review",
+      "status": "published",
       "branch": "content/rewrite-location-winnetka",
       "pr": 97,
       "updatedAt": "2026-12-24",
@@ -592,7 +592,8 @@
       "sourceDraft": null,
       "notes": "Search Console 2026-09-29 to 10-27: the homepage is about #5 for 'newborn photographer winnetka' (7 impressions) and this page #9; 'maternity photographer winnetka' shows too. No gallery was shot in Winnetka; the nearest real one is Keay Nature Center in Wilmette. Follow 'Rewriting a town page' in the writer prompt. AI answers 2026-11-04 (OpenSEO tracker, 'newborn photographer in Winnetka or Wilmette IL'): only Gemini named Tovy; tovyphotography.com/locations/winnetka was cited once, next to bethanyhopephoto.com/winnetka-newborn-photographer/. Answer 'newborn photographer in Winnetka' in the first two sentences (in-home sessions, distance from Skokie, link to /sessions for prices). Never name or compare other photographers on the page. ChatGPT search test 2026-11-29 (clean runs, gpt-6-2-thinking, ~/tovy-seo/chatgpt-queries/PLAN-2026-11-29.md): for 'newborn photographer Winnetka' (2 runs) ChatGPT returned this town page in 2 of 2 runs and named Tovy in 0; it named Classic Kids (2), Nicole Jones Photography (2), Kristin Milito Photography (2), REL Portraits (2) instead. ChatGPT's own searches add 'North Shore' (59% of runs) and 'pricing' (25%) to the town and session words. Keep the title pattern. In the first paragraph name Winnetka, 'Chicago's North Shore' and the starting session price, taken from site.pricing (never a typed number), and link /sessions for the full prices.",
       "addedAt": "2026-10-30",
-      "searchVolume": null
+      "searchVolume": null,
+      "publishedAt": "2026-12-24"
     },
     {
       "slug": "rewrite-proposal-photography-2",
@@ -603,8 +604,10 @@
         "url": "/sessions/proposal-photography"
       },
       "sourceDraft": null,
-      "status": "queued",
-      "pr": null,
+      "status": "in_review",
+      "branch": "content/rewrite-proposal-photography-2",
+      "pr": 103,
+      "updatedAt": "2026-12-28",
       "phase": 3,
       "addedAt": "2026-12-27",
       "notes": "Approved by Omer 2026-12-27. SMALL edit, not a full rewrite: the page is climbing for this search (Chicago mobile #25 to #19 between checks, last 2026-12-20), so keep the URL, title, every FAQ and every existing paragraph except as listed here. Confirmed by Omer 2026-12-27: Gabi has photographed three real proposals, two in the Lincoln Park area of Chicago and one on a beach in Evanston. This note is the confirmation CLAUDE.md asks for, so 'I have photographed proposals in the Lincoln Park area and on a beach in Evanston' is allowed even though gallery-data.ts has no proposal gallery, and it replaces the older 'never say Gabi has photographed a proposal' note. Say nothing more about them than that: do not name the exact spot, the beach, the couple, the date, the season or the weather, and do not describe what happened, because none of that is known. No photos of them are on the site, so never caption a photo as a proposal. Changes: (1) h1 becomes 'Proposal Photographer for Chicago and the North Shore'. (2) Add the real experience in one sentence to the first intro section, and once more where the 'Where to propose' section talks about Lincoln Park or Evanston. (3) Make pricing.heading the literal question 'How much does a proposal photographer cost in Chicago?' (90 US searches a month for 'proposal photographer cost') and expand pricing.text: what each package covers for a proposal (the wait, the moment, the portraits), with prices only from site.pricing. The FAQ with that same question must then be reworded so the question does not appear twice on the page (for example 'Which package is best for a proposal?'), keeping its facts. An outside price range is optional: use one only if you open two published sources and link both, and never name or compare a Chicago photographer. (4) If /blog/best-places-to-propose-in-chicago exists by then, link it from the 'Where to propose' section; if not, that post adds the link itself. Do not add travel-fee wording.",
