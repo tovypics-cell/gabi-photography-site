@@ -237,7 +237,7 @@ export default async function BlogPostPage({ params }: Props) {
           {guide && (
             <>
               <ArticleAuthor published={post.date} updated={post.updated} />
-              <ArticleSummary answer={post.answer} takeaways={post.takeaways} toc={guide.toc} />
+              <ArticleSummary answer={post.answer} takeaways={post.takeaways} toc={guide.toc} topic={post.topic} />
             </>
           )}
 
@@ -251,7 +251,7 @@ export default async function BlogPostPage({ params }: Props) {
           {guide ? (
             <>
               <div className={contentClass} dangerouslySetInnerHTML={{ __html: guide.before }} />
-              {guide.after && <BookingBlock review={review} />}
+              {guide.after && <BookingBlock review={review} topic={post.topic} />}
               {guide.after && <div className={contentClass} dangerouslySetInnerHTML={{ __html: guide.after }} />}
             </>
           ) : (
