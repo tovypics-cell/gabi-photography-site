@@ -604,14 +604,15 @@
         "url": "/sessions/proposal-photography"
       },
       "sourceDraft": null,
-      "status": "in_review",
+      "status": "published",
       "branch": "content/rewrite-proposal-photography-2",
       "pr": 103,
       "updatedAt": "2026-12-28",
       "phase": 3,
       "addedAt": "2026-12-27",
       "notes": "Approved by Omer 2026-12-27. SMALL edit, not a full rewrite: the page is climbing for this search (Chicago mobile #25 to #19 between checks, last 2026-12-20), so keep the URL, title, every FAQ and every existing paragraph except as listed here. Confirmed by Omer 2026-12-27: Gabi has photographed three real proposals, two in the Lincoln Park area of Chicago and one on a beach in Evanston. This note is the confirmation CLAUDE.md asks for, so 'I have photographed proposals in the Lincoln Park area and on a beach in Evanston' is allowed even though gallery-data.ts has no proposal gallery, and it replaces the older 'never say Gabi has photographed a proposal' note. Say nothing more about them than that: do not name the exact spot, the beach, the couple, the date, the season or the weather, and do not describe what happened, because none of that is known. No photos of them are on the site, so never caption a photo as a proposal. Changes: (1) h1 becomes 'Proposal Photographer for Chicago and the North Shore'. (2) Add the real experience in one sentence to the first intro section, and once more where the 'Where to propose' section talks about Lincoln Park or Evanston. (3) Make pricing.heading the literal question 'How much does a proposal photographer cost in Chicago?' (90 US searches a month for 'proposal photographer cost') and expand pricing.text: what each package covers for a proposal (the wait, the moment, the portraits), with prices only from site.pricing. The FAQ with that same question must then be reworded so the question does not appear twice on the page (for example 'Which package is best for a proposal?'), keeping its facts. An outside price range is optional: use one only if you open two published sources and link both, and never name or compare a Chicago photographer. (4) If /blog/best-places-to-propose-in-chicago exists by then, link it from the 'Where to propose' section; if not, that post adds the link itself. Do not add travel-fee wording.",
-      "searchVolume": 320
+      "searchVolume": 320,
+      "publishedAt": "2026-12-28"
     },
     {
       "slug": "rewrite-engagement-photography-2",
