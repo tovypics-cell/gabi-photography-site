@@ -625,7 +625,7 @@
       "sourceDraft": null,
       "status": "in_review",
       "branch": "content/rewrite-engagement-photography-2",
-      "pr": null,
+      "pr": 105,
       "updatedAt": "2026-12-30",
       "phase": 3,
       "addedAt": "2026-12-27",
