@@ -133,7 +133,7 @@ export default function EngagementPhotographyPage() {
               Chicago North Shore &amp; Beyond
             </p>
             <h1 className="font-[family-name:var(--font-cormorant)] text-5xl md:text-6xl lg:text-7xl text-charcoal mb-6">
-              Engagement Photography
+              Engagement Photographer for Chicago and the North Shore
             </h1>
             <p className="text-charcoal/70 text-lg mb-10">
               You said yes. Let&apos;s make it beautiful.
@@ -271,6 +271,8 @@ export default function EngagementPhotographyPage() {
             </h2>
             <div className="space-y-5 text-charcoal-light leading-relaxed">
               <p>
+                I am an engagement photographer for couples in Chicago and on
+                the North Shore, and my sessions start at $300.
                 I photographed an engagement session at the{" "}
                 <Link href="/gallery/milestone/garfield-park-conservatory-engagement" className="text-sage-dark underline underline-offset-4">
                   Garfield Park Conservatory
@@ -298,7 +300,11 @@ export default function EngagementPhotographyPage() {
                 in the warmer months, or along the Chicago Riverwalk if you
                 want the skyline in your photos. Some of these spots have
                 their own photography rules, and I check what applies before
-                we book.
+                we book. My guide to{" "}
+                <Link href="/blog/engagement-photo-locations-north-shore-chicago" className="text-sage-dark underline underline-offset-4">
+                  engagement photo locations in Chicago and the North Shore
+                </Link>{" "}
+                lists the permit and parking rules place by place.
               </p>
               <p>
                 If you live in the city, my{" "}
@@ -443,7 +449,9 @@ export default function EngagementPhotographyPage() {
                 packages, starting at $300.
               </p>
               <p>
-                Still planning the question itself? My{" "}
+                Still planning the question itself? I have photographed
+                proposals in the Lincoln Park area and on a beach in Evanston.
+                My{" "}
                 <Link href="/sessions/proposal-photography" className="text-sage-dark underline underline-offset-4">
                   proposal photography
                 </Link>{" "}
