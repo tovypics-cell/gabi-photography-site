@@ -1108,6 +1108,7 @@ export const services: Record<string, ServicePage> = {
       },
     ],
     related: [
+      { label: "The Best Places to Propose in Chicago", href: "/blog/best-places-to-propose-in-chicago" },
       { label: "Engagement Photography", href: "/sessions/engagement-photography" },
       { label: "Engagement Photoshoot Cost in Chicago", href: "/blog/engagement-photoshoot-cost-chicago" },
       { label: "Best Engagement Photo Locations on the North Shore", href: "/blog/engagement-photo-locations-north-shore-chicago" },

@@ -1508,7 +1508,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>A coffee shop, a bookstore window and the front steps of your building make photos that look like a Saturday the two of you spent together. Towns have rules for photo shoots too, as Evanston's permit shows, so I check with the village or city before we pick a block.</p>
 
-<p>Planning a proposal at one of these spots first? My <a href="/sessions/proposal-photography">proposal photography</a> page explains how I stay hidden until the yes, then turn the moment into a short portrait session.</p>
+<p>Planning a proposal at one of these spots first? My <a href="/sessions/proposal-photography">proposal photography</a> page explains how I stay hidden until the yes, then turn the moment into a short portrait session. If you are still choosing the spot, I wrote a guide to the <a href="/blog/best-places-to-propose-in-chicago">best places to propose in Chicago</a>.</p>
 
 <h2>When Should You Schedule Your North Shore Engagement Session?</h2>
 

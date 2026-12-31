@@ -2254,4 +2254,235 @@ export const seoBlogPosts: BlogPost[] = [
 <p>Send me the date, the venue, a rough schedule and what your synagogue said about photography, and I will reply with a plan for the photos and a quote. You can read how I cover celebrations on my <a href="/sessions/bar-mitzvah-photography">Bar and Bat Mitzvah photography page</a>, see the whole day in <a href="/gallery/event/stolberg-bar-mitzvah-noam">Noam's Bar Mitzvah gallery</a>, or <a href="/contact">get in touch</a> and we will plan it together. If you have a younger child too, my post on <a href="/blog/what-is-an-upsherin">what an upsherin is</a> covers an earlier family celebration.</p>
     `,
   },
+  {
+    slug: "best-places-to-propose-in-chicago",
+    title: "The Best Places to Propose in Chicago (and on the North Shore)",
+    excerpt: "Nine places to propose in Chicago and on the North Shore, chosen by a photographer: why each one works for a surprise, where I would wait, how busy it gets and what the permit rule is.",
+    date: "2026-12-31",
+    category: "Locations",
+    image: "/photos/garfield-park-conservatory-engagement/07.jpg",
+    imageAlt: "Engaged couple embracing beside the indoor pond at Garfield Park Conservatory, seen from across the water through ferns",
+    imagePortrait: true,
+    showsPrices: true,
+    seoTitle: "Best Places to Propose in Chicago and the North Shore",
+    seoDescription: "Places to propose in Chicago and on the North Shore, from a photographer: Lincoln Park, the lakefront, gardens and indoor spots, with permit rules.",
+    layout: "guide",
+    answer: "The best places to propose in Chicago are the Alfred Caldwell Lily Pool and North Pond in Lincoln Park, the Chess Pavilion at North Avenue Beach, Buckingham Fountain downtown and, in winter, Garfield Park Conservatory. On the North Shore, I suggest the Evanston lakefront, Gillson Park and the Chicago Botanic Garden. Most of them ask for a photo permit.",
+    takeaways: [
+      "I have photographed proposals in the Lincoln Park area of Chicago and on a beach in Evanston.",
+      "The Lily Pool is open from mid-April through mid-November only, so a winter proposal needs a different plan.",
+      "The Chicago Park District charges a $45 application fee plus $47 per location, per hour, for non-commercial photography permits.",
+      "Evanston allows no photo shoots on its beaches or lakefront from Memorial Day through Labor Day.",
+      "For a cold or rainy day, Garfield Park Conservatory and Lincoln Park Conservatory are indoors, and both need an entry reservation as well as a photo permit.",
+    ],
+    bookingBefore: "Permits and photos for a Chicago proposal",
+    faqs: [
+      {
+        question: "Where is the best place to propose in Chicago?",
+        answer: "Lincoln Park is where I would look first. The Alfred Caldwell Lily Pool is a small, enclosed garden for the warmer months, and North Pond is open all year. If one place already means something to the two of you, choose that one instead.",
+      },
+      {
+        question: "Where can you propose in Chicago in winter?",
+        answer: "Garfield Park Conservatory and Lincoln Park Conservatory are the two I suggest, because both are green and indoors. Each one needs an entry reservation and a Chicago Park District photo permit. Garfield Park Conservatory is closed on Tuesdays, and Lincoln Park Conservatory is closed on Mondays and Tuesdays.",
+      },
+      {
+        question: "Where is a private or quiet place to propose in Chicago?",
+        answer: "No public park can promise privacy, but North Pond in Lincoln Park has 15 acres of paths and opens at 6 am, so an early weekday morning is a good start. The Alfred Caldwell Lily Pool offers a limited number of private permits that close the garden to the public. A regular photography permit there does not guarantee private space.",
+      },
+      {
+        question: "Do you need a permit to propose in Chicago?",
+        answer: "It depends on the place, and the rules I found are mostly about photography. The Chicago Park District requires a permit for non-commercial photography of special occasions, and the Lincoln Park Conservancy names proposals in its Lily Pool photography rules. Evanston, Wilmette and the Chicago Botanic Garden have their own permits.",
+      },
+      {
+        question: "How do you have a surprise proposal photographed?",
+        answer: "Choose the spot and the time with your photographer in advance, agree on exactly where you will stand, and set a small signal for when you are close. I arrive early, stay out of sight and photograph the question, then we take portraits together after the yes. My sessions run from $300 to $550.",
+      },
+    ],
+    content: `
+<p>The best places to propose in Chicago are Lincoln Park, the lakefront and, when it is cold, a conservatory full of green. I'm Gabi, a photographer in Skokie, and I have photographed proposals in the Lincoln Park area of Chicago and on a beach in Evanston. I look at each place the way I would for your day: a clear spot to stand, a reason to be there and somewhere for me to wait.</p>
+
+<p>Here is the short list of places to propose in Chicago and on the North Shore:</p>
+
+<ul>
+<li><strong>For a hidden garden:</strong> Alfred Caldwell Lily Pool, Lincoln Park</li>
+<li><strong>For a walk you could take any day:</strong> North Pond, Lincoln Park</li>
+<li><strong>For the lake and the city together:</strong> the Chess Pavilion at North Avenue Beach</li>
+<li><strong>For a grand downtown backdrop:</strong> Buckingham Fountain, Grant Park</li>
+<li><strong>For a quieter shoreline:</strong> the Evanston lakefront</li>
+<li><strong>For a beach and lawns in one place:</strong> Gillson Park, Wilmette</li>
+<li><strong>For formal gardens:</strong> Chicago Botanic Garden, Glencoe</li>
+<li><strong>For winter or rain:</strong> Garfield Park Conservatory and Lincoln Park Conservatory</li>
+</ul>
+
+<figure class="portrait"><img src="/photos/garfield-park-conservatory-engagement/07.jpg" alt="Engaged couple embracing beside the indoor pond at Garfield Park Conservatory, seen from across the water through ferns" loading="lazy" /><figcaption>From an engagement session I photographed at Garfield Park Conservatory. The view across the pond shows how much distance a photographer can keep.</figcaption></figure>
+
+<h2>How do you choose a place to propose?</h2>
+
+<p>Start with the two of you, and then check the practical things. A place you already love is worth more than a famous view. Once you have one or two in mind, these are the questions I ask:</p>
+
+<ul>
+<li><strong>Would you go there anyway?</strong> A walk you often take does not raise questions. A sudden trip across the city might.</li>
+<li><strong>Is there one exact spot to stand?</strong> "By the pavilion" is a plan. "Somewhere on the beach" leaves me guessing which way you will face.</li>
+<li><strong>Is there a natural place for me to be?</strong> A path across the water, a bench, a spot where someone with a camera looks ordinary.</li>
+<li><strong>Who else will be there?</strong> The same place can be calm on a weekday morning and full on a Saturday afternoon.</li>
+<li><strong>What does the place ask for?</strong> Permits, reservations, seasons and closing times rule places out faster than the scenery does.</li>
+</ul>
+
+<table>
+<caption>Places to propose in Chicago and the North Shore, and their rules</caption>
+<thead><tr><th scope="col">Place</th><th scope="col">When it is open</th><th scope="col">Photo permit</th></tr></thead>
+<tbody>
+<tr><th scope="row">Alfred Caldwell Lily Pool</th><td>Dawn to dusk, mid-April through mid-November.</td><td>Lincoln Park Conservancy photography permit.</td></tr>
+<tr><th scope="row">North Pond</th><td>6 am to 11 pm, all year.</td><td>Chicago Park District for the Rustic Pavilion, $45 application fee plus $47 an hour.</td></tr>
+<tr><th scope="row">North Avenue Beach, Chess Pavilion</th><td>Beach open 6 am to 11 pm.</td><td>Chicago Park District, same fees.</td></tr>
+<tr><th scope="row">Buckingham Fountain</th><td>Water runs 8 am to 11 pm, typically early May through mid-October.</td><td>Chicago Park District, same fees.</td></tr>
+<tr><th scope="row">Evanston lakefront</th><td>No photo shoots from Memorial Day through Labor Day.</td><td>City permit filed 15 days ahead: $50 application plus $100.</td></tr>
+<tr><th scope="row">Gillson Park, Wilmette</th><td>6 am to 10:30 pm.</td><td>Wilmette Commercial Use Permit.</td></tr>
+<tr><th scope="row">Chicago Botanic Garden, Glencoe</th><td>Hours change by season. 10 am to 3 pm for the public in winter.</td><td>$250, bought in advance.</td></tr>
+<tr><th scope="row">Garfield Park Conservatory</th><td>10 am to 5 pm, until 8 pm on Wednesday. Closed Tuesday.</td><td>Chicago Park District, plus an entry reservation.</td></tr>
+<tr><th scope="row">Lincoln Park Conservatory</th><td>Opens at 10 am, Wednesday through Sunday.</td><td>Chicago Park District, plus an entry reservation.</td></tr>
+</tbody>
+</table>
+
+<p>These rules come from the places' own pages, read on December 31, 2026, and linked below. Hours and fees change, so I check them again when we plan your date.</p>
+
+<h2>Where to propose in Lincoln Park and on the lakefront</h2>
+
+<h3>Is the Alfred Caldwell Lily Pool a good place to propose?</h3>
+
+<p>Yes, from spring to fall it is the first place I would look at. The Lily Pool is a small garden with a pavilion, a waterfall and a stone path around the water, near Fullerton Avenue.</p>
+
+<p><strong>Why it works for a surprise:</strong> It is easy to pair with a walk through Lincoln Park, and the pavilion gives you a clear mark.</p>
+
+<p><strong>Where I would wait:</strong> On the path across the water. Everyone has to stay on the paths and tripods are not allowed, so I would carry one camera and look like any other visitor.</p>
+
+<p><strong>How busy it gets:</strong> The garden is small and popular with birders. A regular permit does not give you the place to yourselves.</p>
+
+<p><strong>Permit note:</strong> The Lincoln Park Conservancy requires a <a href="https://www.lincolnparkconservancy.org/events-tours/lily-pool-permits/">photography permit</a>, and its examples include proposals. Its <a href="https://www.lincolnparkconservancy.org/wp-content/uploads/2026/06/Lily-Pool-Visitor-Permit-Use-Guidelines-Updated.pdf">guidelines</a> rule out candles, thrown petals and floral arrangements. The park district lists the <a href="https://www.chicagoparkdistrict.com/parks-facilities/lincoln-park-alfred-caldwell-lily-pool">season as mid-April through mid-November</a>, with a closure on the weekend of the Air and Water Show.</p>
+
+<h3>Can you propose at North Pond in Lincoln Park?</h3>
+
+<p>Yes, and unlike the Lily Pool it is open all year. The Conservancy describes <a href="https://www.lincolnparkconservancy.org/projects/north-ponds-restoration/">North Pond</a> as a 15-acre sanctuary with benches, paths and lookout points over the water.</p>
+
+<p><strong>Why it works for a surprise:</strong> A walk around a pond needs no explanation. You can stop at the water whenever you are ready.</p>
+
+<p><strong>Where I would wait:</strong> Farther along the path, or on a bench with a view of your spot. With this much room, we agree on the exact place ahead of time.</p>
+
+<p><strong>How busy it gets:</strong> It is a neighborhood park, so expect walkers. It opens at 6 am, and I would choose an early weekday over a weekend afternoon.</p>
+
+<p><strong>Permit note:</strong> The North Pond Rustic Pavilion is on the Chicago Park District's <a href="https://www.chicagoparkdistrict.com/filming-photography-permits">list of photo locations</a> you can reserve. The fee for non-commercial photography is $45 to apply plus $47 per location, per hour.</p>
+
+<h3>Is North Avenue Beach a good place to propose?</h3>
+
+<p>Yes, if you want the lake and the city in the same photos. The park district calls the view from <a href="https://www.chicagoparkdistrict.com/parks-facilities/north-avenue-beach">North Avenue Beach</a> one of the best in the city.</p>
+
+<p><strong>Why it works for a surprise:</strong> Everyone stops to look at the skyline, so stopping there gives nothing away.</p>
+
+<p><strong>Where I would wait:</strong> A little way down the lakefront, where a person photographing the view is a normal sight.</p>
+
+<p><strong>How busy it gets:</strong> Very busy in summer. The beach is open from 6 am to 11 pm, and swimming runs from 11 am to 7 pm in beach season, which is the Friday before Memorial Day through Labor Day. Early morning is the time I would pick.</p>
+
+<p><strong>Permit note:</strong> The Chess Pavilion is on the same Chicago Park District reservation list, at the same fees. It also gives us one clear place to meet instead of a long stretch of sand.</p>
+
+<h2>Where to propose in downtown Chicago</h2>
+
+<h3>Can you propose at Buckingham Fountain?</h3>
+
+<p>Yes, and it is the downtown place I would plan around, because the water runs on a schedule. The park district says <a href="https://www.chicagoparkdistrict.com/parks-facilities/clarence-f-buckingham-memorial-fountain">Buckingham Fountain</a> has a 20-minute major display every hour, starting at 9 am, with lights and music after dusk.</p>
+
+<p><strong>Why it works for a surprise:</strong> "Let's stay for the next show" is a good reason to stand still in one place.</p>
+
+<p><strong>Where I would wait:</strong> Among the other visitors with cameras. We choose which side you will stand on, so the water is behind you and I have a clear view.</p>
+
+<p><strong>How busy it gets:</strong> It is a landmark, so plan on company. The first displays of the morning are the ones I would aim for.</p>
+
+<p><strong>Permit note:</strong> It is on the Chicago Park District's photo permit list. The water is typically on from early May through mid-October, and special events in Grant Park can change the display times.</p>
+
+<h2>Where to propose on the North Shore</h2>
+
+<h3>Can you propose on the beach in Evanston?</h3>
+
+<p>Yes, and I have photographed a proposal on a beach in Evanston. The city describes its <a href="https://www.cityofevanston.org/departments/prcs/lakefront_beaches/index.php">lakefront</a> as miles of paths and sandy beaches, so you can choose a stretch you already know.</p>
+
+<p><strong>Why it works for a surprise:</strong> A walk by the water after dinner or before breakfast feels like an ordinary plan.</p>
+
+<p><strong>Where I would wait:</strong> Along the path, away from your spot. An open beach has few places to hide, so distance does the work.</p>
+
+<p><strong>How busy it gets:</strong> Summer is the busy season, and it is also when photo shoots are not allowed. Spring and fall are the seasons to plan for.</p>
+
+<p><strong>Permit note:</strong> Evanston allows <a href="https://www.cityofevanston.org/business_detail_T7_R344.php">no productions on the beach or lakefront from Memorial Day through Labor Day</a>. The rest of the year, a photo shoot permit is filed at least 15 days ahead, with a $50 application fee and a $100 permit fee. My <a href="/locations/evanston">Evanston page</a> has more about sessions in town.</p>
+
+<h3>Is Gillson Park in Wilmette a good place to propose?</h3>
+
+<p>Yes, <a href="https://wilmettepark.org/lakefront-gillson-park/">Gillson Park</a> is the one I suggest when you want choices, with 60 acres of lakefront that include beaches and picnic areas.</p>
+
+<p><strong>Why it works for a surprise:</strong> You can bring a picnic, take a walk and let the moment come. If the beach is windy, we use the lawns.</p>
+
+<p><strong>Where I would wait:</strong> Near the trees or the picnic areas, with your exact spot agreed in advance.</p>
+
+<p><strong>How busy it gets:</strong> The swimming beach is open from Memorial Day to Labor Day, and that is when I would expect a crowd. The park itself opens at 6 am, before the beach does.</p>
+
+<p><strong>Permit note:</strong> The Wilmette Park District asks photographers running paid sessions for a <a href="https://wilmettepark.org/parties-rentals-and-permits/">Commercial Use Permit</a> before the shoot. From October 16 until the Friday before Memorial Day, the main beach lot needs no parking permit.</p>
+
+<h3>Can you propose at the Chicago Botanic Garden?</h3>
+
+<p>Yes, but it takes the most planning of any place on this list. It suits a couple who love gardens and would dress up for the visit anyway.</p>
+
+<p><strong>Why it works for a surprise:</strong> A day at the garden is a date on its own, and walking from one garden to the next is what people go there to do.</p>
+
+<p><strong>Where I would wait:</strong> On a path near the spot we choose together. Photographers have to stay out of the flower beds and planted areas.</p>
+
+<p><strong>How busy it gets:</strong> The garden says some festivals and special events draw very large crowds, so check its calendar before you pick a day.</p>
+
+<p><strong>Permit note:</strong> The garden's <a href="https://www.chicagobotanic.org/photography">photography guidelines</a> require a permit in advance for formal, posed photography, and engagements are on the list. Proposals are not named, so I would ask the garden first. The <a href="https://www.chicagobotanic.org/photography_permit">permit is $250</a> and includes admission for the session and parking for two cars. It is rain or shine with no refunds, and there is no indoor option for photos.</p>
+
+<h2>Where to propose in Chicago in winter or indoors</h2>
+
+<h3>Is Garfield Park Conservatory a good place to propose in winter?</h3>
+
+<p>Yes, it is my first suggestion for a cold month. I photographed an engagement session there, and you can see the light and the greenery in the <a href="/gallery/milestone/garfield-park-conservatory-engagement">Garfield Park Conservatory gallery</a>.</p>
+
+<p><strong>Why it works for a surprise:</strong> It is a warm place to go on a gray day, and that is reason enough for a visit.</p>
+
+<p><strong>Where I would wait:</strong> Across the indoor pond, or behind the greenery along a path. The photo near the top of this page was taken from across that pond.</p>
+
+<p><strong>How busy it gets:</strong> Entry is by reservation, and school groups visit from Wednesday to Friday. I would look at a Monday, or the later hours on a Wednesday if we do not need daylight.</p>
+
+<p><strong>Permit note:</strong> The conservatory requires a Chicago Park District <a href="https://garfieldconservatory.org/visit/photography-at-the-conservatory/">photo permit, which it does not issue on site</a>. Check the <a href="https://garfieldconservatory.org/visit/">visit page</a> for holiday hours. My post about <a href="/blog/garfield-park-conservatory-engagement-photos-chicago">engagement photos at Garfield Park Conservatory</a> goes through the rest.</p>
+
+<figure class="portrait"><img src="/photos/garfield-park-conservatory-engagement/14.jpg" alt="Engaged couple standing face to face on stone steps among palms at Garfield Park Conservatory, holding a hydrangea bouquet" loading="lazy" /><figcaption>The steps at Garfield Park Conservatory, from the same engagement session.</figcaption></figure>
+
+<h3>Can you propose at Lincoln Park Conservatory?</h3>
+
+<p>Yes, and it keeps a winter proposal in Lincoln Park while the Lily Pool is closed. The <a href="https://www.chicagoparkdistrict.com/parks-facilities/lincoln-park-conservatory">conservatory</a> has four display houses: the Palm House, the Fern Room, the Orchid House and the Show House.</p>
+
+<p><strong>Why it works for a surprise:</strong> Admission is free and the visit can be short, so it fits easily before lunch or dinner in the neighborhood.</p>
+
+<p><strong>Where I would wait:</strong> Inside the same room, looking at the plants. Visitors stay on the paths, so we choose the room and the spot ahead of time.</p>
+
+<p><strong>How busy it gets:</strong> Entry is timed, and the winter flower show runs through January 10, 2027. Outside of a show, I would book the first entry of the day.</p>
+
+<p><strong>Permit note:</strong> You need a <a href="https://www.lincolnparkconservancy.org/conservatory-reservations/">free timed entry ticket</a> and a Chicago Park District photo permit. It is closed on Mondays and Tuesdays. Its pages list closing times of both 4:30 and 5 pm, so plan to finish well before then.</p>
+
+<h2>Permits and photos for a Chicago proposal</h2>
+
+<h3>Do you need a permit to propose in Chicago?</h3>
+
+<p>It depends on the place, and most of the rules I found are about the photography. The Chicago Park District asks for a permit for non-commercial photography of "engagement, wedding, and other special occasions." The Lily Pool, Evanston, Wilmette and the Botanic Garden each have a permit of their own. We settle it before the date is set, so nobody interrupts the moment to ask about paperwork.</p>
+
+<h3>How do you have a proposal photographed without spoiling the surprise?</h3>
+
+<p>Pick the exact spot, the time and a small signal with your photographer beforehand. I arrive early, stay out of sight for the question, and come over to say congratulations after the yes. Then we take a few relaxed portraits while you are both still taking it in. My <a href="/sessions/proposal-photography">proposal photography page</a> explains how I plan it.</p>
+
+<p>Proposals use my standard packages: $300 for 30 minutes with 10+ edited images, $425 for 60 minutes with 25+ images, and $550 for 90 minutes with 40+ images. The details are on the <a href="/sessions">sessions and pricing page</a>.</p>
+
+<h3>What time of day is best for an outdoor proposal?</h3>
+
+<p>The last hour before sunset has the softest light, and early morning has the fewest people. If privacy matters more to you than warm light, choose the morning. In mid-January the sun sets at about 4:45 pm, so a winter proposal outdoors is an afternoon plan.</p>
+
+<h2>Not sure which place is yours?</h2>
+
+<p>Tell me how you two like to spend a free day, the month you have in mind and whether you would rather have quiet or a view. I will suggest a spot, a time and a backup for bad weather. You can <a href="/contact">write to me here</a>, and I will keep the secret. If you are already engaged, my guide to <a href="/blog/engagement-photo-locations-north-shore-chicago">engagement photo locations</a> is the better place to start.</p>
+    `,
+  },
 ];
