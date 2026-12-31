@@ -623,14 +623,15 @@
         "file": "src/app/sessions/engagement-photography/page.tsx"
       },
       "sourceDraft": null,
-      "status": "in_review",
+      "status": "published",
       "branch": "content/rewrite-engagement-photography-2",
       "pr": 105,
       "updatedAt": "2026-12-30",
       "phase": 3,
       "addedAt": "2026-12-27",
       "notes": "Approved by Omer 2026-12-27. SMALL edit: the page is about #22 for 'engagement photographer chicago' (Chicago mobile, 2026-12-13) and its H1 says only 'Engagement Photography'. Change the h1 text to 'Engagement Photographer for Chicago and the North Shore' and check that it wraps cleanly in the hero on a phone (keep the same classes). Keep the title, description, URL, images, FAQs and every existing sentence. In the 'Engagement photos in Chicago' section, make sure the first sentence answers 'engagement photographer in Chicago' directly, with the Garfield Park Conservatory engagement session as proof (link its gallery) and a link to /blog/engagement-photo-locations-north-shore-chicago for city spots. Confirmed by Omer 2026-12-27: Gabi has photographed three real proposals, two in the Lincoln Park area of Chicago and one on a beach in Evanston. This note is the confirmation CLAUDE.md asks for, so 'I have photographed proposals in the Lincoln Park area and on a beach in Evanston' is allowed even though gallery-data.ts has no proposal gallery, and it replaces the older 'never say Gabi has photographed a proposal' note. Say nothing more about them than that: do not name the exact spot, the beach, the couple, the date, the season or the weather, and do not describe what happened, because none of that is known. No photos of them are on the site, so never caption a photo as a proposal. One short mention where the page already talks about surprise proposals is enough, with the existing link to /sessions/proposal-photography.",
-      "searchVolume": 260
+      "searchVolume": 260,
+      "publishedAt": "2026-12-30"
     },
     {
       "slug": "best-places-to-propose-in-chicago",
