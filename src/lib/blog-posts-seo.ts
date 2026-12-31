@@ -17,6 +17,7 @@ export const seoBlogPosts: BlogPost[] = [
     seoTitle: "Newborn Photography Cost in Chicago: $300 to $550",
     seoDescription: "How much does newborn photography cost in Chicago? My in-home newborn sessions are $300 to $550, edited images included. I suggest 60 or 90 minutes.",
     layout: "guide",
+    topic: "newborn",
     answer: "My in-home newborn sessions in Chicago and the North Shore cost $425 for 60 minutes and 25+ edited images or $550 for 90 minutes and 40+ images, and a 30-minute session is $300. The digital files, an online gallery and print rights are included, and parents and older siblings are part of the session.",
     takeaways: [
       "For a newborn I suggest the $425 Classic (60 minutes, 25+ images) or the $550 Full (90 minutes, 40+ images), because a feed or a diaper change can take much of a 30-minute session.",
@@ -360,6 +361,7 @@ export const seoBlogPosts: BlogPost[] = [
     seoTitle: "Newborn Photos at Home vs Studio | Tovy Photography",
     seoDescription: "In-home newborn photos or a studio session? Compare comfort, look, siblings, cost and timing, from a Skokie newborn photographer who comes to you.",
     layout: "guide",
+    topic: "newborn",
     answer: "Choose in-home newborn photos if you want natural photos of your baby with your family in your own rooms, and a studio if you want posed portraits on backdrops with props. At home you need one window with decent daylight, and siblings and the dog can join. My in-home sessions run from $300 to $550 with edited images included.",
     takeaways: [
       "A studio is the right choice for posed, propped portraits and for light that does not depend on the weather or your windows.",
@@ -513,6 +515,7 @@ export const seoBlogPosts: BlogPost[] = [
     seoTitle: "Engagement Photoshoot Cost in Chicago | Tovy Photography",
     seoDescription: "How much does an engagement photoshoot cost? Chicago guides put standalone sessions at $450 to $1,200. My North Shore engagement sessions run $300 to $550.",
     layout: "guide",
+    topic: "engagement",
     answer: "A standalone engagement photoshoot in Chicago typically costs $450 to $1,200, according to TWA Photography's published 2026 guide. My engagement sessions cost $300 for 30 minutes and 10+ edited images, $425 for 60 minutes and 25+ images, or $550 for 90 minutes and 40+ images. A location permit is extra, and the Chicago Botanic Garden charges $250 for one.",
     takeaways: [
       "My engagement sessions are $300 (30 minutes, 10+ images), $425 (60 minutes, 25+ images) or $550 (90 minutes, 40+ images), with the edited files and print rights included.",
@@ -684,6 +687,7 @@ export const seoBlogPosts: BlogPost[] = [
     seoTitle: "Maternity Photoshoot Cost in Chicago: $300 to $550",
     seoDescription: "How much does a maternity photoshoot cost? One 2026 guide puts most Chicago sessions at $500 to $1,200. My natural light sessions run $300 to $550.",
     layout: "guide",
+    topic: "maternity",
     answer: "One Big Happy Photo's published 2026 guide puts most professional maternity photoshoots in Chicago between $500 and $1,200. My maternity sessions cost $300 for 30 minutes and 10+ edited images, $425 for 60 minutes and 25+ images, or $550 for 90 minutes and 40+ images. The edited digital files, an online gallery and print rights are included.",
     takeaways: [
       "My maternity sessions are $300 (30 minutes, 10+ images), $425 (60 minutes, 25+ images) or $550 (90 minutes, 40+ images), outdoors or at home, with the edited files included.",
@@ -1914,6 +1918,7 @@ export const seoBlogPosts: BlogPost[] = [
     seoTitle: "Outdoor Maternity Photo Locations on Chicago's North Shore",
     seoDescription: "Maternity photo locations on the North Shore: Gillson Park, Lighthouse Beach, Evanston gardens, Keay Nature Center and home. Best light and permit notes.",
     layout: "guide",
+    topic: "maternity",
     answer: "For outdoor maternity photos on the North Shore, choose by comfort first: Gillson Park in Wilmette for the lake, the Merrick Rose Garden in Evanston for flowers and benches, Keay Nature Center for shade, or your own home. Check the rules before you pick. The Chicago Botanic Garden charges $250 for a permit and does not allow clothing changes.",
     takeaways: [
       "Choose a maternity photo location by the walk from the car, the seating and the restroom before you look at the backdrop.",
@@ -2122,6 +2127,7 @@ export const seoBlogPosts: BlogPost[] = [
     seoTitle: "Bar Mitzvah Photos: A Timeline From Tallit to Party",
     seoDescription: "What Bar Mitzvah photos should you plan for? A simple timeline: getting ready, the tallit and Torah, family groupings, the party and the details.",
     layout: "guide",
+    topic: "mitzvah",
     answer: "Plan Bar Mitzvah photos in the order of the day: getting ready, the tallit and Torah, family groupings, then the party and its details. Many synagogues do not allow photography during a Shabbat service, so ask yours first. If the answer is no, the tallit, Torah and family portraits move to a weekday session before the day.",
     takeaways: [
       "Ask your synagogue about photography before you plan anything else, because many do not allow it during a Shabbat service.",

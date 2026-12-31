@@ -17,6 +17,7 @@ export interface BlogPost {
   // Guide layout (the fuller article format): author strip, quick answer, key takeaways, contents
   // list, a booking block with the Google rating partway down, a client review, and Gabi's bio.
   layout?: "guide";
+  topic?: "engagement" | "maternity" | "newborn" | "mitzvah"; // words the booking invitations; leave out for family photos
   answer?: string; // the quick answer shown under the author strip
   takeaways?: string[]; // 3 to 5 short points
   bookingBefore?: string; // exact text of the <h2> the booking block sits above (default: the middle one)
@@ -42,6 +43,7 @@ export const blogPosts: BlogPost[] = [
     seoTitle: "Garfield Park Conservatory Engagement Photos | Tovy Photography",
     seoDescription: "Garfield Park Conservatory engagement photos: why the lush indoor setting works so well, what to wear, and how a conservatory session feels.",
     layout: "guide",
+    topic: "engagement",
     answer: "Garfield Park Conservatory works for engagement photos in any weather, but it takes planning. You need a Chicago Park District photo permit, which is a $45 application fee plus $45 per hour, and an entry reservation for everyone in the group. Reservations open 30 days ahead, and the conservatory closes at 5 pm on most days.",
     takeaways: [
       "Engagement photos at Garfield Park Conservatory need a Chicago Park District photo permit, and permits are not issued on site.",
@@ -194,6 +196,7 @@ export const blogPosts: BlogPost[] = [
     seoTitle: "When to Take Newborn Photos: 5 to 14 Days | Tovy Photography",
     seoDescription: "When to take newborn photos: the first 5 to 14 days after birth. When to book, how old baby should be, and what an in-home Skokie session is like.",
     layout: "guide",
+    topic: "newborn",
     answer: "Take newborn photos in the first 5 to 14 days after birth, and book during your third trimester, around 30 to 34 weeks, so a date is held before the baby arrives. If that window has passed, book anyway: one of the newborn sessions in my gallery is a one-month-old. Sessions happen in your home and start at $300.",
     takeaways: [
       "I plan newborn sessions for days 5 to 14, because the American Academy of Pediatrics schedules the first checkup at 3 to 5 days old and the first days at home are already full.",
@@ -786,6 +789,7 @@ export const blogPosts: BlogPost[] = [
     seoTitle: "When to Take Maternity Photos, What to Wear | Tovy Photography",
     seoDescription: "When to schedule maternity photos, what to wear, and how to plan a relaxed natural light session in Skokie and the North Shore.",
     layout: "guide",
+    topic: "maternity",
     answer: "Take maternity photos between 28 and 34 weeks of pregnancy, and reach out around 20 weeks to hold a date. Week 28 is 12 weeks before your due date and week 34 is 6 weeks before it. Wear one long dress in a solid, soft color that you can sit down in. Sessions are at home or outdoors and start at $300.",
     takeaways: [
       "I plan maternity sessions for 28 to 34 weeks, which is 12 to 6 weeks before your due date, and 26 to 30 weeks if you are expecting twins.",
@@ -1356,6 +1360,7 @@ export const blogPosts: BlogPost[] = [
     seoTitle: "Chicago Engagement Photo Locations | Tovy Photography",
     seoDescription: "The best places for engagement photos in Chicago and the North Shore, from Gillson Park to the Botanic Garden, with permit notes for each spot.",
     layout: "guide",
+    topic: "engagement",
     answer: "For engagement photos in Chicago and the North Shore, I suggest Grosse Point Lighthouse and the Northwestern Lakefill in Evanston, Gillson Park in Wilmette, the Chicago Botanic Garden, Rosewood Beach in Highland Park and Garfield Park Conservatory in the city. Check the rules first. The Botanic Garden permit is $250 and allows no clothing changes, and every place on this list has its own permit rule.",
     takeaways: [
       "Lake Michigan is to the east, so sun on the water is a sunrise photo, and in the evening the beaches are in open shade while the lawns hold the warm light.",

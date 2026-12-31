@@ -5,10 +5,40 @@ import Image from "next/image";
 import Link from "next/link";
 import { site, formatLongDate } from "@/lib/site";
 import type { Testimonial } from "@/lib/testimonials";
+import type { BlogPost } from "@/lib/blog-data";
 
 const AVATAR = "/photos/gabi-avatar.jpg";
 const serif = "font-[family-name:var(--font-cormorant)]";
 const label = "text-[11px] font-medium uppercase tracking-[0.18em]";
+
+// The two booking invitations inside an article, worded for the session the article is about.
+const INVITES: Record<NonNullable<BlogPost["topic"]> | "family", { question: string; offer: string; heading: string }> = {
+  family: {
+    question: "Planning family photos on the North Shore?",
+    offer: "and I will suggest a spot and a time that fit your family.",
+    heading: "Tell me about your family",
+  },
+  engagement: {
+    question: "Planning engagement photos in Chicago or on the North Shore?",
+    offer: "and I will suggest a spot and a time that fit the two of you.",
+    heading: "Tell me about your engagement session",
+  },
+  maternity: {
+    question: "Planning maternity photos in Chicago or on the North Shore?",
+    offer: "and I will suggest a spot and a time that fit you.",
+    heading: "Tell me about your maternity session",
+  },
+  newborn: {
+    question: "Planning newborn photos on the North Shore?",
+    offer: "and I will suggest a time that fits your baby and your family.",
+    heading: "Tell me about your newborn session",
+  },
+  mitzvah: {
+    question: "Planning Bar or Bat Mitzvah photos on the North Shore?",
+    offer: "and I will suggest times for the photos that fit your day.",
+    heading: "Tell me about your Bar or Bat Mitzvah",
+  },
+};
 
 export interface TocItem {
   id: string;
@@ -98,7 +128,8 @@ export function ArticleAuthor({ published, updated }: { published: string; updat
 }
 
 // The answer first, then the takeaways, then where everything is.
-export function ArticleSummary({ answer, takeaways, toc }: { answer?: string; takeaways?: string[]; toc: TocItem[] }) {
+export function ArticleSummary({ answer, takeaways, toc, topic }: { answer?: string; takeaways?: string[]; toc: TocItem[]; topic?: BlogPost["topic"] }) {
+  const invite = INVITES[topic ?? "family"];
   return (
     <>
       {answer && (
@@ -121,11 +152,11 @@ export function ArticleSummary({ answer, takeaways, toc }: { answer?: string; ta
             ))}
           </ul>
           <p className="mt-6 border-t border-charcoal/10 pt-5 text-sm text-charcoal-light">
-            Planning family photos on the North Shore?{" "}
+            {invite.question}{" "}
             <Link href="/contact" className="text-sage-dark underline">
               Tell me what you have in mind
             </Link>{" "}
-            and I will suggest a spot and a time that fit your family.
+            {invite.offer}
           </p>
         </div>
       )}
@@ -149,12 +180,12 @@ export function ArticleSummary({ answer, takeaways, toc }: { answer?: string; ta
 }
 
 // A way to book, with what clients say, partway down the article and again at the end.
-export function BookingBlock({ review }: { review?: { testimonial: Testimonial; excerpt: string } }) {
+export function BookingBlock({ review, topic }: { review?: { testimonial: Testimonial; excerpt: string }; topic?: BlogPost["topic"] }) {
   return (
     <aside className="my-14 rounded-sm bg-charcoal p-8 text-cream md:p-10">
       <div className="flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
         <div className="max-w-md">
-          <h2 className={`${serif} mb-3 text-3xl leading-tight text-cream md:text-4xl`}>Tell me about your family</h2>
+          <h2 className={`${serif} mb-3 text-3xl leading-tight text-cream md:text-4xl`}>{INVITES[topic ?? "family"].heading}</h2>
           <p className="text-base leading-relaxed text-cream/80">
             What you are picturing, when, and where. I will write back with dates and a location that suits the light.
           </p>
